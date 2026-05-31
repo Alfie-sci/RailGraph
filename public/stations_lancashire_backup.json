@@ -1,0 +1,1437 @@
+[
+  {
+    "name": "Langho",
+    "coordinates": [
+      -2.4488239,
+      53.8048112
+    ],
+    "opened": 1850,
+    "closed": 1956,
+    "reopened": 1994,
+    "wikipedia": "https://en.wikipedia.org/wiki/Langho railway station"
+  },
+  {
+    "name": "Darwen",
+    "coordinates": [
+      -2.4642693,
+      53.6979355
+    ],
+    "opened": 1847,
+    "closed": 2050,
+    "wikipedia": "https://en.wikipedia.org/wiki/Darwen railway station"
+  },
+  {
+    "name": "Entwistle",
+    "coordinates": [
+      -2.414053,
+      53.6559805
+    ],
+    "opened": 1848,
+    "closed": 2050,
+    "wikipedia": "https://en.wikipedia.org/wiki/Entwistle railway station"
+  },
+  {
+    "name": "Turton and Edgworth",
+    "coordinates": [
+      -2.4092417,
+      53.6362404
+    ],
+    "opened": 1848,
+    "closed": 1961,
+    "wikipedia": "https://en.wikipedia.org/wiki/Turton and Edgworth railway station"
+  },
+  {
+    "name": "Irwell Vale",
+    "coordinates": [
+      -2.3157744,
+      53.6768699
+    ],
+    "opened": 1991,
+    "closed": 2050,
+    "wikipedia": "https://en.wikipedia.org/wiki/Irwell Vale railway station"
+  },
+  {
+    "name": "Ewood Bridge and Edenfield",
+    "coordinates": [
+      -2.3087423,
+      53.6833017
+    ],
+    "opened": 1846,
+    "closed": 1972,
+    "wikipedia": "https://en.wikipedia.org/wiki/Ewood Bridge and Edenfield railway station"
+  },
+  {
+    "name": "Rawtenstall",
+    "coordinates": [
+      -2.2918033,
+      53.698586
+    ],
+    "opened": 1846,
+    "closed": 1972,
+    "reopened": 1991,
+    "wikipedia": "https://en.wikipedia.org/wiki/Rawtenstall railway station"
+  },
+  {
+    "name": "Feniscowles",
+    "coordinates": [
+      -2.5332971,
+      53.7220173
+    ],
+    "opened": 1869,
+    "closed": 1960,
+    "wikipedia": "https://en.wikipedia.org/wiki/Feniscowles_railway_station"
+  },
+  {
+    "name": "Hoghton railway station",
+    "coordinates": [
+      -2.5947628,
+      53.7363327
+    ],
+    "opened": 1846,
+    "closed": 1960,
+    "wikipedia": null
+  },
+  {
+    "name": "Withnell",
+    "coordinates": [
+      -2.5481802,
+      53.7005234
+    ],
+    "opened": 1869,
+    "closed": 1960,
+    "wikipedia": "https://en.wikipedia.org/wiki/Withnell railway station"
+  },
+  {
+    "name": "Brinscall",
+    "coordinates": [
+      -2.5651618,
+      53.6886304
+    ],
+    "opened": 1869,
+    "closed": 1960,
+    "wikipedia": "https://en.wikipedia.org/wiki/Brinscall_railway_station"
+  },
+  {
+    "name": "Heapey",
+    "coordinates": [
+      -2.5917768,
+      53.6718181
+    ],
+    "opened": 1869,
+    "closed": 1960,
+    "wikipedia": "https://en.wikipedia.org/wiki/Heapey_railway_station"
+  },
+  {
+    "name": "Croston",
+    "coordinates": [
+      -2.7779892,
+      53.6674573
+    ],
+    "opened": 1849,
+    "closed": 2050,
+    "wikipedia": "https://en.wikipedia.org/wiki/Croston railway station"
+  },
+  {
+    "name": "Burscough Junction",
+    "coordinates": [
+      -2.8405323,
+      53.5975512
+    ],
+    "opened": 1849,
+    "closed": 2050,
+    "wikipedia": "https://en.wikipedia.org/wiki/Burscough Junction railway station"
+  },
+  {
+    "name": "Salwick",
+    "coordinates": [
+      -2.8182384,
+      53.7817543
+    ],
+    "opened": 1842,
+    "closed": 1938,
+    "reopened": 1940,
+    "wikipedia": "https://en.wikipedia.org/wiki/Salwick railway station"
+  },
+  {
+    "name": "Kirkham and Wesham",
+    "coordinates": [
+      -2.8833796,
+      53.7869046
+    ],
+    "opened": 1840,
+    "closed": 2050,
+    "wikipedia": "https://en.wikipedia.org/wiki/Kirkham and Wesham railway station"
+  },
+  {
+    "name": "Moss Side",
+    "coordinates": [
+      -2.9429624,
+      53.7647531
+    ],
+    "opened": 1846,
+    "closed": 1961,
+    "reopened": 1983,
+    "wikipedia": "https://en.wikipedia.org/wiki/Moss Side railway station"
+  },
+  {
+    "name": "Silverdale",
+    "coordinates": [
+      -2.8037976,
+      54.1693432
+    ],
+    "opened": 1857,
+    "closed": 2050,
+    "wikipedia": "https://en.wikipedia.org/wiki/Silverdale railway station"
+  },
+  {
+    "name": "Preesall",
+    "coordinates": [
+      -2.9678364,
+      53.9207043
+    ],
+    "opened": 1908,
+    "closed": 1930,
+    "wikipedia": "https://en.wikipedia.org/wiki/Preesall_railway_station"
+  },
+  {
+    "name": "Knott End-on-Sea",
+    "coordinates": [
+      -2.9967964,
+      53.9284051
+    ],
+    "opened": 1908,
+    "closed": 1930,
+    "wikipedia": "https://en.wikipedia.org/wiki/Knott_End_railway_station"
+  },
+  {
+    "name": "Carnforth",
+    "coordinates": [
+      -2.7714886,
+      54.1296244
+    ],
+    "opened": 1846,
+    "closed": 2050,
+    "wikipedia": "https://en.wikipedia.org/wiki/Carnforth railway station"
+  },
+  {
+    "name": "Layton",
+    "coordinates": [
+      -3.0299186,
+      53.8353457
+    ],
+    "opened": 1867,
+    "closed": 2050,
+    "wikipedia": "https://en.wikipedia.org/wiki/Layton railway station (England)"
+  },
+  {
+    "name": "Euxton Balshaw Lane",
+    "coordinates": [
+      -2.6716808,
+      53.6598241
+    ],
+    "opened": 1905,
+    "closed": 1969,
+    "reopened": 1997,
+    "wikipedia": "https://en.wikipedia.org/wiki/Euxton Balshaw Lane railway station"
+  },
+  {
+    "name": "Earby",
+    "coordinates": [
+      -2.1476491,
+      53.9131138
+    ],
+    "opened": 1848,
+    "closed": 1970,
+    "wikipedia": "https://en.wikipedia.org/wiki/Earby railway station"
+  },
+  {
+    "name": "Foulridge",
+    "coordinates": [
+      -2.1736225,
+      53.8785232
+    ],
+    "opened": 1848,
+    "closed": 1959,
+    "wikipedia": "https://en.wikipedia.org/wiki/Foulridge_railway_station"
+  },
+  {
+    "name": "New Hall Bridge Halt",
+    "coordinates": [
+      -2.2450203,
+      53.8035169
+    ],
+    "opened": 1906,
+    "closed": 1948,
+    "wikipedia": "https://en.wikipedia.org/wiki/New_Hall_Bridge_Halt_railway_station"
+  },
+  {
+    "name": "Burnley Central",
+    "coordinates": [
+      -2.2447896,
+      53.7935522
+    ],
+    "opened": 1848,
+    "closed": 2050,
+    "wikipedia": "https://en.wikipedia.org/wiki/Burnley Central railway station"
+  },
+  {
+    "name": "Burnley Barracks",
+    "coordinates": [
+      -2.2579533,
+      53.790928
+    ],
+    "opened": 1848,
+    "closed": 1849,
+    "reopened": 1851,
+    "wikipedia": "https://en.wikipedia.org/wiki/Burnley Barracks railway station"
+  },
+  {
+    "name": "Nelson",
+    "coordinates": [
+      -2.2142644,
+      53.8347164
+    ],
+    "opened": 1849,
+    "closed": 2050,
+    "wikipedia": "https://en.wikipedia.org/wiki/Nelson railway station"
+  },
+  {
+    "name": "Brierfield",
+    "coordinates": [
+      -2.236243,
+      53.8243669
+    ],
+    "opened": 1849,
+    "closed": 1857,
+    "wikipedia": "https://en.wikipedia.org/wiki/Brierfield railway station"
+  },
+  {
+    "name": "Barnoldswick",
+    "coordinates": [
+      -2.185758,
+      53.9168293
+    ],
+    "opened": 1871,
+    "closed": 1965,
+    "wikipedia": "https://en.wikipedia.org/wiki/Barnoldswick railway station"
+  },
+  {
+    "name": "Downholland",
+    "coordinates": [
+      -2.9725674,
+      53.5729571
+    ],
+    "opened": 1887,
+    "closed": 1938,
+    "wikipedia": "https://en.wikipedia.org/wiki/Downholland railway station"
+  },
+  {
+    "name": "Mossbridge",
+    "coordinates": [
+      -3.0132419,
+      53.5669646
+    ],
+    "opened": 1886,
+    "closed": 1917,
+    "wikipedia": "https://en.wikipedia.org/wiki/Mossbridge_railway_station"
+  },
+  {
+    "name": "Shirdley Hill",
+    "coordinates": [
+      -2.9689797,
+      53.6076827
+    ],
+    "opened": 1887,
+    "closed": 1938,
+    "wikipedia": "https://en.wikipedia.org/wiki/Shirdley Hill railway station"
+  },
+  {
+    "name": "Banks",
+    "coordinates": [
+      -2.9224807,
+      53.6778084
+    ],
+    "opened": 1878,
+    "closed": 1964,
+    "wikipedia": "https://en.wikipedia.org/wiki/Banks railway station"
+  },
+  {
+    "name": "Upholland",
+    "coordinates": [
+      -2.7410475,
+      53.5284097
+    ],
+    "opened": 1848,
+    "closed": 2050,
+    "wikipedia": "https://en.wikipedia.org/wiki/Upholland railway station"
+  },
+  {
+    "name": "White Bear",
+    "coordinates": [
+      -2.6065607,
+      53.6130812
+    ],
+    "opened": 1869,
+    "closed": 1971,
+    "wikipedia": "https://en.wikipedia.org/wiki/White Bear railway station"
+  },
+  {
+    "name": "Bare Lane",
+    "coordinates": [
+      -2.8349663,
+      54.0746566
+    ],
+    "opened": 1864,
+    "closed": 2050,
+    "wikipedia": "https://en.wikipedia.org/wiki/Bare Lane railway station"
+  },
+  {
+    "name": "Morecambe",
+    "coordinates": [
+      -2.8685482,
+      54.0703282
+    ],
+    "opened": 1851,
+    "closed": 1907,
+    "reopened": 1994,
+    "wikipedia": "https://en.wikipedia.org/wiki/Morecambe railway station"
+  },
+  {
+    "name": "Morecambe Euston Road",
+    "coordinates": [
+      -2.8631753,
+      54.0712326
+    ],
+    "opened": 1886,
+    "closed": 1962,
+    "wikipedia": "https://en.wikipedia.org/wiki/Morecambe Euston Road railway station"
+  },
+  {
+    "name": "Heysham Port",
+    "coordinates": [
+      -2.912999,
+      54.0333273
+    ],
+    "opened": 1904,
+    "closed": 1975,
+    "reopened": 1987,
+    "wikipedia": "https://en.wikipedia.org/wiki/Heysham Port railway station"
+  },
+  {
+    "name": "Simonstone",
+    "coordinates": [
+      -2.342965,
+      53.7984423
+    ],
+    "opened": 1877,
+    "closed": 1957,
+    "wikipedia": "https://en.wikipedia.org/wiki/Simonstone railway station"
+  },
+  {
+    "name": "Lytham",
+    "coordinates": [
+      -2.9641884,
+      53.7393224
+    ],
+    "opened": 1863,
+    "closed": 2050,
+    "wikipedia": "https://en.wikipedia.org/wiki/Lytham railway station"
+  },
+  {
+    "name": "Ansdell and Fairhaven",
+    "coordinates": [
+      -2.993513,
+      53.741637
+    ],
+    "opened": 1872,
+    "closed": 2050,
+    "wikipedia": "https://en.wikipedia.org/wiki/Ansdell and Fairhaven railway station"
+  },
+  {
+    "name": "Squires Gate",
+    "coordinates": [
+      -3.0501715,
+      53.7769901
+    ],
+    "opened": 1865,
+    "closed": 1872,
+    "reopened": 1931,
+    "wikipedia": "https://en.wikipedia.org/wiki/Squires Gate railway station"
+  },
+  {
+    "name": "Burn Naze Halt",
+    "coordinates": [
+      -3.0040873,
+      53.8869851
+    ],
+    "opened": 1909,
+    "closed": 1970,
+    "wikipedia": "https://en.wikipedia.org/wiki/Burn Naze Halt railway station"
+  },
+  {
+    "name": "Blackpool Pleasure Beach",
+    "coordinates": [
+      -3.0538832,
+      53.787882
+    ],
+    "opened": 1913,
+    "closed": 1939,
+    "reopened": 1987,
+    "wikipedia": "https://en.wikipedia.org/wiki/Blackpool Pleasure Beach railway station"
+  },
+  {
+    "name": "Halton",
+    "coordinates": [
+      -2.7599654,
+      54.0747947
+    ],
+    "opened": 1849,
+    "closed": 1966,
+    "wikipedia": "https://en.wikipedia.org/wiki/Halton railway station (Lancashire)"
+  },
+  {
+    "name": "Wyre Dock",
+    "coordinates": [
+      -3.0141073,
+      53.9192587
+    ],
+    "opened": 1885,
+    "closed": 1970,
+    "wikipedia": "https://en.wikipedia.org/wiki/Wyre Dock railway station"
+  },
+  {
+    "name": "Fleetwood",
+    "coordinates": [
+      -3.0056465,
+      53.9261391
+    ],
+    "opened": 1840,
+    "closed": 1966,
+    "wikipedia": "https://en.wikipedia.org/wiki/Fleetwood railway station"
+  },
+  {
+    "name": "Helmshore",
+    "coordinates": [
+      -2.3305297,
+      53.6852915
+    ],
+    "opened": 1848,
+    "closed": 1966,
+    "wikipedia": "https://en.wikipedia.org/wiki/Helmshore_railway_station"
+  },
+  {
+    "name": "Wrea Green",
+    "coordinates": [
+      -2.9184511,
+      53.7790552
+    ],
+    "opened": 1846,
+    "closed": 1961,
+    "wikipedia": "https://en.wikipedia.org/wiki/Wrea_Green_railway_station"
+  },
+  {
+    "name": "Delph",
+    "coordinates": [
+      -2.8382042,
+      53.7013043
+    ],
+    "opened": 1851,
+    "closed": 1955,
+    "wikipedia": "https://en.wikipedia.org/wiki/Delph_railway_station"
+  },
+  {
+    "name": "Hoole",
+    "coordinates": [
+      -2.8082894,
+      53.7097614
+    ],
+    "opened": 1882,
+    "closed": 1964,
+    "wikipedia": "https://en.wikipedia.org/wiki/Hoole_railway_station"
+  },
+  {
+    "name": "Longton Bridge",
+    "coordinates": [
+      -2.7900171,
+      53.7214236
+    ],
+    "opened": 1882,
+    "closed": 1892,
+    "wikipedia": "https://en.wikipedia.org/wiki/Longton_Bridge_railway_station"
+  },
+  {
+    "name": "New Longton and Hutton",
+    "coordinates": [
+      -2.7476213,
+      53.7263418
+    ],
+    "opened": 1889,
+    "closed": 1964,
+    "wikipedia": "https://en.wikipedia.org/wiki/New_Longton_and_Hutton_railway_station"
+  },
+  {
+    "name": "Preston Fishergate Hill",
+    "coordinates": [
+      -2.7151488,
+      53.7539828
+    ],
+    "opened": 1882,
+    "closed": 1900,
+    "wikipedia": "https://en.wikipedia.org/wiki/Preston_Fishergate_Hill_railway_station"
+  },
+  {
+    "name": "Halsall",
+    "coordinates": [
+      -2.9647809,
+      53.584321
+    ],
+    "opened": 1887,
+    "closed": 1938,
+    "wikipedia": "https://en.wikipedia.org/wiki/Halsall railway station"
+  },
+  {
+    "name": "Deepdale Street",
+    "coordinates": [
+      -2.6898214,
+      53.7642681
+    ],
+    "opened": 1840,
+    "closed": 1856,
+    "wikipedia": "https://en.wikipedia.org/wiki/Deepdale Street railway station"
+  },
+  {
+    "name": "Hundred End",
+    "coordinates": [
+      -2.8822152,
+      53.6920394
+    ],
+    "opened": 1878,
+    "closed": 1962,
+    "wikipedia": "https://en.wikipedia.org/wiki/Hundred End railway station"
+  },
+  {
+    "name": "Caton",
+    "coordinates": [
+      -2.7198856,
+      54.0770076
+    ],
+    "opened": 1849,
+    "closed": 1966,
+    "wikipedia": "https://en.wikipedia.org/wiki/Caton_railway_station"
+  },
+  {
+    "name": "Morecambe Promenade",
+    "coordinates": [
+      -2.8747147,
+      54.0712414
+    ],
+    "opened": 1907,
+    "closed": 1994,
+    "wikipedia": "https://en.wikipedia.org/wiki/Morecambe Promenade railway station"
+  },
+  {
+    "name": "Stubbins",
+    "coordinates": [
+      -2.3166716,
+      53.6579968
+    ],
+    "opened": 1847,
+    "closed": 1972,
+    "wikipedia": "https://en.wikipedia.org/wiki/Stubbins railway station"
+  },
+  {
+    "name": "Skelmersdale",
+    "coordinates": [
+      -2.8097184,
+      53.5504323
+    ],
+    "opened": 1858,
+    "closed": 1956,
+    "wikipedia": "https://en.wikipedia.org/wiki/Skelmersdale railway station"
+  },
+  {
+    "name": "Padiham",
+    "coordinates": [
+      -2.3165701,
+      53.7987504
+    ],
+    "opened": 1877,
+    "closed": 1957,
+    "wikipedia": "https://en.wikipedia.org/wiki/Padiham railway station"
+  },
+  {
+    "name": "Ramsgreave and Wilpshire",
+    "coordinates": [
+      -2.4780606,
+      53.7799943
+    ],
+    "opened": 1850,
+    "closed": 1962,
+    "reopened": 1994,
+    "wikipedia": "https://en.wikipedia.org/wiki/Ramsgreave and Wilpshire railway station"
+  },
+  {
+    "name": "Blackpool Central",
+    "coordinates": [
+      -3.0537279,
+      53.8135393
+    ],
+    "opened": 1863,
+    "closed": 1964,
+    "wikipedia": "https://en.wikipedia.org/wiki/Blackpool Central railway station"
+  },
+  {
+    "name": "Lytham (Station Road)",
+    "coordinates": [
+      -2.9560527,
+      53.7384747
+    ],
+    "opened": 1846,
+    "closed": 1874,
+    "wikipedia": "https://en.wikipedia.org/wiki/Lytham (Station Road) railway station"
+  },
+  {
+    "name": "Garstang and Catterall",
+    "coordinates": [
+      -2.7479043,
+      53.8886794
+    ],
+    "opened": 1840,
+    "closed": 1969,
+    "wikipedia": "https://en.wikipedia.org/wiki/Garstang and Catterall railway station"
+  },
+  {
+    "name": "Arkholme for Kirkby Lonsdale",
+    "coordinates": [
+      -2.6355156,
+      54.1470925
+    ],
+    "opened": 1867,
+    "closed": 1960,
+    "wikipedia": "https://en.wikipedia.org/wiki/Arkholme for Kirkby Lonsdale railway station"
+  },
+  {
+    "name": "Gisburn",
+    "coordinates": [
+      -2.2668923,
+      53.9358816
+    ],
+    "opened": 1879,
+    "closed": 1962,
+    "wikipedia": "https://en.wikipedia.org/wiki/Gisburn railway station"
+  },
+  {
+    "name": "Rimington",
+    "coordinates": [
+      -2.3065453,
+      53.9107241
+    ],
+    "opened": 1879,
+    "closed": 1958,
+    "wikipedia": "https://en.wikipedia.org/wiki/Rimington railway station"
+  },
+  {
+    "name": "Bamber Bridge",
+    "coordinates": [
+      -2.6614198,
+      53.7269093
+    ],
+    "opened": 1846,
+    "closed": 2050,
+    "wikipedia": "https://en.wikipedia.org/wiki/Bamber Bridge railway station"
+  },
+  {
+    "name": "Pleasington",
+    "coordinates": [
+      -2.5440104,
+      53.7310487
+    ],
+    "opened": 1846,
+    "closed": 2050,
+    "wikipedia": "https://en.wikipedia.org/wiki/Pleasington railway station"
+  },
+  {
+    "name": "Bescar Lane",
+    "coordinates": [
+      -2.9145518,
+      53.6238457
+    ],
+    "opened": 1855,
+    "closed": 2050,
+    "wikipedia": "https://en.wikipedia.org/wiki/Bescar Lane railway station"
+  },
+  {
+    "name": "Burscough Bridge",
+    "coordinates": [
+      -2.8416523,
+      53.6054245
+    ],
+    "opened": 1855,
+    "closed": 2050,
+    "wikipedia": "https://en.wikipedia.org/wiki/Burscough Bridge railway station"
+  },
+  {
+    "name": "New Lane",
+    "coordinates": [
+      -2.8677436,
+      53.6116884
+    ],
+    "opened": 1855,
+    "closed": 2050,
+    "wikipedia": "https://en.wikipedia.org/wiki/New Lane railway station"
+  },
+  {
+    "name": "Parbold",
+    "coordinates": [
+      -2.7711373,
+      53.5908551
+    ],
+    "opened": 1855,
+    "closed": 2050,
+    "wikipedia": "https://en.wikipedia.org/wiki/Parbold railway station"
+  },
+  {
+    "name": "Hoscar",
+    "coordinates": [
+      -2.8046076,
+      53.5977688
+    ],
+    "opened": 1870,
+    "closed": 2050,
+    "wikipedia": "https://en.wikipedia.org/wiki/Hoscar railway station"
+  },
+  {
+    "name": "Appley Bridge",
+    "coordinates": [
+      -2.7195791,
+      53.578708
+    ],
+    "opened": 1855,
+    "closed": 2050,
+    "wikipedia": "https://en.wikipedia.org/wiki/Appley Bridge railway station"
+  },
+  {
+    "name": "Accrington",
+    "coordinates": [
+      -2.3701201,
+      53.7527983
+    ],
+    "opened": 1848,
+    "closed": 2050,
+    "wikipedia": "https://en.wikipedia.org/wiki/Accrington railway station"
+  },
+  {
+    "name": "Burnley Manchester Road",
+    "coordinates": [
+      -2.2493172,
+      53.7851712
+    ],
+    "opened": 1866,
+    "closed": 1961,
+    "reopened": 1986,
+    "wikipedia": "https://en.wikipedia.org/wiki/Burnley Manchester Road railway station"
+  },
+  {
+    "name": "Church and Oswaldtwistle",
+    "coordinates": [
+      -2.3908916,
+      53.7505427
+    ],
+    "opened": 1848,
+    "closed": 2050,
+    "wikipedia": "https://en.wikipedia.org/wiki/Church & Oswaldtwistle railway station"
+  },
+  {
+    "name": "Hapton",
+    "coordinates": [
+      -2.31732,
+      53.7815747
+    ],
+    "opened": 1860,
+    "closed": 2050,
+    "wikipedia": "https://en.wikipedia.org/wiki/Hapton railway station"
+  },
+  {
+    "name": "Huncoat",
+    "coordinates": [
+      -2.3470472,
+      53.7722434
+    ],
+    "opened": 1848,
+    "closed": 2050,
+    "wikipedia": "https://en.wikipedia.org/wiki/Huncoat railway station"
+  },
+  {
+    "name": "Rishton",
+    "coordinates": [
+      -2.4201859,
+      53.7638289
+    ],
+    "opened": 1848,
+    "closed": 2050,
+    "wikipedia": "https://en.wikipedia.org/wiki/Rishton railway station"
+  },
+  {
+    "name": "Wennington",
+    "coordinates": [
+      -2.5874211,
+      54.1236926
+    ],
+    "opened": 1849,
+    "closed": 2050,
+    "wikipedia": "https://en.wikipedia.org/wiki/Wennington railway station"
+  },
+  {
+    "name": "Aughton Park",
+    "coordinates": [
+      -2.8953003,
+      53.5541643
+    ],
+    "opened": 1907,
+    "closed": 2050,
+    "wikipedia": "https://en.wikipedia.org/wiki/Aughton Park railway station"
+  },
+  {
+    "name": "Town Green",
+    "coordinates": [
+      -2.9044304,
+      53.5430207
+    ],
+    "opened": 1849,
+    "closed": 2050,
+    "wikipedia": "https://en.wikipedia.org/wiki/Town Green railway station"
+  },
+  {
+    "name": "Brock",
+    "coordinates": [
+      -2.7426169,
+      53.8594778
+    ],
+    "opened": 1849,
+    "closed": 1939,
+    "wikipedia": "https://en.wikipedia.org/wiki/Brock_railway_station"
+  },
+  {
+    "name": "Blackburn",
+    "coordinates": [
+      -2.4788573,
+      53.7465347
+    ],
+    "opened": 1846,
+    "closed": 2050,
+    "wikipedia": "https://en.wikipedia.org/wiki/Blackburn railway station"
+  },
+  {
+    "name": "Rose Grove",
+    "coordinates": [
+      -2.2823158,
+      53.7862655
+    ],
+    "opened": 1848,
+    "closed": 2050,
+    "wikipedia": "https://en.wikipedia.org/wiki/Rose Grove railway station"
+  },
+  {
+    "name": "Lostock Hall",
+    "coordinates": [
+      -2.6870008,
+      53.7243497
+    ],
+    "opened": 1846,
+    "closed": 1969,
+    "reopened": 1984,
+    "wikipedia": "https://en.wikipedia.org/wiki/Lostock Hall railway station"
+  },
+  {
+    "name": "Cherry Tree",
+    "coordinates": [
+      -2.5186399,
+      53.7331819
+    ],
+    "opened": 1847,
+    "closed": 2050,
+    "wikipedia": "https://en.wikipedia.org/wiki/Cherry Tree railway station"
+  },
+  {
+    "name": "Mill Hill",
+    "coordinates": [
+      -2.5019404,
+      53.735339
+    ],
+    "opened": 1884,
+    "closed": 2050,
+    "wikipedia": "https://en.wikipedia.org/wiki/Mill Hill railway station (Lancashire)"
+  },
+  {
+    "name": "Colne",
+    "coordinates": [
+      -2.181886,
+      53.8549144
+    ],
+    "opened": 1848,
+    "closed": 2050,
+    "wikipedia": "https://en.wikipedia.org/wiki/Colne railway station"
+  },
+  {
+    "name": "Clitheroe",
+    "coordinates": [
+      -2.3944323,
+      53.8735624
+    ],
+    "opened": 1850,
+    "closed": 1962,
+    "reopened": 1994,
+    "wikipedia": "https://en.wikipedia.org/wiki/Clitheroe railway station"
+  },
+  {
+    "name": "Whalley",
+    "coordinates": [
+      -2.4118943,
+      53.8244874
+    ],
+    "opened": 1850,
+    "closed": 1962,
+    "reopened": 1994,
+    "wikipedia": "https://en.wikipedia.org/wiki/Whalley railway station"
+  },
+  {
+    "name": "Chorley",
+    "coordinates": [
+      -2.626934,
+      53.6529842
+    ],
+    "opened": 1841,
+    "closed": 2050,
+    "wikipedia": "https://en.wikipedia.org/wiki/Chorley railway station"
+  },
+  {
+    "name": "Adlington",
+    "coordinates": [
+      -2.6028597,
+      53.6130719
+    ],
+    "opened": 1841,
+    "closed": 2050,
+    "wikipedia": "https://en.wikipedia.org/wiki/Adlington railway station (Lancashire)"
+  },
+  {
+    "name": "Baxenden",
+    "coordinates": [
+      -2.3403406,
+      53.7272609
+    ],
+    "opened": 1848,
+    "closed": 1951,
+    "wikipedia": "https://en.wikipedia.org/wiki/Baxenden railway station"
+  },
+  {
+    "name": "Blackpool North",
+    "coordinates": [
+      -3.048373,
+      53.8229372
+    ],
+    "opened": 1846,
+    "closed": 2050,
+    "wikipedia": "https://en.wikipedia.org/wiki/Blackpool North railway station"
+  },
+  {
+    "name": "Stacksteads",
+    "coordinates": [
+      -2.2264194,
+      53.6909168
+    ],
+    "opened": 1852,
+    "closed": 1966,
+    "wikipedia": "https://en.wikipedia.org/wiki/Stacksteads railway station"
+  },
+  {
+    "name": "Leyland",
+    "coordinates": [
+      -2.686555,
+      53.6985644
+    ],
+    "opened": 1838,
+    "closed": 2050,
+    "wikipedia": "https://en.wikipedia.org/wiki/Leyland railway station"
+  },
+  {
+    "name": "Preston",
+    "coordinates": [
+      -2.7071573,
+      53.7552898
+    ],
+    "opened": 1838,
+    "closed": 2050,
+    "wikipedia": "https://en.wikipedia.org/wiki/Preston railway station"
+  },
+  {
+    "name": "Waterfoot",
+    "coordinates": [
+      -2.2518408,
+      53.6919419
+    ],
+    "opened": 1848,
+    "closed": 1966,
+    "wikipedia": "https://en.wikipedia.org/wiki/Waterfoot railway station"
+  },
+  {
+    "name": "Whittingham Hospital",
+    "coordinates": [
+      -2.6529125,
+      53.8178886
+    ],
+    "opened": 1889,
+    "closed": 1957,
+    "wikipedia": null
+  },
+  {
+    "name": "Bacup",
+    "coordinates": [
+      -2.2004698,
+      53.6975234
+    ],
+    "opened": 1852,
+    "closed": 1966,
+    "wikipedia": "https://en.wikipedia.org/wiki/Bacup railway station"
+  },
+  {
+    "name": "Ormskirk",
+    "coordinates": [
+      -2.8809051,
+      53.5695845
+    ],
+    "opened": 1849,
+    "closed": 2050,
+    "wikipedia": "https://en.wikipedia.org/wiki/Ormskirk railway station"
+  },
+  {
+    "name": "Lancaster",
+    "coordinates": [
+      -2.807799,
+      54.0488361
+    ],
+    "opened": 1846,
+    "closed": 2050,
+    "wikipedia": "https://en.wikipedia.org/wiki/Lancaster railway station"
+  },
+  {
+    "name": "St Annes-on-the-Sea",
+    "coordinates": [
+      -3.02895,
+      53.7531813
+    ],
+    "opened": 1863,
+    "closed": 2050,
+    "wikipedia": "https://en.wikipedia.org/wiki/St Annes-on-the-Sea railway station"
+  },
+  {
+    "name": "Poulton-le-Fylde",
+    "coordinates": [
+      -2.9896795,
+      53.8482922
+    ],
+    "opened": 1896,
+    "closed": 2050,
+    "wikipedia": "https://en.wikipedia.org/wiki/Poulton-le-Fylde railway station"
+  },
+  {
+    "name": "Buckshaw Parkway",
+    "coordinates": [
+      -2.6589846,
+      53.6729554
+    ],
+    "opened": 2011,
+    "closed": 2050,
+    "wikipedia": "https://en.wikipedia.org/wiki/Buckshaw Parkway railway station"
+  },
+  {
+    "name": "Rufford",
+    "coordinates": [
+      -2.8079516,
+      53.6343744
+    ],
+    "opened": 1849,
+    "closed": 2050,
+    "wikipedia": "https://en.wikipedia.org/wiki/Rufford railway station"
+  },
+  {
+    "name": "Blackpool South",
+    "coordinates": [
+      -3.04882,
+      53.7984415
+    ],
+    "opened": 1903,
+    "closed": 2050,
+    "wikipedia": "https://en.wikipedia.org/wiki/Blackpool South railway station"
+  },
+  {
+    "name": "Preston Riverside",
+    "coordinates": [
+      -2.754002,
+      53.7587057
+    ],
+    "opened": 2005,
+    "closed": 2050,
+    "wikipedia": "https://en.wikipedia.org/wiki/Preston Riverside railway station"
+  },
+  {
+    "name": "Lancaster Green Ayre",
+    "coordinates": [
+      -2.7972229,
+      54.0528244
+    ],
+    "opened": 1848,
+    "closed": 1966,
+    "wikipedia": "https://en.wikipedia.org/wiki/Lancaster Green Ayre railway station"
+  },
+  {
+    "name": "Hest Bank",
+    "coordinates": [
+      -2.8146839,
+      54.0916146
+    ],
+    "opened": 1846,
+    "closed": 1969,
+    "wikipedia": "https://en.wikipedia.org/wiki/Hest Bank railway station"
+  },
+  {
+    "name": "Deepdale",
+    "coordinates": [
+      -2.691418,
+      53.7669382
+    ],
+    "opened": 1856,
+    "closed": 1930,
+    "wikipedia": "https://en.wikipedia.org/wiki/Deepdale railway station"
+  },
+  {
+    "name": "Maudlands",
+    "coordinates": [
+      -2.7123208,
+      53.7620644
+    ],
+    "opened": 1840,
+    "closed": 1844,
+    "wikipedia": "https://en.wikipedia.org/wiki/Maudlands railway station"
+  },
+  {
+    "name": "Maudland Bridge",
+    "coordinates": [
+      -2.7097599,
+      53.7627592
+    ],
+    "opened": 1856,
+    "closed": 1885,
+    "wikipedia": "https://en.wikipedia.org/wiki/Maudland Bridge railway station"
+  },
+  {
+    "name": "Ribbleton",
+    "coordinates": [
+      -2.6587469,
+      53.782606
+    ],
+    "opened": 1854,
+    "closed": 1930,
+    "wikipedia": "https://en.wikipedia.org/wiki/Ribbleton railway station"
+  },
+  {
+    "name": "Grimsargh",
+    "coordinates": [
+      -2.630861,
+      53.8044143
+    ],
+    "opened": 1840,
+    "closed": 1930,
+    "wikipedia": "https://en.wikipedia.org/wiki/Grimsargh railway station"
+  },
+  {
+    "name": "Longridge",
+    "coordinates": [
+      -2.6038756,
+      53.8314497
+    ],
+    "opened": 1840,
+    "closed": 1930,
+    "wikipedia": "https://en.wikipedia.org/wiki/Longridge railway station (England)"
+  },
+  {
+    "name": "Penwortham Cop Lane",
+    "coordinates": [
+      -2.7264639,
+      53.7396068
+    ],
+    "opened": 1911,
+    "closed": 1964,
+    "wikipedia": "https://en.wikipedia.org/wiki/Penwortham Cop Lane railway station"
+  },
+  {
+    "name": "Thornton–Cleveleys",
+    "coordinates": [
+      -2.9999993,
+      53.8706463
+    ],
+    "opened": 1865,
+    "closed": 1970,
+    "wikipedia": "https://en.wikipedia.org/wiki/Thornton–Cleveleys_railway_station"
+  },
+  {
+    "name": "Fleetwood Dock Street",
+    "coordinates": [
+      -3.0077148,
+      53.9216759
+    ],
+    "opened": 1840,
+    "closed": 1846,
+    "wikipedia": null
+  },
+  {
+    "name": "Poulton-le-Fylde (pre-realignment)",
+    "coordinates": [
+      -2.9878936,
+      53.8511864
+    ],
+    "opened": 1846,
+    "closed": 1896,
+    "wikipedia": "https://en.wikipedia.org/wiki/Poulton-le-Fylde railway station"
+  },
+  {
+    "name": "Lydiate",
+    "coordinates": [
+      -2.9734965,
+      53.5318338
+    ],
+    "opened": 1884,
+    "closed": 1952,
+    "wikipedia": "https://en.wikipedia.org/wiki/Lydiate railway station"
+  },
+  {
+    "name": "Altcar and Hillhouse",
+    "coordinates": [
+      -2.9836481,
+      53.5475437
+    ],
+    "opened": 1884,
+    "closed": 1960,
+    "wikipedia": "https://en.wikipedia.org/wiki/Altcar and Hillhouse railway station"
+  },
+  {
+    "name": "Lower Darwen",
+    "coordinates": [
+      -2.4721673,
+      53.7227821
+    ],
+    "opened": 1847,
+    "closed": 1958,
+    "wikipedia": "https://en.wikipedia.org/wiki/Lower Darwen railway station"
+  },
+  {
+    "name": "Spring Vale",
+    "coordinates": [
+      -2.457088,
+      53.6868643
+    ],
+    "opened": 1847,
+    "closed": 1958,
+    "wikipedia": "https://en.wikipedia.org/wiki/Spring Vale railway station"
+  },
+  {
+    "name": "Great Harwood",
+    "coordinates": [
+      -2.3969893,
+      53.7851756
+    ],
+    "opened": 1877,
+    "closed": 1957,
+    "wikipedia": "https://en.wikipedia.org/wiki/Great Harwood railway station"
+  },
+  {
+    "name": "Haslingden",
+    "coordinates": [
+      -2.3282775,
+      53.7109795
+    ],
+    "opened": 1848,
+    "closed": 1960,
+    "wikipedia": "https://en.wikipedia.org/wiki/Haslingden railway station"
+  },
+  {
+    "name": "Lancaster",
+    "coordinates": [
+      -2.7980447,
+      54.0428127
+    ],
+    "opened": 1840,
+    "closed": 1849,
+    "wikipedia": "https://en.wikipedia.org/wiki/Lancaster_railway_station_(1840–1849)"
+  },
+  {
+    "name": "Scale Hall",
+    "coordinates": [
+      -2.8152648,
+      54.055499
+    ],
+    "opened": 1957,
+    "closed": 1966,
+    "wikipedia": "https://en.wikipedia.org/wiki/Scale Hall railway station"
+  },
+  {
+    "name": "Bolton-le-Sands",
+    "coordinates": [
+      -2.7978164,
+      54.1069029
+    ],
+    "opened": 1847,
+    "closed": 1969,
+    "wikipedia": "https://en.wikipedia.org/wiki/Bolton-le-Sands railway station"
+  },
+  {
+    "name": "Newsholme",
+    "coordinates": [
+      -2.246238,
+      53.9587288
+    ],
+    "opened": 1880,
+    "closed": 1957,
+    "wikipedia": "https://en.wikipedia.org/wiki/Newsholme railway station"
+  },
+  {
+    "name": "Clough Fold",
+    "coordinates": [
+      -2.2710429,
+      53.6992136
+    ],
+    "opened": 1871,
+    "closed": 1966,
+    "wikipedia": "https://en.wikipedia.org/wiki/Clough Fold railway station"
+  },
+    {
+      "name": "Ashton Hall",
+      "coordinates": [
+        -2.83037,
+        54.01046
+      ],
+      "opened": 1883,
+      "closed": 1930,
+      "wikipedia": "https://en.wikipedia.org/wiki/Ashton_Hall_railway_station"
+    },
+    {
+      "name": "Conder Green",
+      "coordinates": [
+        -2.8300,
+        53.9982
+      ],
+      "opened": 1883,
+      "closed": 1930,
+      "wikipedia": "https://en.wikipedia.org/wiki/Conder_Green_railway_station"
+    },
+    {
+      "name": "Glasson Dock",
+      "coordinates": [
+        -2.8411,
+        53.9968
+      ],
+      "opened": 1883,
+      "closed": 1930,
+      "wikipedia": "https://en.wikipedia.org/wiki/Glasson_Dock_railway_station"
+    }
+]

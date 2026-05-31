@@ -1,0 +1,468 @@
+import  { useState, useEffect, useRef, useCallback } from 'react';
+import DeckGL from '@deck.gl/react';
+import { TripsLayer } from '@deck.gl/geo-layers';
+import { ScatterplotLayer } from '@deck.gl/layers';
+import Map from 'react-map-gl/maplibre';
+import 'maplibre-gl/dist/maplibre-gl.css';
+
+const INITIAL_VIEW_STATE = {
+    longitude: -2.702,
+    latitude: 53.801,
+    zoom: 9,
+    minZoom: 6,
+    maxZoom: 16,
+    pitch: 0,
+    bearing: 0
+};
+
+const osmMapStyle = {
+    version: 8,
+    sources: {
+        'osm-tiles': {
+            type: 'raster',
+            tiles: [
+                'https://a.tile.openstreetmap.org/{z}/{x}/{y}.png',
+                'https://b.tile.openstreetmap.org/{z}/{x}/{y}.png',
+                'https://c.tile.openstreetmap.org/{z}/{x}/{y}.png'
+            ],
+            tileSize: 256,
+            attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+        }
+    },
+    layers: [{ id: 'osm-tiles-layer', type: 'raster', source: 'osm-tiles' }]
+};
+
+const eraMarkers = [
+    { year: 1830, label: "Dawn of the Railways" },
+    { year: 1923, label: "Big Four" },
+    { year: 1948, label: "British Railways" },
+    { year: 1994, label: "Privatisation" }
+];
+
+export default function App() {
+    const [currentYear, setCurrentYear] = useState(1830);
+    const [isPlaying, setIsPlaying] = useState(true);
+    const [railData, setRailData] = useState([]);
+    const [stationData, setStationData] = useState([]);
+    const [hoverInfo, setHoverInfo] = useState(null);
+    const [selectedStation, setSelectedStation] = useState(null);
+
+    const requestRef = useRef();
+    const yearRef = useRef(1830);
+
+    useEffect(() => {
+        Promise.all([
+            fetch('/railways_lancashire.json')
+                .then(res => {
+                    if (!res.ok) throw new Error("Railways file not found");
+                    return res.json();
+                }),
+            fetch('/stations_lancashire.json')
+                .then(res => {
+                    if (!res.ok) return [];
+                    return res.json();
+                })
+                .catch(() => [])
+        ])
+            .then(([railDataRes, stationDataRes]) => {
+                const transformedData = railDataRes.flatMap(line => {
+                    const openYear = line.opened;
+                    const closeYear = line.closed;
+                    const startYear = openYear - 5;
+
+                    const allCoords = line.paths.flat();
+                    if (allCoords.length === 0) return [];
+
+                    let origin = allCoords[0];
+                    allCoords.forEach(coord => {
+                        if (coord[1] < origin[1]) origin = coord;
+                    });
+
+                    let maxDistance = 0;
+                    allCoords.forEach(coord => {
+                        const dist = Math.hypot(coord[0] - origin[0], coord[1] - origin[1]);
+                        if (dist > maxDistance) maxDistance = dist;
+                    });
+
+                    return line.paths.map(segmentCoords => {
+                        const generatedTimestamps = segmentCoords.map(coord => {
+                            if (maxDistance === 0) return startYear;
+                            const dist = Math.hypot(coord[0] - origin[0], coord[1] - origin[1]);
+                            const distanceRatio = dist / maxDistance;
+                            return startYear + (distanceRatio * 5);
+                        });
+
+                        const startDist = Math.hypot(segmentCoords[0][0] - origin[0], segmentCoords[0][1] - origin[1]);
+                        const endDist = Math.hypot(segmentCoords[segmentCoords.length-1][0] - origin[0], segmentCoords[segmentCoords.length-1][1] - origin[1]);
+
+                        let finalPath = segmentCoords;
+                        let finalTimestamps = generatedTimestamps;
+
+                        if (startDist > endDist) {
+                            finalPath = [...segmentCoords].reverse();
+                            finalTimestamps = [...generatedTimestamps].reverse();
+                        }
+
+                        return {
+                            name: line.name,
+                            path: finalPath,
+                            timestamps: finalTimestamps,
+                            opened: openYear,
+                            closed: closeYear
+                        };
+                    });
+                });
+
+                const validLines = transformedData.filter(d => d.path.length > 1);
+                setRailData(validLines);
+                setStationData(stationDataRes);
+            })
+            .catch(error => console.error("Error loading data:", error));
+    }, []);
+
+    const animate = useCallback(() => {
+        yearRef.current += 0.05;
+
+        if (yearRef.current >= 2026) {
+            yearRef.current = 2026;
+            setCurrentYear(2026);
+            setIsPlaying(false);
+        } else {
+            setCurrentYear(yearRef.current);
+            // eslint-disable-next-line react-hooks/immutability
+            requestRef.current = requestAnimationFrame(animate);
+        }
+    }, []);
+
+    useEffect(() => {
+        if (isPlaying) {
+            requestRef.current = requestAnimationFrame(animate);
+        } else {
+            cancelAnimationFrame(requestRef.current);
+        }
+        return () => cancelAnimationFrame(requestRef.current);
+    }, [isPlaying, animate]);
+
+    const animatedData = railData.map((d, index) => {
+        if (currentYear < d.closed) return { ...d, id: d.name + index };
+        const removalProgress = (currentYear - d.closed) / 5;
+        if (removalProgress >= 1) return null;
+
+        const totalPoints = d.path.length;
+        const exactKeepIndex = (totalPoints - 1) * (1 - removalProgress);
+        const keepCount = Math.ceil(exactKeepIndex) + 1;
+
+        let newPath = d.path.slice(0, keepCount);
+        let newTimestamps = d.timestamps.slice(0, keepCount);
+
+        if (keepCount > 1 && exactKeepIndex < totalPoints - 1) {
+            const floorIndex = Math.floor(exactKeepIndex);
+            const ceilIndex = Math.ceil(exactKeepIndex);
+            const remainder = exactKeepIndex - floorIndex;
+
+            const p1 = d.path[floorIndex];
+            const p2 = d.path[ceilIndex];
+
+            if (p1 && p2) {
+                const interpX = p1[0] + (p2[0] - p1[0]) * remainder;
+                const interpY = p1[1] + (p2[1] - p1[1]) * remainder;
+                newPath[newPath.length - 1] = [interpX, interpY];
+
+                const t1 = d.timestamps[floorIndex];
+                const t2 = d.timestamps[ceilIndex];
+                newTimestamps[newTimestamps.length - 1] = t1 + (t2 - t1) * remainder;
+            }
+        }
+
+        return { ...d, id: d.name + index, path: newPath, timestamps: newTimestamps };
+    }).filter(Boolean);
+
+    const getStationPeriods = (station) => {
+        if (station.periods) return station.periods;
+
+        if (station.reopened) {
+            return [
+                { opened: station.opened, closed: station.closed },
+                { opened: station.reopened, closed: 2050 }
+            ];
+        }
+
+        return [{ opened: station.opened, closed: station.closed }];
+    };
+
+    const ANIMATION_YEARS = 2;
+
+    const getStationScale = (station) => {
+        const periods = getStationPeriods(station);
+
+        for (let p of periods) {
+            if (currentYear >= p.opened && currentYear < p.closed + ANIMATION_YEARS) {
+                if (currentYear < p.opened + ANIMATION_YEARS) {
+                    return (currentYear - p.opened) / ANIMATION_YEARS;
+                }
+                if (currentYear < p.closed) return 1;
+                if (currentYear < p.closed + ANIMATION_YEARS) {
+                    return 1 - ((currentYear - p.closed) / ANIMATION_YEARS);
+                }
+            }
+        }
+        return 0;
+    };
+
+    const activeStations = stationData.filter(station => {
+        const periods = getStationPeriods(station);
+        return periods.some(p => currentYear >= p.opened && currentYear < p.closed + ANIMATION_YEARS);
+    });
+
+    const layers = [
+        new TripsLayer({
+            id: 'rail-trips',
+            data: animatedData,
+            pickable: true,
+            getPath: d => d.path,
+            getTimestamps: d => d.timestamps,
+            getColor: d => {
+                if (hoverInfo?.object?.name === d.name && hoverInfo.layer.id === 'rail-trips') return [255, 165, 0];
+                if (currentYear >= d.closed) return [120, 120, 120];
+                return [0, 51, 102];
+            },
+            updateTriggers: { getColor: [currentYear, hoverInfo] },
+            opacity: 1.0,
+            widthMinPixels: 5,
+            rounded: true,
+            trailLength: 10000,
+            currentTime: currentYear
+        }),
+
+        new ScatterplotLayer({
+            id: 'stations',
+            data: activeStations,
+            pickable: true,
+            getPosition: d => d.coordinates,
+            getFillColor: [255, 255, 255],
+            getLineColor: d => {
+                if (hoverInfo?.object?.name === d.name && hoverInfo.layer.id === 'stations') return [255, 165, 0];
+                return [0, 0, 0];
+            },
+            stroked: true,
+            radiusUnits: 'pixels',
+            lineWidthUnits: 'pixels',
+            getRadius: d => 5 * getStationScale(d),
+            getLineWidth: d => 3 * getStationScale(d),
+            updateTriggers: {
+                getLineColor: [hoverInfo],
+                getRadius: [currentYear],
+                getLineWidth: [currentYear]
+            }
+        })
+    ];
+
+    return (
+        <div style={styles.appContainer}>
+            <DeckGL
+                initialViewState={INITIAL_VIEW_STATE}
+                controller={true}
+                layers={layers}
+                onHover={info => setHoverInfo(info)}
+                onClick={info => {
+                    if (info.object && info.layer.id === 'stations') {
+                        setSelectedStation(info.object);
+                    } else {
+                        setSelectedStation(null);
+                    }
+                }}
+                getCursor={({isHovering}) => (isHovering ? 'pointer' : 'grab')}
+                pickingRadius={10}
+            >
+                <Map mapStyle={osmMapStyle} />
+            </DeckGL>
+
+            <div style={styles.infoPanel}>
+                <h2 style={styles.title}>RailGraph</h2>
+                <p style={styles.subtitle}>Historical Chronology of Lancashire's Railways</p>
+                <div style={styles.wipNotice}>
+                    🚧 Work in progress, data will improve and more counties will be added in the future.
+                </div>
+
+                <div style={styles.legend}>
+                    <div style={styles.legendItem}>
+                        <span style={{...styles.dot, backgroundColor: '#003366'}}/> Active Line
+                    </div>
+                    <div style={styles.legendItem}>
+                        <span style={{...styles.dot, backgroundColor: '#787878'}}/> Closed / Dismantling
+                    </div>
+                    <div style={styles.legendItem}>
+                        <span style={{...styles.stationDot}}/> Station
+                    </div>
+                </div>
+
+                {hoverInfo?.object && (
+                    <div style={styles.hoverTooltip}>
+                        <strong>Hovering:</strong> {hoverInfo.object.name}
+                    </div>
+                )}
+
+                {selectedStation && (
+                    <div style={styles.selectedStationBox}>
+                        <div style={styles.selectedStationHeader}>
+                            <h3 style={styles.selectedStationTitle}>{selectedStation.name}</h3>
+                            <button style={styles.closeButton} onClick={() => setSelectedStation(null)}>✕</button>
+                        </div>
+                        <div style={styles.selectedStationBody}>
+                            {getStationPeriods(selectedStation).length > 1 ? (
+                                getStationPeriods(selectedStation).map((period, index) => (
+                                    <p key={index} style={styles.detailText}>
+                                        <strong>Period {index + 1}:</strong> {period.opened} - {period.closed >= 2026 ? "Present" : period.closed}
+                                    </p>
+                                ))
+                            ) : (
+                                <>
+                                    <p style={styles.detailText}><strong>Opened:</strong> {selectedStation.opened}</p>
+                                    <p style={styles.detailText}><strong>Closed:</strong> {selectedStation.closed >= 2026 ? "Present" : selectedStation.closed}</p>
+                                </>
+                            )}
+
+                            {selectedStation.wikipedia && (
+                                <a href={selectedStation.wikipedia} target="_blank" rel="noopener noreferrer" style={styles.wikiLink}>
+                                    Read more on Wikipedia ↗
+                                </a>
+                            )}
+                        </div>
+                    </div>
+                )}
+
+                <div style={styles.disclaimer}>
+                    <p><strong>Notes on Historical Accuracy:</strong></p>
+                    <p>The paths of the railways are generated from crowdsourced OpenStreetMap data. Missing historical data may result in spatial anomalies. Highly specific temporal line detail may not be represented.</p>
+                    <p>Stations open and close based on their active serving of passengers. Stations may be missing or misplaced due to lack or inaccuracy of data.</p>
+                    <p>Please consult the <a href="#" style={styles.link}>GitHub README</a> for documentation on data constraints and the graph-stitching methodology.</p>
+                    <p><strong>If you notice any missing data, and would like it to be added, submit an issue on <a href="#" style={styles.link}>GitHub</a></strong></p>
+                </div>
+            </div>
+
+            <div style={styles.timelinePanel}>
+                <button
+                    style={styles.playButton}
+                    onClick={() => {
+                        if (!isPlaying && currentYear >= 2026) {
+                            setCurrentYear(1830);
+                            yearRef.current = 1830;
+                        }
+                        setIsPlaying(!isPlaying);
+                    }}
+                >
+                    {isPlaying ? '⏸' : (currentYear >= 2026 ? '↺' : '▶')}
+                </button>
+
+                <div style={styles.sliderContainer}>
+                    <input
+                        type="range"
+                        min="1830"
+                        max="2026"
+                        step="0.05"
+                        value={currentYear}
+                        onChange={(e) => {
+                            const val = parseFloat(e.target.value);
+                            setCurrentYear(val);
+                            yearRef.current = val;
+                            setIsPlaying(false);
+                        }}
+                        style={styles.slider}
+                    />
+
+                    <div style={styles.markersWrapper}>
+                        {eraMarkers.map((marker) => {
+                            const percent = ((marker.year - 1830) / (2026 - 1830)) * 100;
+                            return (
+                                // The item is now a pure 0-width anchor on the timeline
+                                <div key={marker.year} style={{ ...styles.markerItem, left: `${percent}%` }}>
+                                    <div style={styles.markerTick} />
+                                    <div style={{
+                                        ...styles.markerLabel,
+                                        // Pulls the text back by exactly half its own width so it aligns perfectly with the tick
+                                        transform: percent === 0 ? 'translateX(0)' : 'translateX(-50%)'
+                                    }}>
+                                        {marker.label}
+                                    </div>
+                                </div>
+                            );
+                        })}
+                    </div>
+                </div>
+
+                <div style={styles.yearDisplay}>{Math.floor(currentYear)}</div>
+            </div>
+        </div>
+    );
+}
+
+const styles = {
+    appContainer: { width: '100vw', height: '100vh', position: 'relative', fontFamily: '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' },
+    infoPanel: { position: 'absolute', top: '24px', left: '24px', width: '320px', backgroundColor: 'rgba(255, 255, 255, 0.9)', backdropFilter: 'blur(8px)', padding: '24px', borderRadius: '12px', zIndex: 10, boxShadow: '0 4px 15px rgba(0,0,0,0.1)', border: '1px solid rgba(255,255,255,0.2)', display: 'flex', flexDirection: 'column' },
+    title: { fontSize: '24px', fontWeight: '800', margin: '0 0 4px 0', color: '#111827', letterSpacing: '-0.5px' },
+    legend: { display: 'flex', flexDirection: 'column', gap: '12px', marginBottom: '24px' },
+    legendItem: { display: 'flex', alignItems: 'center', gap: '10px', fontSize: '14px', fontWeight: '500', color: '#374151' },
+    dot: { width: '12px', height: '12px', borderRadius: '50%', display: 'inline-block' },
+    stationDot: { width: '10px', height: '10px', borderRadius: '50%', border: '2px solid black', backgroundColor: 'white', display: 'inline-block' },
+    hoverTooltip: { marginBottom: '16px', padding: '10px 12px', backgroundColor: '#f3f4f6', borderRadius: '6px', fontSize: '13px', color: '#111827', border: '1px solid #d1d5db', boxShadow: 'inset 0 1px 2px rgba(0,0,0,0.05)' },
+    subtitle: { fontSize: '14px', color: '#6b7280', marginTop: 0, marginBottom: '8px', padding: 0, lineHeight: '1.4' },
+    wipNotice: { marginTop: 0, backgroundColor: '#fff7ed', color: '#c2410c', border: '1px solid #fdba74', padding: '10px 12px', borderRadius: '6px', fontSize: '12px', fontWeight: '600', marginBottom: '24px', display: 'flex', alignItems: 'center', lineHeight: '1.4' },
+    selectedStationBox: { marginBottom: '16px', backgroundColor: '#f9fafb', border: '1px solid #e5e7eb', borderRadius: '8px', padding: '16px' },
+    selectedStationHeader: { display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '8px' },
+    selectedStationTitle: { fontSize: '16px', fontWeight: 'bold', margin: '0', color: '#111827' },
+    closeButton: { background: 'none', border: 'none', fontSize: '16px', cursor: 'pointer', color: '#6b7280', padding: '0', lineHeight: '1' },
+    selectedStationBody: { display: 'flex', flexDirection: 'column', gap: '4px' },
+    detailText: { margin: '0', fontSize: '13px', color: '#4b5563' },
+    wikiLink: { marginTop: '8px', color: '#0056b3', textDecoration: 'none', fontWeight: '600', fontSize: '13px' },
+    disclaimer: { marginTop: 'auto', paddingTop: '16px', borderTop: '1px solid #e5e7eb', fontSize: '11px', color: '#9ca3af', lineHeight: '1.5' },
+    link: { color: '#6b7280', textDecoration: 'underline' },
+    timelinePanel: { position: 'absolute', bottom: '40px', left: '50%', transform: 'translateX(-50%)', width: '90%', maxWidth: '800px', backgroundColor: 'rgba(255, 255, 255, 0.9)', backdropFilter: 'blur(8px)', padding: '16px 24px', borderRadius: '16px', zIndex: 10, boxShadow: '0 4px 25px rgba(0,0,0,0.15)', border: '1px solid rgba(255,255,255,0.2)', display: 'flex', alignItems: 'center', gap: '20px' },
+    playButton: { width: '48px', height: '48px', display: 'flex', alignItems: 'center', justifyContent: 'center', backgroundColor: '#111827', color: 'white', border: 'none', borderRadius: '50%', cursor: 'pointer', fontSize: '18px', transition: 'transform 0.1s ease', flexShrink: 0 },
+    yearDisplay: { fontSize: '32px', fontWeight: '800', color: '#111827', fontVariantNumeric: 'tabular-nums', minWidth: '80px', textAlign: 'right' },
+
+    sliderContainer: {
+        position: 'relative',
+        flexGrow: 1,
+        display: 'flex',
+        flexDirection: 'column',
+        justifyContent: 'center',
+        paddingBottom: '24px',
+        paddingTop: '10px'
+    },
+    slider: {
+        width: '100%',
+        cursor: 'pointer',
+        accentColor: '#111827',
+        margin: 0,
+        zIndex: 2
+    },
+    markersWrapper: {
+        position: 'absolute',
+        top: '25px',
+        left: '10px',
+        right: '10px',
+        height: '20px',
+        pointerEvents: 'none'
+    },
+    markerItem: {
+        position: 'absolute',
+        top: 0
+    },
+    markerTick: {
+        position: 'absolute',
+        left: 0,
+        transform: 'translateX(-50%)',
+        width: '2px',
+        height: '6px',
+        backgroundColor: '#9ca3af'
+    },
+    markerLabel: {
+        position: 'absolute',
+        top: '10px',
+        left: 0,
+        fontSize: '11px',
+        fontWeight: '600',
+        color: '#6b7280',
+        whiteSpace: 'nowrap'
+    }
+};
