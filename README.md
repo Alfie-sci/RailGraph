@@ -1,21 +1,17 @@
 # RailGraph 🚂
 
-**A dynamic, WebGL-powered historical chronology of Lancashire's railway network.**
+A dynamic, WebGL-powered historical chronology of Lancashire's railway network.
 
-RailGraph is an interactive spatial visualisation that maps the lifecycle of railway infrastructure. Built to render complex graphs of active, 
+RailGraph is an interactive visualisation that maps the existence of railway infrastructure. Built to render complex graphs of active, 
 disused, and dismantled lines, this project allows users to scrub through time and watch the network construct, operate, and deconstruct itself dynamically 
 over a 200-year timeline.
----
 
-I built this project out of a personal necessity. While the history of the railways in Britain is somewhat well-documented (though definitely sometimes patchy) in text and static archives,
-a comprehensive, fluid, and **temporal** geographical resource was missing.
+While the history of the railways in Britain is somewhat well-documented (though definitely sometimes patchy) in text and static archives, a comprehensive, fluid, and **temporal** geographical resource was missing.
 
 The goal of this map is to provide an intuitive "time-machine" interface, allowing you to select any year between 1830 and 2026 to visualise exactly how the railways of Britain grew, merged, and in many cases, disappeared.
 
 ## 🔬 Future Scope
 * Purify data so that line drawing animations are as smooth and accurate as possible
-* Add stations
-  * Stations may be interacted with and will display their Wikipedia article when clicked
 * Add other counties
 
 ## 🛠️ Tech Stack
