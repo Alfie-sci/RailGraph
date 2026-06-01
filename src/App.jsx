@@ -278,7 +278,7 @@ export default function App() {
             </DeckGL>
 
             <div style={styles.infoPanel}>
-                <h2 style={styles.title}>RailGraph</h2>
+                <img src="/logo.svg" alt="RailGraph Logo" style={styles.logo} />
                 <p style={styles.subtitle}>Historical Chronology of Lancashire's Railways</p>
                 <div style={styles.wipNotice}>
                     🚧 Work in progress, data will improve and more counties will be added in the future.
@@ -399,7 +399,9 @@ export default function App() {
 const styles = {
     appContainer: { width: '100vw', height: '100vh', position: 'relative', fontFamily: '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' },
     infoPanel: { position: 'absolute', top: '24px', left: '24px', width: '320px', backgroundColor: 'rgba(255, 255, 255, 0.9)', backdropFilter: 'blur(8px)', padding: '24px', borderRadius: '12px', zIndex: 10, boxShadow: '0 4px 15px rgba(0,0,0,0.1)', border: '1px solid rgba(255,255,255,0.2)', display: 'flex', flexDirection: 'column' },
-    title: { fontSize: '24px', fontWeight: '800', margin: '0 0 4px 0', color: '#111827', letterSpacing: '-0.5px' },
+
+    logo: { height: '100px', width: 'auto', marginBottom: '8px', display: 'block', alignSelf: 'flex-start' },
+
     legend: { display: 'flex', flexDirection: 'column', gap: '12px', marginBottom: '24px' },
     legendItem: { display: 'flex', alignItems: 'center', gap: '10px', fontSize: '14px', fontWeight: '500', color: '#374151' },
     dot: { width: '12px', height: '12px', borderRadius: '50%', display: 'inline-block' },
