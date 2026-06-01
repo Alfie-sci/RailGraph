@@ -1,4 +1,4 @@
-import  { useState, useEffect, useRef, useCallback } from 'react';
+import { useState, useEffect, useRef, useCallback } from 'react';
 import DeckGL from '@deck.gl/react';
 import { TripsLayer } from '@deck.gl/geo-layers';
 import { ScatterplotLayer } from '@deck.gl/layers';
@@ -48,8 +48,24 @@ export default function App() {
     const [hoverInfo, setHoverInfo] = useState(null);
     const [selectedStation, setSelectedStation] = useState(null);
 
+    // Mobile detection and panel state
+    const [isMobile, setIsMobile] = useState(
+        typeof window !== 'undefined' ? window.innerWidth < 768 : false
+    );
+    const [isMobilePanelOpen, setIsMobilePanelOpen] = useState(false);
+
     const requestRef = useRef();
     const yearRef = useRef(1830);
+
+    useEffect(() => {
+        const handleResize = () => {
+            const mobileState = window.innerWidth < 768;
+            setIsMobile(mobileState);
+            if (!mobileState) setIsMobilePanelOpen(false);
+        };
+        window.addEventListener('resize', handleResize);
+        return () => window.removeEventListener('resize', handleResize);
+    }, []);
 
     useEffect(() => {
         Promise.all([
@@ -258,9 +274,10 @@ export default function App() {
         })
     ];
 
+    const styles = getStyles(isMobile);
+
     return (
         <div style={styles.appContainer}>
-            {/* --- NEW: Injected CSS Keyframes for the flash effect --- */}
             <style>
                 {`
                 @keyframes highlightFlash {
@@ -278,6 +295,7 @@ export default function App() {
                 onClick={info => {
                     if (info.object && info.layer.id === 'stations') {
                         setSelectedStation(info.object);
+                        if (isMobile) setIsMobilePanelOpen(true);
                     } else {
                         setSelectedStation(null);
                     }
@@ -288,137 +306,210 @@ export default function App() {
                 <Map mapStyle={osmMapStyle} />
             </DeckGL>
 
-            <div style={styles.infoPanel}>
-                <img src={logo} alt="RailGraph Logo" style={styles.logo} />
-                <p style={styles.subtitle}>Historical Chronology of Lancashire's Railways</p>
-                <div style={styles.wipNotice}>
-                    🚧 Work in progress, data will improve and more counties will be added in the future.
-                </div>
-
-                <div style={styles.legend}>
-                    <div style={styles.legendItem}>
-                        <span style={{...styles.dot, backgroundColor: '#003366'}}/> Active Line
-                    </div>
-                    <div style={styles.legendItem}>
-                        <span style={{...styles.dot, backgroundColor: '#787878'}}/> Closed / Dismantling
-                    </div>
-                    <div style={styles.legendItem}>
-                        <span style={{...styles.stationDot}}/> Station
-                    </div>
-                </div>
-
-                {hoverInfo?.object && (
-                    <div style={styles.hoverTooltip}>
-                        <strong>Hovering:</strong> {hoverInfo.object.name}
-                    </div>
-                )}
-
-                {/* The key prop forces a re-render to trigger the flash animation on new clicks */}
-                {selectedStation && (
-                    <div key={selectedStation.name} style={styles.selectedStationBox}>
-                        <div style={styles.selectedStationHeader}>
-                    <h3 style={styles.selectedStationTitle}>{selectedStation.name}</h3>
-                    <button style={styles.closeButton} onClick={() => setSelectedStation(null)}>✕</button>
-                </div>
-                <div style={styles.selectedStationBody}>
-                    {getStationPeriods(selectedStation).length > 1 ? (
-                        getStationPeriods(selectedStation).map((period, index) => (
-                            <p key={index} style={styles.detailText}>
-                                <strong>Period {index + 1}:</strong> {period.opened} - {period.closed >= 2026 ? "Present" : period.closed}
-                            </p>
-                        ))
-                    ) : (
-                        <>
-                            <p style={styles.detailText}><strong>Opened:</strong> {selectedStation.opened}</p>
-                            <p style={styles.detailText}><strong>Closed:</strong> {selectedStation.closed >= 2026 ? "Present" : selectedStation.closed}</p>
-                        </>
+            {/* Mobile Toggle Button */}
+            {isMobile && !isMobilePanelOpen ? (
+                <button
+                    style={styles.mobileToggleButton}
+                    onClick={() => setIsMobilePanelOpen(true)}
+                >
+                    ℹ️ Map Info
+                </button>
+            ) : (
+                <div style={styles.infoPanel}>
+                    {/* Close Button Inside Panel (Mobile Only) */}
+                    {isMobile && (
+                        <button
+                            style={styles.mobileCloseButton}
+                            onClick={() => setIsMobilePanelOpen(false)}
+                        >
+                            ✕ Close
+                        </button>
                     )}
 
-                    {selectedStation.wikipedia && (
-                        <a href={selectedStation.wikipedia} target="_blank" rel="noopener noreferrer" style={styles.wikiLink}>
-                            Read more on Wikipedia ↗
-                        </a>
+                    <img src={logo} alt="RailGraph Logo" style={styles.logo} />
+                    <p style={styles.subtitle}>Historical Chronology of Lancashire's Railways</p>
+                    <div style={styles.wipNotice}>
+                        🚧 Work in progress, data will improve and more counties will be added in the future.
+                    </div>
+
+                    <div style={styles.legend}>
+                        <div style={styles.legendItem}>
+                            <span style={{...styles.dot, backgroundColor: '#003366'}}/> Active Line
+                        </div>
+                        <div style={styles.legendItem}>
+                            <span style={{...styles.dot, backgroundColor: '#787878'}}/> Closed / Dismantling
+                        </div>
+                        <div style={styles.legendItem}>
+                            <span style={{...styles.stationDot}}/> Station
+                        </div>
+                    </div>
+
+                    {hoverInfo?.object && !isMobile && (
+                        <div style={styles.hoverTooltip}>
+                            <strong>Hovering:</strong> {hoverInfo.object.name}
+                        </div>
                     )}
-                </div>
-            </div>
-            )}
 
-            <div style={styles.disclaimer}>
-                <p><strong>Notes on Historical Accuracy:</strong></p>
-                <p>The paths of the railways are generated from crowdsourced OpenStreetMap data. Missing historical data may result in spatial anomalies. Highly specific temporal line detail may not be represented. Lines appear fragmented where they connect to other lines outside of Lancashire.</p>
-                <p>Stations open and close based on their active serving of passengers. Stations may be missing or misplaced due to lack or inaccuracy of data.</p>
-                <p>Please consult the <a href="https://github.com/Alfie-sci/RailGraph" style={styles.link}>GitHub README</a> for documentation on data constraints and the graph-stitching methodology.</p>
-                <p><strong>If you notice any missing data, and would like it to be added, submit an issue on <a href="https://github.com/Alfie-sci/RailGraph" style={styles.link}>GitHub</a></strong></p>
-            </div>
-        </div>
+                    {selectedStation && (
+                        <div key={selectedStation.name} style={styles.selectedStationBox}>
+                            <div style={styles.selectedStationHeader}>
+                                <h3 style={styles.selectedStationTitle}>{selectedStation.name}</h3>
+                                <button style={styles.closeButton} onClick={() => setSelectedStation(null)}>✕</button>
+                            </div>
+                            <div style={styles.selectedStationBody}>
+                                {getStationPeriods(selectedStation).length > 1 ? (
+                                    getStationPeriods(selectedStation).map((period, index) => (
+                                        <p key={index} style={styles.detailText}>
+                                            <strong>Period {index + 1}:</strong> {period.opened} - {period.closed >= 2026 ? "Present" : period.closed}
+                                        </p>
+                                    ))
+                                ) : (
+                                    <>
+                                        <p style={styles.detailText}><strong>Opened:</strong> {selectedStation.opened}</p>
+                                        <p style={styles.detailText}><strong>Closed:</strong> {selectedStation.closed >= 2026 ? "Present" : selectedStation.closed}</p>
+                                    </>
+                                )}
 
-    <div style={styles.timelinePanel}>
-        <button
-            style={styles.playButton}
-            onClick={() => {
-                if (!isPlaying && currentYear >= 2026) {
-                    setCurrentYear(1830);
-                    yearRef.current = 1830;
-                }
-                setIsPlaying(!isPlaying);
-            }}
-        >
-            {isPlaying ? '⏸' : (currentYear >= 2026 ? '↺' : '▶')}
-        </button>
-
-        <div style={styles.sliderContainer}>
-            <input
-                type="range"
-                min="1830"
-                max="2026"
-                step="0.05"
-                value={currentYear}
-                onChange={(e) => {
-                    const val = parseFloat(e.target.value);
-                    setCurrentYear(val);
-                    yearRef.current = val;
-                    setIsPlaying(false);
-                }}
-                style={styles.slider}
-            />
-
-            <div style={styles.markersWrapper}>
-                {eraMarkers.map((marker) => {
-                    const percent = ((marker.year - 1830) / (2026 - 1830)) * 100;
-                    return (
-                        <div key={marker.year} style={{ ...styles.markerItem, left: `${percent}%` }}>
-                            <div style={styles.markerTick} />
-                            <div style={{
-                                ...styles.markerLabel,
-                                transform: percent === 0 ? 'translateX(0)' : 'translateX(-50%)'
-                            }}>
-                                {marker.label}
+                                {selectedStation.wikipedia && (
+                                    <a href={selectedStation.wikipedia} target="_blank" rel="noopener noreferrer" style={styles.wikiLink}>
+                                        Read more on Wikipedia ↗
+                                    </a>
+                                )}
                             </div>
                         </div>
-                    );
-                })}
+                    )}
+
+                    <div style={styles.disclaimer}>
+                        <p><strong>Notes on Historical Accuracy:</strong></p>
+                        <p>The paths of the railways are generated from crowdsourced OpenStreetMap data. Missing historical data may result in spatial anomalies. Highly specific temporal line detail may not be represented. Lines appear fragmented where they connect to other lines outside of Lancashire.</p>
+                        <p>Stations open and close based on their active serving of passengers. Stations may be missing or misplaced due to lack or inaccuracy of data.</p>
+                        <p>Please consult the <a href="https://github.com/Alfie-sci/RailGraph" style={styles.link}>GitHub README</a> for documentation on data constraints and the graph-stitching methodology.</p>
+                        <p><strong>If you notice any missing data, and would like it to be added, submit an issue on <a href="https://github.com/Alfie-sci/RailGraph" style={styles.link}>GitHub</a></strong></p>
+                    </div>
+                </div>
+            )}
+
+            <div style={styles.timelinePanel}>
+                <button
+                    style={styles.playButton}
+                    onClick={() => {
+                        if (!isPlaying && currentYear >= 2026) {
+                            setCurrentYear(1830);
+                            yearRef.current = 1830;
+                        }
+                        setIsPlaying(!isPlaying);
+                    }}
+                >
+                    {isPlaying ? '⏸' : (currentYear >= 2026 ? '↺' : '▶')}
+                </button>
+
+                <div style={styles.sliderContainer}>
+                    <input
+                        type="range"
+                        min="1830"
+                        max="2026"
+                        step="0.05"
+                        value={currentYear}
+                        onChange={(e) => {
+                            const val = parseFloat(e.target.value);
+                            setCurrentYear(val);
+                            yearRef.current = val;
+                            setIsPlaying(false);
+                        }}
+                        style={styles.slider}
+                    />
+
+                    {/* Timeline tags conditionally hidden on mobile */}
+                    {!isMobile && (
+                        <div style={styles.markersWrapper}>
+                            {eraMarkers.map((marker) => {
+                                const percent = ((marker.year - 1830) / (2026 - 1830)) * 100;
+                                return (
+                                    <div key={marker.year} style={{ ...styles.markerItem, left: `${percent}%` }}>
+                                        <div style={styles.markerTick} />
+                                        <div style={{
+                                            ...styles.markerLabel,
+                                            transform: percent === 0 ? 'translateX(0)' : 'translateX(-50%)'
+                                        }}>
+                                            {marker.label}
+                                        </div>
+                                    </div>
+                                );
+                            })}
+                        </div>
+                    )}
+                </div>
+
+                <div style={styles.yearDisplay}>{Math.floor(currentYear)}</div>
             </div>
         </div>
-
-        <div style={styles.yearDisplay}>{Math.floor(currentYear)}</div>
-    </div>
-</div>
-);
+    );
 }
 
-const styles = {
+const getStyles = (isMobile) => ({
     appContainer: { width: '100vw', height: '100vh', position: 'relative', fontFamily: '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' },
-    infoPanel: { position: 'absolute', top: '24px', left: '24px', width: '320px', backgroundColor: 'rgba(255, 255, 255, 0.9)', backdropFilter: 'blur(8px)', padding: '24px', borderRadius: '12px', zIndex: 10, boxShadow: '0 4px 15px rgba(0,0,0,0.1)', border: '1px solid rgba(255,255,255,0.2)', display: 'flex', flexDirection: 'column' },
-    logo: { height: '100px', width: 'auto', marginBottom: '8px', display: 'block', alignSelf: 'flex-start' },
-    legend: { display: 'flex', flexDirection: 'column', gap: '12px', marginBottom: '24px' },
+
+    // New Styles for the Mobile toggle buttons
+    mobileToggleButton: {
+        position: 'absolute',
+        top: '16px',
+        left: '16px',
+        zIndex: 10,
+        padding: '10px 16px',
+        backgroundColor: 'rgba(255, 255, 255, 0.95)',
+        backdropFilter: 'blur(8px)',
+        border: '1px solid rgba(0,0,0,0.1)',
+        borderRadius: '24px',
+        boxShadow: '0 4px 12px rgba(0,0,0,0.15)',
+        fontWeight: '600',
+        color: '#111827',
+        cursor: 'pointer',
+        display: 'flex',
+        alignItems: 'center',
+        gap: '8px',
+        fontSize: '14px'
+    },
+
+    mobileCloseButton: {
+        alignSelf: 'flex-end',
+        background: 'none',
+        border: 'none',
+        fontSize: '14px',
+        fontWeight: 'bold',
+        cursor: 'pointer',
+        color: '#6b7280',
+        marginBottom: '12px',
+        padding: '4px 8px',
+    },
+
+    infoPanel: {
+        position: 'absolute',
+        top: isMobile ? '12px' : '24px',
+        left: isMobile ? '12px' : '24px',
+        right: isMobile ? '12px' : 'auto',
+        width: isMobile ? 'auto' : '320px',
+        maxHeight: isMobile ? '80vh' : 'calc(100vh - 140px)', // Increased max-height on mobile since it's toggled
+        overflowY: 'auto',
+        backgroundColor: 'rgba(255, 255, 255, 0.95)',
+        backdropFilter: 'blur(8px)',
+        padding: isMobile ? '16px' : '24px',
+        borderRadius: '12px',
+        zIndex: 10,
+        boxShadow: '0 4px 15px rgba(0,0,0,0.1)',
+        border: '1px solid rgba(255,255,255,0.2)',
+        display: 'flex',
+        flexDirection: 'column'
+    },
+
+    logo: { height: isMobile ? '60px' : '100px', width: 'auto', marginBottom: '8px', display: 'block', alignSelf: 'flex-start' },
+    legend: { display: 'flex', flexDirection: 'column', gap: isMobile ? '8px' : '12px', marginBottom: isMobile ? '16px' : '24px' },
     legendItem: { display: 'flex', alignItems: 'center', gap: '10px', fontSize: '14px', fontWeight: '500', color: '#374151' },
     dot: { width: '12px', height: '12px', borderRadius: '50%', display: 'inline-block' },
     stationDot: { width: '10px', height: '10px', borderRadius: '50%', border: '2px solid black', backgroundColor: 'white', display: 'inline-block' },
     hoverTooltip: { marginBottom: '16px', padding: '10px 12px', backgroundColor: '#f3f4f6', borderRadius: '6px', fontSize: '13px', color: '#111827', border: '1px solid #d1d5db', boxShadow: 'inset 0 1px 2px rgba(0,0,0,0.05)' },
     subtitle: { fontSize: '14px', color: '#6b7280', marginTop: 0, marginBottom: '8px', padding: 0, lineHeight: '1.4' },
-    wipNotice: { marginTop: 0, backgroundColor: '#fff7ed', color: '#c2410c', border: '1px solid #fdba74', padding: '10px 12px', borderRadius: '6px', fontSize: '12px', fontWeight: '600', marginBottom: '24px', display: 'flex', alignItems: 'center', lineHeight: '1.4' },
+    wipNotice: { marginTop: 0, backgroundColor: '#fff7ed', color: '#c2410c', border: '1px solid #fdba74', padding: '10px 12px', borderRadius: '6px', fontSize: '12px', fontWeight: '600', marginBottom: isMobile ? '16px' : '24px', display: 'flex', alignItems: 'center', lineHeight: '1.4' },
 
-    // --- FIXED: Added the highlightFlash animation ---
     selectedStationBox: {
         marginBottom: '16px',
         backgroundColor: '#f9fafb',
@@ -436,13 +527,46 @@ const styles = {
     wikiLink: { marginTop: '8px', color: '#0056b3', textDecoration: 'none', fontWeight: '600', fontSize: '13px' },
     disclaimer: { marginTop: 'auto', paddingTop: '16px', borderTop: '1px solid #e5e7eb', fontSize: '11px', color: '#9ca3af', lineHeight: '1.5' },
     link: { color: '#6b7280', textDecoration: 'underline' },
-    timelinePanel: { position: 'absolute', bottom: '40px', left: '50%', transform: 'translateX(-50%)', width: '90%', maxWidth: '800px', backgroundColor: 'rgba(255, 255, 255, 0.9)', backdropFilter: 'blur(8px)', padding: '16px 24px', borderRadius: '16px', zIndex: 10, boxShadow: '0 4px 25px rgba(0,0,0,0.15)', border: '1px solid rgba(255,255,255,0.2)', display: 'flex', alignItems: 'center', gap: '20px' },
-    playButton: { width: '48px', height: '48px', display: 'flex', alignItems: 'center', justifyContent: 'center', backgroundColor: '#111827', color: 'white', border: 'none', borderRadius: '50%', cursor: 'pointer', fontSize: '18px', transition: 'transform 0.1s ease', flexShrink: 0 },
-    yearDisplay: { fontSize: '32px', fontWeight: '800', color: '#111827', fontVariantNumeric: 'tabular-nums', minWidth: '80px', textAlign: 'right' },
-    sliderContainer: { position: 'relative', flexGrow: 1, display: 'flex', flexDirection: 'column', justifyContent: 'center', paddingBottom: '24px', paddingTop: '10px' },
+
+    timelinePanel: {
+        position: 'absolute',
+        bottom: isMobile ? '16px' : '40px',
+        left: '50%',
+        transform: 'translateX(-50%)',
+        width: isMobile ? 'calc(100% - 24px)' : '90%',
+        maxWidth: '800px',
+        backgroundColor: 'rgba(255, 255, 255, 0.9)',
+        backdropFilter: 'blur(8px)',
+        padding: isMobile ? '12px 16px' : '16px 24px',
+        borderRadius: '16px',
+        zIndex: 10,
+        boxShadow: '0 4px 25px rgba(0,0,0,0.15)',
+        border: '1px solid rgba(255,255,255,0.2)',
+        display: 'flex',
+        alignItems: 'center',
+        gap: isMobile ? '12px' : '20px'
+    },
+
+    playButton: {
+        width: isMobile ? '36px' : '48px',
+        height: isMobile ? '36px' : '48px',
+        display: 'flex', alignItems: 'center', justifyContent: 'center', backgroundColor: '#111827', color: 'white', border: 'none', borderRadius: '50%', cursor: 'pointer',
+        fontSize: isMobile ? '14px' : '18px',
+        transition: 'transform 0.1s ease', flexShrink: 0
+    },
+
+    yearDisplay: {
+        fontSize: isMobile ? '20px' : '32px',
+        fontWeight: '800', color: '#111827', fontVariantNumeric: 'tabular-nums',
+        minWidth: isMobile ? '45px' : '80px',
+        textAlign: 'right'
+    },
+
+    sliderContainer: { position: 'relative', flexGrow: 1, display: 'flex', flexDirection: 'column', justifyContent: 'center', paddingBottom: isMobile ? '0' : '24px', paddingTop: isMobile ? '0' : '10px' },
     slider: { width: '100%', cursor: 'pointer', accentColor: '#111827', margin: 0, zIndex: 2 },
     markersWrapper: { position: 'absolute', top: '25px', left: '10px', right: '10px', height: '20px', pointerEvents: 'none' },
     markerItem: { position: 'absolute', top: 0 },
     markerTick: { position: 'absolute', left: 0, transform: 'translateX(-50%)', width: '2px', height: '6px', backgroundColor: '#9ca3af' },
+
     markerLabel: { position: 'absolute', top: '10px', left: 0, fontSize: '11px', fontWeight: '600', color: '#6b7280', whiteSpace: 'nowrap' }
-};
+});
