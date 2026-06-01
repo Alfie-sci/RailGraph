@@ -1,4 +1,6 @@
-# RailGraph 🚂
+<div align="center">
+  <img src="logo.svg" alt="RailGraph Logo" width="600" />
+</div>
 
 A dynamic, WebGL-powered historical chronology of Lancashire's railway network.
 
