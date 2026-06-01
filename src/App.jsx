@@ -4,6 +4,7 @@ import { TripsLayer } from '@deck.gl/geo-layers';
 import { ScatterplotLayer } from '@deck.gl/layers';
 import Map from 'react-map-gl/maplibre';
 import 'maplibre-gl/dist/maplibre-gl.css';
+import logo from './assets/logo.svg';
 
 const INITIAL_VIEW_STATE = {
     longitude: -2.702,
@@ -288,7 +289,7 @@ export default function App() {
             </DeckGL>
 
             <div style={styles.infoPanel}>
-                <img src="/logo.svg" alt="RailGraph Logo" style={styles.logo} />
+                <img src={logo} alt="RailGraph Logo" style={styles.logo} />
                 <p style={styles.subtitle}>Historical Chronology of Lancashire's Railways</p>
                 <div style={styles.wipNotice}>
                     🚧 Work in progress, data will improve and more counties will be added in the future.
