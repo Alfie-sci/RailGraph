@@ -15,6 +15,7 @@ The goal of this map is to provide an intuitive "time-machine" interface, allowi
 ## 🔬 Future Scope
 * Purify data so that line drawing animations are as smooth and accurate as possible
 * Add other counties
+* Add different colours for passenger, freight only and heritage lines
 
 ## 🛠️ Tech Stack
 * **Frontend Framework:** React, Vite
