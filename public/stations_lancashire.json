@@ -356,16 +356,6 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Banks railway station"
   },
   {
-    "name": "Upholland",
-    "coordinates": [
-      -2.7410475,
-      53.5284097
-    ],
-    "opened": 1848,
-    "closed": 2050,
-    "wikipedia": "https://en.wikipedia.org/wiki/Upholland railway station"
-  },
-  {
     "name": "White Bear",
     "coordinates": [
       -2.6065607,
@@ -528,16 +518,6 @@
     "opened": 1846,
     "closed": 1961,
     "wikipedia": "https://en.wikipedia.org/wiki/Wrea_Green_railway_station"
-  },
-  {
-    "name": "Delph",
-    "coordinates": [
-      -2.8382042,
-      53.7013043
-    ],
-    "opened": 1851,
-    "closed": 1955,
-    "wikipedia": "https://en.wikipedia.org/wiki/Delph_railway_station"
   },
   {
     "name": "Hoole",
@@ -1433,5 +1413,33 @@
       "opened": 1883,
       "closed": 1930,
       "wikipedia": "https://en.wikipedia.org/wiki/Glasson_Dock_railway_station"
+    },
+    {
+      "name": "Britannia",
+      "opened": 1881,
+      "closed": 1917,
+      "coordinates": [-2.1790, 53.6898],
+      "wikipedia": "https://en.wikipedia.org/wiki/Britannia_railway_station"
+    },
+    {
+      "name": "Shawforth",
+      "opened": 1881,
+      "closed": 1947,
+      "coordinates": [-2.1665, 53.6812],
+      "wikipedia": "https://en.wikipedia.org/wiki/Shawforth_railway_station"
+    },
+    {
+      "name": "Facit",
+      "opened": 1870,
+      "closed": 1947,
+      "coordinates": [-2.1726, 53.6682],
+      "wikipedia": "https://en.wikipedia.org/wiki/Facit_railway_station"
+    },
+    {
+      "name": "Whitworth",
+      "opened": 1870,
+      "closed": 1947,
+      "coordinates": [-2.1780, 53.6559],
+      "wikipedia": "https://en.wikipedia.org/wiki/Whitworth_railway_station"
     }
 ]
