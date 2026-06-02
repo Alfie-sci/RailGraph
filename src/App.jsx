@@ -48,7 +48,6 @@ export default function App() {
     const [hoverInfo, setHoverInfo] = useState(null);
     const [selectedStation, setSelectedStation] = useState(null);
 
-    // Mobile detection and panel state
     const [isMobile, setIsMobile] = useState(
         typeof window !== 'undefined' ? window.innerWidth < 768 : false
     );
@@ -306,30 +305,42 @@ export default function App() {
                 <Map mapStyle={osmMapStyle} />
             </DeckGL>
 
-            {/* Mobile Toggle Button */}
             {isMobile && !isMobilePanelOpen ? (
                 <button
                     style={styles.mobileToggleButton}
                     onClick={() => setIsMobilePanelOpen(true)}
                 >
-                    ℹ️ Map Info
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <line x1="12" y1="16" x2="12" y2="12"></line>
+                        <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                    </svg>
+                    Map Info
                 </button>
             ) : (
                 <div style={styles.infoPanel}>
-                    {/* Close Button Inside Panel (Mobile Only) */}
                     {isMobile && (
                         <button
                             style={styles.mobileCloseButton}
                             onClick={() => setIsMobilePanelOpen(false)}
                         >
-                            ✕ Close
+                            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                                <line x1="18" y1="6" x2="6" y2="18"></line>
+                                <line x1="6" y1="6" x2="18" y2="18"></line>
+                            </svg>
+                            Close
                         </button>
                     )}
 
                     <img src={logo} alt="RailGraph Logo" style={styles.logo} />
                     <p style={styles.subtitle}>Historical Chronology of Lancashire's Railways</p>
                     <div style={styles.wipNotice}>
-                        🚧 Work in progress, data will improve and more counties will be added in the future.
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0, marginRight: '8px' }}>
+                            <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+                            <line x1="12" y1="9" x2="12" y2="13"></line>
+                            <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                        </svg>
+                        Work in progress, data will improve and more counties will be added in the future.
                     </div>
 
                     <div style={styles.legend}>
@@ -354,7 +365,12 @@ export default function App() {
                         <div key={selectedStation.name} style={styles.selectedStationBox}>
                             <div style={styles.selectedStationHeader}>
                                 <h3 style={styles.selectedStationTitle}>{selectedStation.name}</h3>
-                                <button style={styles.closeButton} onClick={() => setSelectedStation(null)}>✕</button>
+                                <button style={styles.closeButton} onClick={() => setSelectedStation(null)}>
+                                    <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" strokeWidth="2" fill="none" strokeLinecap="round" strokeLinejoin="round">
+                                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                                    </svg>
+                                </button>
                             </div>
                             <div style={styles.selectedStationBody}>
                                 {getStationPeriods(selectedStation).length > 1 ? (
@@ -400,7 +416,20 @@ export default function App() {
                         setIsPlaying(!isPlaying);
                     }}
                 >
-                    {isPlaying ? '⏸' : (currentYear >= 2026 ? '↺' : '▶')}
+                    {isPlaying ? (
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                            <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>
+                        </svg>
+                    ) : currentYear >= 2026 ? (
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                            <polyline points="1 4 1 10 7 10"></polyline>
+                            <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path>
+                        </svg>
+                    ) : (
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                            <path d="M8 5v14l11-7z"/>
+                        </svg>
+                    )}
                 </button>
 
                 <div style={styles.sliderContainer}>
@@ -419,7 +448,6 @@ export default function App() {
                         style={styles.slider}
                     />
 
-                    {/* Timeline tags conditionally hidden on mobile */}
                     {!isMobile && (
                         <div style={styles.markersWrapper}>
                             {eraMarkers.map((marker) => {
@@ -447,9 +475,9 @@ export default function App() {
 }
 
 const getStyles = (isMobile) => ({
-    appContainer: { width: '100vw', height: '100vh', position: 'relative', fontFamily: '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' },
+    // 100dvh recalculates height to ignore mobile browser search bars natively
+    appContainer: { width: '100vw', height: '100dvh', position: 'relative', fontFamily: '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' },
 
-    // New Styles for the Mobile toggle buttons
     mobileToggleButton: {
         position: 'absolute',
         top: '16px',
@@ -480,6 +508,9 @@ const getStyles = (isMobile) => ({
         color: '#6b7280',
         marginBottom: '12px',
         padding: '4px 8px',
+        display: 'flex',
+        alignItems: 'center',
+        gap: '6px'
     },
 
     infoPanel: {
@@ -488,7 +519,7 @@ const getStyles = (isMobile) => ({
         left: isMobile ? '12px' : '24px',
         right: isMobile ? '12px' : 'auto',
         width: isMobile ? 'auto' : '320px',
-        maxHeight: isMobile ? '80vh' : 'calc(100vh - 140px)', // Increased max-height on mobile since it's toggled
+        maxHeight: isMobile ? '80dvh' : 'calc(100dvh - 140px)',
         overflowY: 'auto',
         backgroundColor: 'rgba(255, 255, 255, 0.95)',
         backdropFilter: 'blur(8px)',
@@ -508,7 +539,8 @@ const getStyles = (isMobile) => ({
     stationDot: { width: '10px', height: '10px', borderRadius: '50%', border: '2px solid black', backgroundColor: 'white', display: 'inline-block' },
     hoverTooltip: { marginBottom: '16px', padding: '10px 12px', backgroundColor: '#f3f4f6', borderRadius: '6px', fontSize: '13px', color: '#111827', border: '1px solid #d1d5db', boxShadow: 'inset 0 1px 2px rgba(0,0,0,0.05)' },
     subtitle: { fontSize: '14px', color: '#6b7280', marginTop: 0, marginBottom: '8px', padding: 0, lineHeight: '1.4' },
-    wipNotice: { marginTop: 0, backgroundColor: '#fff7ed', color: '#c2410c', border: '1px solid #fdba74', padding: '10px 12px', borderRadius: '6px', fontSize: '12px', fontWeight: '600', marginBottom: isMobile ? '16px' : '24px', display: 'flex', alignItems: 'center', lineHeight: '1.4' },
+
+    wipNotice: { marginTop: 0, backgroundColor: '#fff7ed', color: '#c2410c', border: '1px solid #fdba74', padding: '10px 12px', borderRadius: '6px', fontSize: '12px', fontWeight: '600', marginBottom: isMobile ? '16px' : '24px', display: 'flex', alignItems: 'flex-start', lineHeight: '1.4' },
 
     selectedStationBox: {
         marginBottom: '16px',
@@ -521,16 +553,17 @@ const getStyles = (isMobile) => ({
 
     selectedStationHeader: { display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '8px' },
     selectedStationTitle: { fontSize: '16px', fontWeight: 'bold', margin: '0', color: '#111827' },
-    closeButton: { background: 'none', border: 'none', fontSize: '16px', cursor: 'pointer', color: '#6b7280', padding: '0', lineHeight: '1' },
+    closeButton: { background: 'none', border: 'none', fontSize: '16px', cursor: 'pointer', color: '#6b7280', padding: '0', lineHeight: '1', display: 'flex' },
     selectedStationBody: { display: 'flex', flexDirection: 'column', gap: '4px' },
     detailText: { margin: '0', fontSize: '13px', color: '#4b5563' },
     wikiLink: { marginTop: '8px', color: '#0056b3', textDecoration: 'none', fontWeight: '600', fontSize: '13px' },
     disclaimer: { marginTop: 'auto', paddingTop: '16px', borderTop: '1px solid #e5e7eb', fontSize: '11px', color: '#9ca3af', lineHeight: '1.5' },
     link: { color: '#6b7280', textDecoration: 'underline' },
 
+    // env(safe-area-inset-bottom) forces the panel above mobile navigation gestures
     timelinePanel: {
         position: 'absolute',
-        bottom: isMobile ? '16px' : '40px',
+        bottom: isMobile ? 'calc(16px + env(safe-area-inset-bottom))' : 'calc(40px + env(safe-area-inset-bottom))',
         left: '50%',
         transform: 'translateX(-50%)',
         width: isMobile ? 'calc(100% - 24px)' : '90%',
@@ -551,7 +584,6 @@ const getStyles = (isMobile) => ({
         width: isMobile ? '36px' : '48px',
         height: isMobile ? '36px' : '48px',
         display: 'flex', alignItems: 'center', justifyContent: 'center', backgroundColor: '#111827', color: 'white', border: 'none', borderRadius: '50%', cursor: 'pointer',
-        fontSize: isMobile ? '14px' : '18px',
         transition: 'transform 0.1s ease', flexShrink: 0
     },
 
