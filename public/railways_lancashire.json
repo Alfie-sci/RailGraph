@@ -38507,9 +38507,9 @@
     ]
   },
   {
-    "name": "South West Preston Triangle",
-    "opened": 1850,
-    "closed": 2050,
+    "name": "West Lancashire Railway (Preston to Southport line)",
+    "opened": 1882,
+    "closed": 1964,
     "paths": [
       [
         [
@@ -42008,7 +42008,7 @@
   },
   {
     "name": "Heysham Power Station",
-    "opened": 1850,
+    "opened": 1970,
     "closed": 2050,
     "paths": [
       [

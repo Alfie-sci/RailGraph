@@ -397,7 +397,7 @@ export default function App() {
 
                     <div style={styles.disclaimer}>
                         <p><strong>Notes on Historical Accuracy:</strong></p>
-                        <p>The paths of the railways are generated from crowdsourced OpenStreetMap data. Missing historical data may result in spatial anomalies. Highly specific temporal line detail may not be represented. Lines appear fragmented where they connect to other lines outside of Lancashire.</p>
+                        <p>The paths of the railways are generated from crowdsourced OpenStreetMap data. Missing historical data may result in spatial anomalies. Highly specific temporal line detail (sich as sidings) may not be represented. Lines currently appear fragmented where they connect to other lines outside of Lancashire.</p>
                         <p>Stations open and close based on their active serving of passengers. Stations may be missing or misplaced due to lack or inaccuracy of data.</p>
                         <p>Please consult the <a href="https://github.com/Alfie-sci/RailGraph" style={styles.link}>GitHub README</a> for documentation on data constraints and the graph-stitching methodology.</p>
                         <p><strong>If you notice any missing data, and would like it to be added, submit an issue on <a href="https://github.com/Alfie-sci/RailGraph" style={styles.link}>GitHub</a></strong></p>
