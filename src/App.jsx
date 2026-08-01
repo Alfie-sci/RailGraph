@@ -6,6 +6,10 @@ import Map from 'react-map-gl/maplibre';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import logo from './assets/logo.svg';
 
+// Add or remove your processed counties here!
+// The app will look for `/railways_[county].json` and `/stations_[county].json`
+const COUNTIES = ['lancashire', 'cumbria'];
+
 const INITIAL_VIEW_STATE = {
     longitude: -2.702,
     latitude: 53.801,
@@ -67,21 +71,40 @@ export default function App() {
     }, []);
 
     useEffect(() => {
-        Promise.all([
-            fetch('/railways_lancashire.json')
+        // Create an array of fetch promises for all counties' railway files
+        const railwayPromises = COUNTIES.map(county =>
+            fetch(`/railways_${county}.json`)
                 .then(res => {
-                    if (!res.ok) throw new Error("Railways file not found");
+                    if (!res.ok) {
+                        console.warn(`Railways file not found for ${county}, skipping.`);
+                        return [];
+                    }
                     return res.json();
-                }),
-            fetch('/stations_lancashire.json')
+                })
+                .catch(() => [])
+        );
+
+        // Create an array of fetch promises for all counties' station files
+        const stationPromises = COUNTIES.map(county =>
+            fetch(`/stations_${county}.json`)
                 .then(res => {
                     if (!res.ok) return [];
                     return res.json();
                 })
                 .catch(() => [])
+        );
+
+        // Wait for ALL files across ALL counties to download concurrently
+        Promise.all([
+            Promise.all(railwayPromises),
+            Promise.all(stationPromises)
         ])
-            .then(([railDataRes, stationDataRes]) => {
-                const transformedData = railDataRes.flatMap(line => {
+            .then(([railDataArrays, stationDataArrays]) => {
+                // Flatten the arrays of arrays into single massive datasets
+                const combinedRailData = railDataArrays.flat();
+                const combinedStationData = stationDataArrays.flat();
+
+                const transformedData = combinedRailData.flatMap(line => {
                     const openYear = line.opened;
                     const closeYear = line.closed;
                     const startYear = openYear - 5;
@@ -131,7 +154,7 @@ export default function App() {
 
                 const validLines = transformedData.filter(d => d.path.length > 1);
                 setRailData(validLines);
-                setStationData(stationDataRes);
+                setStationData(combinedStationData);
             })
             .catch(error => console.error("Error loading data:", error));
     }, []);
@@ -333,7 +356,7 @@ export default function App() {
                     )}
 
                     <img src={logo} alt="RailGraph Logo" style={styles.logo} />
-                    <p style={styles.subtitle}>Historical Chronology of Lancashire's Railways</p>
+                    <p style={styles.subtitle}>Historical Chronology of Great Britain's Railways</p>
                     <div style={styles.wipNotice}>
                         <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0, marginRight: '8px' }}>
                             <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
@@ -397,7 +420,7 @@ export default function App() {
 
                     <div style={styles.disclaimer}>
                         <p><strong>Notes on Historical Accuracy:</strong></p>
-                        <p>The paths of the railways are generated from crowdsourced OpenStreetMap data. Missing historical data may result in spatial anomalies. Highly specific temporal line detail (sich as sidings) may not be represented. Lines currently appear fragmented where they connect to other lines outside of Lancashire.</p>
+                        <p>The paths of the railways are generated from crowdsourced OpenStreetMap data. Missing historical data may result in spatial anomalies. Highly specific temporal line detail (such as sidings) may not be represented. Lines currently appear fragmented where they connect to other lines outside of Lancashire.</p>
                         <p>Stations open and close based on their active serving of passengers. Stations may be missing or misplaced due to lack or inaccuracy of data.</p>
                         <p>Please consult the <a href="https://github.com/Alfie-sci/RailGraph" style={styles.link}>GitHub README</a> for documentation on data constraints and the graph-stitching methodology.</p>
                         <p><strong>If you notice any missing data, and would like it to be added, submit an issue on <a href="https://github.com/Alfie-sci/RailGraph" style={styles.link}>GitHub</a></strong></p>
@@ -475,7 +498,6 @@ export default function App() {
 }
 
 const getStyles = (isMobile) => ({
-    // 100dvh recalculates height to ignore mobile browser search bars natively
     appContainer: { width: '100vw', height: '100dvh', position: 'relative', fontFamily: '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' },
 
     mobileToggleButton: {
@@ -560,7 +582,6 @@ const getStyles = (isMobile) => ({
     disclaimer: { marginTop: 'auto', paddingTop: '16px', borderTop: '1px solid #e5e7eb', fontSize: '11px', color: '#9ca3af', lineHeight: '1.5' },
     link: { color: '#6b7280', textDecoration: 'underline' },
 
-    // env(safe-area-inset-bottom) forces the panel above mobile navigation gestures
     timelinePanel: {
         position: 'absolute',
         bottom: isMobile ? 'calc(16px + env(safe-area-inset-bottom))' : 'calc(40px + env(safe-area-inset-bottom))',
