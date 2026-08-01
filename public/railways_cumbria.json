@@ -1,7 +1,7 @@
 [
   {
     "name": "West Coast Main Line",
-    "opened": 1850,
+    "opened": 1846,
     "closed": 2050,
     "paths": [
       [
@@ -16944,7 +16944,7 @@
   },
   {
     "name": "Newcastle and Carlisle Railway",
-    "opened": 1850,
+    "opened": 1839,
     "closed": 2050,
     "paths": [
       [
@@ -20301,7 +20301,7 @@
   },
   {
     "name": "Settle-Carlisle Railway",
-    "opened": 1850,
+    "opened": 1875,
     "closed": 2050,
     "paths": [
       [
@@ -31490,7 +31490,7 @@
   },
   {
     "name": "Lakes Line",
-    "opened": 1850,
+    "opened": 1847,
     "closed": 2050,
     "paths": [
       [
@@ -32527,8 +32527,8 @@
   },
   {
     "name": "Ingleton Branch",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1861,
+    "closed": 1967,
     "paths": [
       [
         [
@@ -33390,8 +33390,8 @@
   },
   {
     "name": "Eden Valley Railway",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1858,
+    "closed": 1962,
     "paths": [
       [
         [
@@ -34067,7 +34067,7 @@
   },
   {
     "name": "Furness Line",
-    "opened": 1850,
+    "opened": 1857,
     "closed": 2050,
     "paths": [
       [
@@ -39331,8 +39331,8 @@
     ]
   },
   {
-    "name": "Carnforth Barrow and Carlisle Line",
-    "opened": 1850,
+    "name": "Cumbrian Coast Line",
+    "opened": 1844,
     "closed": 2050,
     "paths": [
       [
@@ -47023,8 +47023,8 @@
   },
   {
     "name": "Barrow Dock Loop",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1876,
+    "closed": 1963,
     "paths": [
       [
         [
@@ -47100,8 +47100,8 @@
   },
   {
     "name": "Ramsden Dock Branch",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1881,
+    "closed": 1990,
     "paths": [
       [
         [
@@ -48071,8 +48071,8 @@
   },
   {
     "name": "Piel Branch",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1846,
+    "closed": 1936,
     "paths": [
       [
         [
@@ -48252,7 +48252,7 @@
   },
   {
     "name": "Cumbrian Coast Line",
-    "opened": 1850,
+    "opened": 1844,
     "closed": 2050,
     "paths": [
       [
@@ -59621,7 +59621,7 @@
   },
   {
     "name": "Irt Viaduct",
-    "opened": 1850,
+    "opened": 1844,
     "closed": 2050,
     "paths": [
       [
@@ -59648,8 +59648,8 @@
   },
   {
     "name": "Calva to Siddick Junction",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1879,
+    "closed": 1992,
     "paths": [
       [
         [
@@ -59716,9 +59716,9 @@
     ]
   },
   {
-    "name": "Silloth Branch",
-    "opened": 1850,
-    "closed": 2050,
+    "name": "Carlisle and Silloth Bay Railway",
+    "opened": 1856,
+    "closed": 1964,
     "paths": [
       [
         [
@@ -60457,9 +60457,9 @@
     ]
   },
   {
-    "name": "Solway Branch",
-    "opened": 1850,
-    "closed": 2050,
+    "name": "Solway Junction Railway",
+    "opened": 1869,
+    "closed": 1931,
     "paths": [
       [
         [
@@ -61714,7 +61714,7 @@
     ]
   },
   {
-    "name": "Annan Branch",
+    "name": "Solway Junction Railway",
     "opened": 1850,
     "closed": 2050,
     "paths": [
