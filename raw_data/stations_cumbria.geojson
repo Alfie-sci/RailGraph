@@ -1,0 +1,2920 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-08-01T10:45:02Z",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10288172",
+        "name": "Carlisle",
+        "naptan:AtcoCode": "9100CARLILE",
+        "network": "National Rail",
+        "network:website": "https://www.nationalrail.co.uk/stations/car/",
+        "network:wikidata": "Q26334",
+        "operator": "Avanti West Coast",
+        "public_transport": "station",
+        "railway": "station",
+        "ref:crs": "CAR",
+        "train": "yes",
+        "wikidata": "Q2792535",
+        "wikipedia": "en:Carlisle railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.9330473,
+          54.8902575
+        ]
+      },
+      "id": "node/10288172"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/20971090",
+        "name": "Armathwaite",
+        "naptan:AtcoCode": "9100ARMTHWT",
+        "network": "National Rail",
+        "network:website": "https://www.nationalrail.co.uk/stations/awt/",
+        "network:wikidata": "Q26334",
+        "operator": "Northern Trains",
+        "operator:website": "https://www.northernrailway.co.uk/stations/armathwaite",
+        "operator:wikidata": "Q85789775",
+        "public_transport": "station",
+        "railway": "station",
+        "ref:crs": "AWT",
+        "source": "OS_OpenData_StreetView",
+        "wheelchair": "limited",
+        "wikidata": "Q2444747",
+        "wikipedia": "en:Armathwaite railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.7720801,
+          54.809435
+        ]
+      },
+      "id": "node/20971090"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/20971092",
+        "name": "Lazonby and Kirkoswald",
+        "naptan:AtcoCode": "9100LAZKRKO",
+        "network": "National Rail",
+        "network:website": "https://www.nationalrail.co.uk/stations/lzb/",
+        "network:wikidata": "Q26334",
+        "operator": "Northern Trains",
+        "operator:website": "https://www.northernrailway.co.uk/stations/lazonby-kirkoswald",
+        "operator:wikidata": "Q85789775",
+        "public_transport": "station",
+        "railway": "station",
+        "ref:crs": "LZB",
+        "source": "NPE",
+        "wikidata": "Q1973653",
+        "wikipedia": "en:Lazonby & Kirkoswald railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.7036908,
+          54.7508153
+        ]
+      },
+      "id": "node/20971092"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/20971095",
+        "name": "Langwathby",
+        "naptan:AtcoCode": "9100LWBY",
+        "network": "National Rail",
+        "network:website": "https://www.nationalrail.co.uk/stations/lgw/",
+        "network:wikidata": "Q26334",
+        "operator": "Northern Trains",
+        "operator:website": "https://www.northernrailway.co.uk/stations/langwathby",
+        "operator:wikidata": "Q85789775",
+        "public_transport": "station",
+        "railway": "station",
+        "ref:crs": "LGW",
+        "source": "NPE",
+        "toilets": "no",
+        "train": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q2035773",
+        "wikipedia": "en:Langwathby railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.6635574,
+          54.6943632
+        ]
+      },
+      "id": "node/20971095"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/20972511",
+        "image": "https://www.geograph.org.uk/photo/6076039",
+        "name": "Garsdale",
+        "naptan:AtcoCode": "9100GARSDLE",
+        "network": "National Rail",
+        "network:website": "https://www.nationalrail.co.uk/stations/gsd/",
+        "network:wikidata": "Q26334",
+        "operator": "Northern Trains",
+        "operator:website": "https://www.northernrailway.co.uk/stations/garsdale",
+        "operator:wikidata": "Q85789775",
+        "public_transport": "station",
+        "railway": "station",
+        "ref:crs": "GSD",
+        "source": "NPE",
+        "wikidata": "Q2145153",
+        "wikipedia": "en:Garsdale railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.3263682,
+          54.3214617
+        ]
+      },
+      "id": "node/20972511"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/20975586",
+        "name": "Dent",
+        "naptan:AtcoCode": "9100DENT",
+        "network": "National Rail",
+        "network:website": "https://www.nationalrail.co.uk/stations/dnt/",
+        "network:wikidata": "Q26334",
+        "operator": "Northern Trains",
+        "operator:website": "https://www.northernrailway.co.uk/stations/dent",
+        "operator:wikidata": "Q85789775",
+        "public_transport": "station",
+        "railway": "station",
+        "ref:crs": "DNT",
+        "source": "NPE",
+        "train": "yes",
+        "wikidata": "Q2319302",
+        "wikipedia": "en:Dent railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.3636343,
+          54.2825661
+        ]
+      },
+      "id": "node/20975586"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/21042440",
+        "addr:city": "Staveley",
+        "addr:postcode": "LA8 9NG",
+        "addr:street": "Station Road",
+        "alt_name": "Staveley (Cumbria)",
+        "name": "Staveley",
+        "naptan:AtcoCode": "9100STAVELY",
+        "network": "National Rail",
+        "network:website": "https://www.nationalrail.co.uk/stations/svl/",
+        "network:wikidata": "Q26334",
+        "operator": "Northern Trains",
+        "operator:website": "https://www.northernrailway.co.uk/stations/staveley-cumbria",
+        "operator:wikidata": "Q85789775",
+        "public_transport": "station",
+        "railway": "station",
+        "ref:crs": "SVL",
+        "wheelchair": "no",
+        "wikidata": "Q2032914",
+        "wikipedia": "en:Staveley railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.8190719,
+          54.3756184
+        ]
+      },
+      "id": "node/21042440"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/21664243",
+        "abandoned:railway": "station",
+        "name": "Barbon",
+        "source": "NPE",
+        "wikidata": "Q4859706"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.5693652,
+          54.2363138
+        ]
+      },
+      "id": "node/21664243"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/21664291",
+        "abandoned:railway": "station",
+        "name": "Sedbergh",
+        "source": "NPE",
+        "wikidata": "Q7445155"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.5500763,
+          54.3211962
+        ]
+      },
+      "id": "node/21664291"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/30747794",
+        "name": "Warcop",
+        "railway": "station",
+        "usage": "tourism",
+        "wikidata": "Q7968900"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.3825907,
+          54.5354896
+        ]
+      },
+      "id": "node/30747794"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/30748013",
+        "abandoned:railway": "station",
+        "name": "Appleby East",
+        "wikidata": "Q4781305",
+        "wikipedia": "en:Appleby East railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4838184,
+          54.5809427
+        ]
+      },
+      "id": "node/30748013"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/30750687",
+        "end_date": "1962-01-22",
+        "name": "Kirkby Stephen East",
+        "operator": "Stainmore Railway",
+        "public_transport": "station",
+        "railway": "station",
+        "source": "NPE",
+        "start_date": "1861-08-08",
+        "usage": "tourism",
+        "wikidata": "Q3096693",
+        "wikipedia": "en:Kirkby Stephen East railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.357978,
+          54.4625907
+        ]
+      },
+      "id": "node/30750687"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/31390792",
+        "abandoned:railway": "station",
+        "name": "Heversham",
+        "source": "npe",
+        "source:name": "NPE",
+        "wikidata": "Q97186872",
+        "wikipedia": "en:Heversham railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.7726122,
+          54.2371976
+        ]
+      },
+      "id": "node/31390792"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/48393249",
+        "alt_name": "Cark",
+        "name": "Cark and Cartmel",
+        "naptan:AtcoCode": "9100CARK",
+        "network": "National Rail",
+        "network:website": "https://www.nationalrail.co.uk/stations/cak/",
+        "network:wikidata": "Q26334",
+        "operator": "Northern Trains",
+        "operator:website": "https://www.northernrailway.co.uk/stations/cark-cartmel",
+        "operator:wikidata": "Q85789775",
+        "public_transport": "station",
+        "railway": "station",
+        "ref:crs": "CAK",
+        "wikidata": "Q2229171",
+        "wikipedia": "en:Cark & Cartmel railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.9740018,
+          54.1779678
+        ]
+      },
+      "id": "node/48393249"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/48393605",
+        "alt_name": "Dalton-in-Furness",
+        "name": "Dalton",
+        "naptan:AtcoCode": "9100DALTON",
+        "network": "National Rail",
+        "network:website": "https://www.nationalrail.co.uk/stations/dlt/",
+        "network:wikidata": "Q26334",
+        "operator": "Northern Trains",
+        "operator:website": "https://www.northernrailway.co.uk/stations/dalton-cumbria",
+        "operator:wikidata": "Q85789775",
+        "public_transport": "station",
+        "railway": "station",
+        "ref:crs": "DLT",
+        "source": "npe",
+        "train": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q3152097",
+        "wikipedia": "en:Dalton railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.1788418,
+          54.1542369
+        ]
+      },
+      "id": "node/48393605"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/48394166",
+        "abandoned:railway": "station",
+        "name": "Ramsden Dock",
+        "source": "OS 1:25k",
+        "wikidata": "Q20128017",
+        "wikipedia": "en:Ramsden Dock railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.2279175,
+          54.0951868
+        ]
+      },
+      "id": "node/48394166"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/48394378",
+        "name": "Foxfield",
+        "naptan:AtcoCode": "9100FOXFILD",
+        "network": "National Rail",
+        "network:website": "https://www.nationalrail.co.uk/stations/fox/",
+        "network:wikidata": "Q26334",
+        "operator": "Northern Trains",
+        "operator:website": "https://www.northernrailway.co.uk/stations/foxfield",
+        "operator:wikidata": "Q85789775",
+        "public_transport": "station",
+        "railway": "station",
+        "ref:crs": "FOX",
+        "source": "npe",
+        "train": "yes",
+        "wikidata": "Q2206984",
+        "wikipedia": "en:Foxfield railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.2159351,
+          54.2585965
+        ]
+      },
+      "id": "node/48394378"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/48394585",
+        "name": "Silecroft",
+        "naptan:AtcoCode": "9100SILCRFT",
+        "network": "National Rail",
+        "network:website": "https://www.nationalrail.co.uk/stations/sic/",
+        "network:wikidata": "Q26334",
+        "operator": "Northern Trains",
+        "operator:website": "https://www.northernrailway.co.uk/stations/silecroft",
+        "operator:wikidata": "Q85789775",
+        "public_transport": "station",
+        "railway": "station",
+        "ref:crs": "SIC",
+        "request_stop": "yes",
+        "source": "npe",
+        "train": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q2587065",
+        "wikipedia": "en:Silecroft railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.3346818,
+          54.2260891
+        ]
+      },
+      "id": "node/48394585"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/48827409",
+        "name": "Seascale",
+        "naptan:AtcoCode": "9100SEASCAL",
+        "network": "National Rail",
+        "network:website": "https://www.nationalrail.co.uk/stations/ssc/",
+        "network:wikidata": "Q26334",
+        "operator": "Northern Trains",
+        "operator:website": "https://www.northernrailway.co.uk/stations/seascale",
+        "operator:wikidata": "Q85789775",
+        "public_transport": "stop_position",
+        "railway": "station",
+        "ref:crs": "SSC",
+        "source": "npe",
+        "train": "yes",
+        "wikidata": "Q2605327",
+        "wikipedia": "en:Seascale railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.4851711,
+          54.3962884
+        ]
+      },
+      "id": "node/48827409"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/48827461",
+        "name": "Nethertown",
+        "naptan:AtcoCode": "9100NETHRTN",
+        "network": "National Rail",
+        "network:website": "https://www.nationalrail.co.uk/stations/nrt/",
+        "network:wikidata": "Q26334",
+        "operator": "Northern Trains",
+        "operator:website": "https://www.northernrailway.co.uk/stations/nethertown",
+        "operator:wikidata": "Q85789775",
+        "public_transport": "stop_position",
+        "railway": "station",
+        "ref:crs": "NRT",
+        "request_stop": "yes",
+        "source": "npe",
+        "train": "yes",
+        "wikidata": "Q1901274",
+        "wikipedia": "en:Nethertown railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.5656239,
+          54.4562273
+        ]
+      },
+      "id": "node/48827461"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/48881812",
+        "name": "Harrington",
+        "naptan:AtcoCode": "9100HNGT",
+        "network": "National Rail",
+        "network:website": "https://www.nationalrail.co.uk/stations/hrr/",
+        "network:wikidata": "Q26334",
+        "operator": "Northern Trains",
+        "operator:website": "https://www.northernrailway.co.uk/stations/harrington",
+        "operator:wikidata": "Q85789775",
+        "public_transport": "station",
+        "railway": "station",
+        "ref:crs": "HRR",
+        "source": "npe",
+        "wikidata": "Q5427385",
+        "wikipedia": "en:Harrington railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.5655496,
+          54.6135197
+        ]
+      },
+      "id": "node/48881812"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/48881871",
+        "abandoned:railway": "station",
+        "name": "Siddick Junction",
+        "wikidata": "Q23018773",
+        "wikipedia": "en:Siddick Junction railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.5536139,
+          54.6648269
+        ]
+      },
+      "id": "node/48881871"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/48882173",
+        "name": "Flimby",
+        "naptan:AtcoCode": "9100FLIMBY",
+        "network": "National Rail",
+        "network:website": "https://www.nationalrail.co.uk/stations/flm/",
+        "network:wikidata": "Q26334",
+        "operator": "Northern Trains",
+        "operator:website": "https://www.northernrailway.co.uk/stations/flimby",
+        "operator:wikidata": "Q85789775",
+        "public_transport": "station",
+        "railway": "station",
+        "ref:crs": "FLM",
+        "request_stop": "yes",
+        "source": "npe",
+        "train": "yes",
+        "wikidata": "Q2075537",
+        "wikipedia": "en:Flimby railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.5205306,
+          54.6899875
+        ]
+      },
+      "id": "node/48882173"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/48977890",
+        "FIXME": "NPE positon is to NE of OSM",
+        "abandoned:railway": "station",
+        "name": "Brayton",
+        "note": "Explicitly named on NPE",
+        "source": "npe",
+        "wikidata": "Q4958576"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.3004264,
+          54.7801033
+        ]
+      },
+      "id": "node/48977890"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/48977903",
+        "abandoned:railway": "station",
+        "name": "Leegate",
+        "note": "Explicitly named on NPE",
+        "source": "npe",
+        "wikidata": "Q6516196"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.238556,
+          54.7990378
+        ]
+      },
+      "id": "node/48977903"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/48978108",
+        "abandoned:railway": "station",
+        "name": "Baggrow",
+        "source": "npe",
+        "wikidata": "Q4841595"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.2748103,
+          54.7662558
+        ]
+      },
+      "id": "node/48978108"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/48978234",
+        "abandoned:railway": "station",
+        "name": "Blackdyke",
+        "source": "npe",
+        "wikidata": "Q4920708"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.341571,
+          54.855314
+        ]
+      },
+      "id": "node/48978234"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/48978328",
+        "abandoned:railway": "station",
+        "name": "Silloth",
+        "source": "npe",
+        "wikidata": "Q15277794",
+        "wikipedia": "en:Silloth railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.3894497,
+          54.8675237
+        ]
+      },
+      "id": "node/48978328"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/49022718",
+        "abandoned:railway": "station",
+        "name": "Seaton",
+        "source": "npe",
+        "wikidata": "Q23018771"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.5233651,
+          54.6621192
+        ]
+      },
+      "id": "node/49022718"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/49022989",
+        "disused:railway": "station",
+        "name": "Kirkbride",
+        "source": "npe",
+        "wikidata": "Q6415574"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.203626,
+          54.8992604
+        ]
+      },
+      "id": "node/49022989"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/49023006",
+        "abandoned:railway": "station",
+        "name": "Drumburgh",
+        "name:source": "NPE",
+        "note": "Wikipedia appears to suggest this was a junction",
+        "source": "npe"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.1369036,
+          54.9260308
+        ]
+      },
+      "id": "node/49023006"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/49023066",
+        "abandoned:railway": "station",
+        "name": "Port Carlisle",
+        "wikidata": "Q7230526",
+        "wikipedia": "en:Port Carlisle railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.1850822,
+          54.9471446
+        ]
+      },
+      "id": "node/49023066"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/49023154",
+        "name": "Dalston",
+        "naptan:AtcoCode": "9100DALSTON",
+        "network": "National Rail",
+        "network:website": "https://www.nationalrail.co.uk/stations/dls/",
+        "network:wikidata": "Q26334",
+        "operator": "Northern Trains",
+        "operator:website": "https://www.northernrailway.co.uk/stations/dalston-cumbria",
+        "operator:wikidata": "Q85789775",
+        "public_transport": "station",
+        "railway": "station",
+        "ref:crs": "DLS",
+        "source": "npe",
+        "train": "yes",
+        "wikidata": "Q5211644",
+        "wikipedia": "en:Dalston railway station (Cumbria)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.9885758,
+          54.846165
+        ]
+      },
+      "id": "node/49023154"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/49023174",
+        "abandoned:railway": "station",
+        "name": "Cummersdale",
+        "source": "NPE, Railway Clearing House Diagrams"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.9456002,
+          54.8636465
+        ]
+      },
+      "id": "node/49023174"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/50983636",
+        "name": "Newby Bridge Halt",
+        "naptan:AtcoCode": "940GZZLHNBR",
+        "public_transport": "station",
+        "railway": "station",
+        "source": "npe",
+        "usage": "tourism",
+        "wikidata": "Q7017288"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.9739215,
+          54.2696333
+        ]
+      },
+      "id": "node/50983636"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/50983735",
+        "name": "Haverthwaite",
+        "naptan:AtcoCode": "940GZZLHHVT",
+        "network": "Lakeside and Haverthwaite Railway",
+        "operator": "Lakeside and Haverthwaite Railway",
+        "public_transport": "station",
+        "railway": "station",
+        "source": "npe",
+        "train": "yes",
+        "usage": "tourism",
+        "website": "https://www.lakesiderailway.co.uk/",
+        "wheelchair": "yes",
+        "wikidata": "Q5683876"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.0000168,
+          54.2497682
+        ]
+      },
+      "id": "node/50983735"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/50983793",
+        "abandoned:railway": "station",
+        "name": "Greenodd",
+        "source": "npe",
+        "wikidata": "Q5604367",
+        "wikipedia": "en:Greenodd railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.0522475,
+          54.2290164
+        ]
+      },
+      "id": "node/50983793"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/151240953",
+        "name": "Dalegarth",
+        "naptan:AtcoCode": "940GZZREDLG",
+        "old_name": "Eskdale (Dalegarth)",
+        "operator": "Ravenglass & Eskdale Railway",
+        "platforms": "2",
+        "public_transport": "station",
+        "railway": "station",
+        "source": "OS7",
+        "usage": "tourism",
+        "website": "https://ravenglass-railway.co.uk/",
+        "wikidata": "Q5210738",
+        "wikipedia": "en:Dalegarth railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.2747086,
+          54.3954701
+        ]
+      },
+      "id": "node/151240953"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/151240964",
+        "abandoned:railway": "station",
+        "name": "Dalegarth"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.2775659,
+          54.3958227
+        ]
+      },
+      "id": "node/151240964"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/151240994",
+        "name": "Fisherground Halt",
+        "operator": "Ravenglass & Eskdale Railway",
+        "public_transport": "station",
+        "railway": "station",
+        "train": "yes",
+        "usage": "tourism",
+        "website": "https://ravenglass-railway.co.uk/",
+        "wikidata": "Q5454871",
+        "wikipedia": "en:Fisherground railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.3034231,
+          54.3923259
+        ]
+      },
+      "id": "node/151240994"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/151241017",
+        "alt_name": "The Green",
+        "name": "Eskdale Green",
+        "naptan:AtcoCode": "940GZZREESK",
+        "operator": "Ravenglass & Eskdale Railway",
+        "public_transport": "station",
+        "railway": "station",
+        "source": "OS7",
+        "source:name": "knowledge",
+        "usage": "tourism",
+        "wikidata": "Q7738219",
+        "wikipedia": "en:The Green railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.3177092,
+          54.386818
+        ]
+      },
+      "id": "node/151241017"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/151241042",
+        "name": "Irton Road",
+        "naptan:AtcoCode": "940GZZREIRT",
+        "operator": "Ravenglass & Eskdale Railway",
+        "platforms": "2",
+        "public_transport": "station",
+        "railway": "station",
+        "source": "OS7",
+        "usage": "tourism",
+        "website": "https://ravenglass-railway.co.uk/",
+        "wikidata": "Q6073966",
+        "wikipedia": "en:Irton Road railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.3300669,
+          54.3879142
+        ]
+      },
+      "id": "node/151241042"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/151241175",
+        "disused:railway": "station",
+        "name": "Muncaster",
+        "source": "npe"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.3945246,
+          54.3665696
+        ]
+      },
+      "id": "node/151241175"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/151241219",
+        "internet_access": "wlan",
+        "name": "Ravenglass (R&ER)",
+        "naptan:AtcoCode": "940GZZRERVG",
+        "opening_hours": "Mo-Su 09:00-17:00",
+        "railway": "station",
+        "usage": "tourism",
+        "website": "https://ravenglass-railway.co.uk/",
+        "wikidata": "Q7296448",
+        "wikipedia": "en:Ravenglass (R&ER) railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.4081846,
+          54.3558349
+        ]
+      },
+      "id": "node/151241219"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/253851510",
+        "disused:railway": "station",
+        "name": "Bassenthwaite Lake"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.2434366,
+          54.6676435
+        ]
+      },
+      "id": "node/253851510"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/318231621",
+        "name": "Beckfoot",
+        "naptan:AtcoCode": "940GZZREBCK",
+        "operator": "Ravenglass & Eskdale Railway",
+        "public_transport": "station",
+        "railway": "station",
+        "source": "Bing",
+        "usage": "tourism",
+        "website": "https://ravenglass-railway.co.uk/",
+        "wikidata": "Q4878703",
+        "wikipedia": "en:Beckfoot railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.2824455,
+          54.3925969
+        ]
+      },
+      "id": "node/318231621"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/322879130",
+        "abandoned:railway": "station",
+        "alt_name": "Woodend for Cleator and Bigrigg",
+        "name": "Woodend",
+        "wikidata": "Q23023737",
+        "wikipedia": "en:Woodend railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.5308525,
+          54.5019056
+        ]
+      },
+      "id": "node/322879130"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/357994837",
+        "abandoned:railway": "station",
+        "name": "Penruddock",
+        "wikidata": "Q15265923"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.893558,
+          54.6435146
+        ]
+      },
+      "id": "node/357994837"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/434327537",
+        "abandoned:railway": "station",
+        "end_date": "1952-12-01",
+        "name": "Smardale",
+        "source": "NPE",
+        "start_date": "1861-08-08",
+        "wikidata": "Q7543767",
+        "wikipedia": "en:Smardale railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4034619,
+          54.4685585
+        ]
+      },
+      "id": "node/434327537"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/434342952",
+        "abandoned:railway": "station",
+        "name": "Kirkby Thore",
+        "source": "NPE"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.5588609,
+          54.6184464
+        ]
+      },
+      "id": "node/434342952"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/434342954",
+        "abandoned:railway": "station",
+        "name": "Temple Sowerby",
+        "source": "NPE",
+        "wikidata": "Q7698665",
+        "wikipedia": "en:Temple Sowerby railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.6008058,
+          54.6274503
+        ]
+      },
+      "id": "node/434342954"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/486585551",
+        "name": "Wigton",
+        "naptan:AtcoCode": "9100WIGTON",
+        "network": "National Rail",
+        "network:website": "https://www.nationalrail.co.uk/stations/wgt/",
+        "network:wikidata": "Q26334",
+        "operator": "Northern Trains",
+        "operator:website": "https://www.northernrailway.co.uk/stations/wigton",
+        "operator:wikidata": "Q85789775",
+        "public_transport": "station",
+        "railway": "station",
+        "ref:crs": "WGT",
+        "train": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q2251503",
+        "wikipedia": "en:Wigton railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.1642894,
+          54.8291227
+        ]
+      },
+      "id": "node/486585551"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1257769676",
+        "name": "Sillloth Miniature Railway",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "miniature",
+        "usage": "tourism"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.3768816,
+          54.8811186
+        ]
+      },
+      "id": "node/1257769676"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1314504496",
+        "abandoned:railway": "station",
+        "name": "Cleator Moor West",
+        "wikidata": "Q23035353",
+        "wikipedia": "en:Cleator Moor West railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.5324374,
+          54.5249445
+        ]
+      },
+      "id": "node/1314504496"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1388665716",
+        "name": "Appleby",
+        "naptan:AtcoCode": "9100APBY",
+        "network": "National Rail",
+        "network:website": "https://www.nationalrail.co.uk/stations/app/",
+        "network:wikidata": "Q26334",
+        "old_name": "Appleby West",
+        "operator": "Northern Trains",
+        "operator:website": "https://www.northernrailway.co.uk/stations/appleby",
+        "operator:wikidata": "Q85789775",
+        "public_transport": "station",
+        "railway": "station",
+        "ref:crs": "APP",
+        "source": "NPE",
+        "train": "yes",
+        "wheelchair": "limited",
+        "wikidata": "Q2169384",
+        "wikipedia": "en:Appleby railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.486536,
+          54.58041
+        ]
+      },
+      "id": "node/1388665716"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1515366717",
+        "abandoned:railway": "station",
+        "name": "Cockermouth"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.3647082,
+          54.6602626
+        ]
+      },
+      "id": "node/1515366717"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1763508053",
+        "addr:housename": "Alston Railway Station",
+        "addr:postcode": "CA9 3JB",
+        "addr:street": "Station Road",
+        "image": "https://www.geograph.org.uk/photo/6505552",
+        "name": "Alston",
+        "naptan:AtcoCode": "910GZZTYALS",
+        "operator": "South Tynedale Railway",
+        "public_transport": "station",
+        "railway": "station",
+        "usage": "tourism",
+        "wheelchair": "limited",
+        "wikidata": "Q4735872",
+        "wikipedia": "en:Alston railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4420114,
+          54.8146005
+        ]
+      },
+      "id": "node/1763508053"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1782038876",
+        "abandoned:railway": "station",
+        "name": "Ulverston"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.0967144,
+          54.1921432
+        ]
+      },
+      "id": "node/1782038876"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2118763055",
+        "name": "Maryport",
+        "naptan:AtcoCode": "9100MPRT",
+        "network": "National Rail",
+        "network:website": "https://www.nationalrail.co.uk/stations/mry/",
+        "network:wikidata": "Q26334",
+        "operator": "Northern Trains",
+        "operator:website": "https://www.northernrailway.co.uk/stations/maryport",
+        "operator:wikidata": "Q85789775",
+        "public_transport": "station",
+        "railway": "station",
+        "ref:crs": "MRY",
+        "train": "yes",
+        "wikidata": "Q2326887",
+        "wikipedia": "en:Maryport railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.4940868,
+          54.7112989
+        ]
+      },
+      "id": "node/2118763055"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2565551727",
+        "abandoned:railway": "station",
+        "name": "Furness Abbey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.1979454,
+          54.1374062
+        ]
+      },
+      "id": "node/2565551727"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2978229093",
+        "name": "Muncaster Mill",
+        "naptan:AtcoCode": "940GZZREMML",
+        "operator": "Ravenglass & Eskdale Railway",
+        "public_transport": "station",
+        "railway": "station",
+        "usage": "tourism",
+        "website": "https://ravenglass-railway.co.uk/",
+        "wikidata": "Q6935639",
+        "wikipedia": "en:Muncaster Mill railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.3940413,
+          54.3667401
+        ]
+      },
+      "id": "node/2978229093"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3220142858",
+        "name": "Kirkby-in-Furness",
+        "naptan:AtcoCode": "9100KRKBYIF",
+        "network": "National Rail",
+        "network:website": "https://www.nationalrail.co.uk/stations/kbf/",
+        "network:wikidata": "Q26334",
+        "operator": "Northern Trains",
+        "operator:website": "https://www.northernrailway.co.uk/stations/kirkby-in-furness",
+        "operator:wikidata": "Q85789775",
+        "public_transport": "stop_position",
+        "railway": "station",
+        "ref:crs": "KBF",
+        "request_stop": "yes",
+        "source": "npe",
+        "train": "yes",
+        "wikidata": "Q4614344",
+        "wikipedia": "en:Kirkby-in-Furness railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.1872166,
+          54.2329033
+        ]
+      },
+      "id": "node/3220142858"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3426364086",
+        "name": "Grange-over-Sands",
+        "naptan:AtcoCode": "9100GOVS",
+        "network": "National Rail",
+        "network:website": "https://www.nationalrail.co.uk/stations/gos/",
+        "network:wikidata": "Q26334",
+        "operator": "Northern Trains",
+        "operator:website": "https://www.northernrailway.co.uk/stations/grange-over-sands",
+        "operator:wikidata": "Q85789775",
+        "public_transport": "station",
+        "railway": "station",
+        "ref:crs": "GOS",
+        "source": "NPE",
+        "wheelchair": "yes",
+        "wikidata": "Q2404532",
+        "wikipedia": "en:Grange-over-Sands railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.9028039,
+          54.195693
+        ]
+      },
+      "id": "node/3426364086"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3648649638",
+        "name": "St Bees",
+        "naptan:AtcoCode": "9100STBEES",
+        "network": "National Rail",
+        "network:website": "https://www.nationalrail.co.uk/stations/sbs/",
+        "network:wikidata": "Q26334",
+        "operator": "Northern Trains",
+        "operator:website": "https://www.northernrailway.co.uk/stations/st-bees",
+        "operator:wikidata": "Q85789775",
+        "public_transport": "station",
+        "railway": "station",
+        "ref:crs": "SBS",
+        "source": "NPE",
+        "train": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q2545047",
+        "wikipedia": "en:St Bees railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.5912401,
+          54.4923531
+        ]
+      },
+      "id": "node/3648649638"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3715250509",
+        "addr:city": "Wetheral",
+        "addr:postcode": "CA4 8JP",
+        "name": "Wetheral",
+        "naptan:AtcoCode": "9100WETHERL",
+        "network": "National Rail",
+        "network:website": "https://www.nationalrail.co.uk/stations/wrl/",
+        "network:wikidata": "Q26334",
+        "operator": "Northern Trains",
+        "operator:website": "https://www.northernrailway.co.uk/stations/wetheral",
+        "operator:wikidata": "Q85789775",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:position": "mi:56",
+        "railway:position:exact": "mi:55.95",
+        "ref:crs": "WRL",
+        "source": "NPE",
+        "wikidata": "Q2573396",
+        "wikipedia": "en:Wetheral railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.8319918,
+          54.883738
+        ]
+      },
+      "id": "node/3715250509"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5065927285",
+        "name": "Barrow-in-Furness",
+        "naptan:AtcoCode": "9100BAROW",
+        "network": "National Rail",
+        "network:website": "https://www.nationalrail.co.uk/stations/bif/",
+        "network:wikidata": "Q26334",
+        "operator": "Northern Trains",
+        "operator:website": "https://www.northernrailway.co.uk/stations/barrow-in-furness",
+        "operator:wikidata": "Q85789775",
+        "public_transport": "station",
+        "railway": "station",
+        "ref:crs": "BIF",
+        "train": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q1814436",
+        "wikipedia": "en:Barrow-in-Furness railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.2260261,
+          54.1191205
+        ]
+      },
+      "id": "node/5065927285"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5068585461",
+        "name": "Ravenglass",
+        "naptan:AtcoCode": "9100RGLS",
+        "network": "National Rail",
+        "network:website": "https://www.nationalrail.co.uk/stations/rav/",
+        "network:wikidata": "Q26334",
+        "official_name": "Ravenglass for Eskdale",
+        "operator": "Northern Trains",
+        "operator:website": "https://www.northernrailway.co.uk/stations/ravenglass-for-eskdale",
+        "operator:wikidata": "Q85789775",
+        "public_transport": "station",
+        "railway": "station",
+        "ref:crs": "RAV",
+        "wheelchair": "yes",
+        "wikidata": "Q2401288",
+        "wikipedia": "en:Ravenglass railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.4088794,
+          54.3556605
+        ]
+      },
+      "id": "node/5068585461"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5068848674",
+        "name": "Whitehaven",
+        "naptan:AtcoCode": "9100WHITHVN",
+        "network": "National Rail",
+        "network:website": "https://www.nationalrail.co.uk/stations/wth/",
+        "network:wikidata": "Q26334",
+        "operator": "Northern Trains",
+        "operator:website": "https://www.northernrailway.co.uk/stations/whitehaven",
+        "operator:wikidata": "Q85789775",
+        "public_transport": "station",
+        "railway": "station",
+        "ref:crs": "WTH",
+        "train": "yes",
+        "wikidata": "Q2194627",
+        "wikipedia": "en:Whitehaven railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.5871793,
+          54.5532204
+        ]
+      },
+      "id": "node/5068848674"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5389763559",
+        "name": "Miteside Halt",
+        "naptan:AtcoCode": "940GZZREMTS",
+        "operator": "Ravenglass & Eskdale Railway",
+        "public_transport": "station",
+        "railway": "station",
+        "usage": "tourism",
+        "website": "https://ravenglass-railway.co.uk/",
+        "wheelchair": "no",
+        "wikidata": "Q6881552",
+        "wikipedia": "en:Miteside Halt railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.3840418,
+          54.3711279
+        ]
+      },
+      "id": "node/5389763559"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5398592880",
+        "name": "Lakeside",
+        "naptan:AtcoCode": "940GZZLHLKS",
+        "network": "Lakeside and Haverthwaite Railway",
+        "operator": "Lakeside and Haverthwaite Railway",
+        "railway": "station",
+        "train": "yes",
+        "usage": "tourism",
+        "website": "https://www.lakesiderailway.co.uk/",
+        "wheelchair": "yes",
+        "wikidata": "Q6479174",
+        "wikipedia": "en:Lakeside railway station (England)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.9554994,
+          54.2777237
+        ]
+      },
+      "id": "node/5398592880"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5416730728",
+        "addr:city": "Burneside",
+        "addr:postcode": "LA9 6RD",
+        "addr:street": "Station Road",
+        "alt_name": "Burneside (Cumbria)",
+        "name": "Burneside",
+        "naptan:AtcoCode": "9100BNSD",
+        "network": "National Rail",
+        "network:website": "https://www.nationalrail.co.uk/stations/bud/",
+        "network:wikidata": "Q26334",
+        "operator": "Northern Trains",
+        "operator:website": "https://www.northernrailway.co.uk/stations/burneside-cumbria",
+        "operator:wikidata": "Q85789775",
+        "public_transport": "station",
+        "railway": "station",
+        "ref:crs": "BUD",
+        "train": "yes",
+        "wikidata": "Q2520439",
+        "wikipedia": "en:Burneside railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.767351,
+          54.3555182
+        ]
+      },
+      "id": "node/5416730728"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5454626221",
+        "name": "Kents Bank",
+        "naptan:AtcoCode": "9100KTBK",
+        "network": "National Rail",
+        "network:website": "https://www.nationalrail.co.uk/stations/kbk/",
+        "network:wikidata": "Q26334",
+        "operator": "Northern Trains",
+        "operator:website": "https://www.northernrailway.co.uk/stations/kents-bank",
+        "operator:wikidata": "Q85789775",
+        "public_transport": "station",
+        "railway": "station",
+        "ref:crs": "KBK",
+        "train": "yes",
+        "website": "https://www.nationalrail.co.uk/stations/kents-bank/",
+        "wheelchair": "yes",
+        "wikidata": "Q2552522",
+        "wikimedia_commons": "Category:Kents Bank railway station",
+        "wikipedia": "en:Kents Bank railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.9252051,
+          54.1728754
+        ]
+      },
+      "id": "node/5454626221"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5456272347",
+        "name": "Ulverston",
+        "naptan:AtcoCode": "9100ULVRSTN",
+        "network": "National Rail",
+        "network:website": "https://www.nationalrail.co.uk/stations/ulv/",
+        "network:wikidata": "Q26334",
+        "operator": "Northern Trains",
+        "operator:website": "https://www.northernrailway.co.uk/stations/ulverston",
+        "operator:wikidata": "Q85789775",
+        "platforms": "3",
+        "public_transport": "station",
+        "railway": "station",
+        "ref:crs": "ULV",
+        "source": "Bing",
+        "wheelchair": "limited",
+        "wikidata": "Q2055056",
+        "wikipedia": "en:Ulverston railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.0979329,
+          54.1917155
+        ]
+      },
+      "id": "node/5456272347"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5459736194",
+        "addr:city": "Brampton",
+        "addr:postcode": "CA8 1HW",
+        "alt_name": "Brampton (Cumbria)",
+        "name": "Brampton",
+        "naptan:AtcoCode": "9100BRMPTNC",
+        "network": "National Rail",
+        "network:website": "https://www.nationalrail.co.uk/stations/bmp/",
+        "network:wikidata": "Q26334",
+        "old_name": "Brampton Junction",
+        "operator": "Northern Trains",
+        "operator:website": "https://www.northernrailway.co.uk/stations/brampton-cumbria",
+        "operator:wikidata": "Q85789775",
+        "platforms": "2",
+        "public_transport": "station",
+        "railway": "station",
+        "ref:crs": "BMP",
+        "train": "yes",
+        "wheelchair": "limited",
+        "wikidata": "Q2631617",
+        "wikimedia_commons": "Category:Brampton (Cumbria) railway station",
+        "wikipedia": "en:Brampton railway station (Cumbria)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.7038502,
+          54.9321536
+        ]
+      },
+      "id": "node/5459736194"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6080982976",
+        "name": "Askam",
+        "naptan:AtcoCode": "9100ASKAM",
+        "network": "National Rail",
+        "network:website": "https://www.nationalrail.co.uk/stations/ask/",
+        "network:wikidata": "Q26334",
+        "operator": "Northern Trains",
+        "operator:website": "https://www.northernrailway.co.uk/stations/askam",
+        "operator:wikidata": "Q85789775",
+        "public_transport": "station",
+        "railway": "station",
+        "ref:crs": "ASK",
+        "wheelchair": "yes",
+        "wikidata": "Q2501136",
+        "wikipedia": "en:Askam railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.2045609,
+          54.1891252
+        ]
+      },
+      "id": "node/6080982976"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6080982977",
+        "name": "Green Road",
+        "naptan:AtcoCode": "9100GREENRD",
+        "network": "National Rail",
+        "network:website": "https://www.nationalrail.co.uk/stations/gnr/",
+        "network:wikidata": "Q26334",
+        "operator": "Northern Trains",
+        "operator:website": "https://www.northernrailway.co.uk/stations/green-road",
+        "operator:wikidata": "Q85789775",
+        "public_transport": "station",
+        "railway": "station",
+        "ref:crs": "GNR",
+        "request_stop": "yes",
+        "train": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q4825330",
+        "wikipedia": "en:Green Road railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.2454083,
+          54.2444248
+        ]
+      },
+      "id": "node/6080982977"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6080991390",
+        "name": "Millom",
+        "naptan:AtcoCode": "9100MLLM",
+        "network": "National Rail",
+        "network:website": "https://www.nationalrail.co.uk/stations/mlm/",
+        "network:wikidata": "Q26334",
+        "operator": "Northern Trains",
+        "operator:website": "https://www.northernrailway.co.uk/stations/millom",
+        "operator:wikidata": "Q85789775",
+        "public_transport": "station",
+        "railway": "station",
+        "ref:crs": "MLM",
+        "train": "yes",
+        "wikidata": "Q2250935",
+        "wikipedia": "en:Millom railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.2706131,
+          54.2110217
+        ]
+      },
+      "id": "node/6080991390"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6080992439",
+        "name": "Bootle",
+        "naptan:AtcoCode": "9100BOOTLE",
+        "network": "National Rail",
+        "network:website": "https://www.nationalrail.co.uk/stations/boc/",
+        "network:wikidata": "Q26334",
+        "operator": "Northern Trains",
+        "operator:website": "https://www.northernrailway.co.uk/stations/bootle-cumbria",
+        "operator:wikidata": "Q85789775",
+        "public_transport": "station",
+        "railway": "station",
+        "ref:crs": "BOC",
+        "request_stop": "yes",
+        "train": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q1975978",
+        "wikipedia": "en:Bootle railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.3938356,
+          54.2911815
+        ]
+      },
+      "id": "node/6080992439"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6080996613",
+        "name": "Sellafield",
+        "naptan:AtcoCode": "9100SELAFLD",
+        "network": "National Rail",
+        "network:website": "https://www.nationalrail.co.uk/stations/sel/",
+        "network:wikidata": "Q26334",
+        "operator": "Northern Trains",
+        "operator:website": "https://www.northernrailway.co.uk/stations/sellafield",
+        "operator:wikidata": "Q85789775",
+        "public_transport": "station",
+        "railway": "station",
+        "ref:crs": "SEL",
+        "train": "yes",
+        "wikidata": "Q5371765",
+        "wikipedia": "en:Sellafield railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.5104538,
+          54.4166451
+        ]
+      },
+      "id": "node/6080996613"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6080996614",
+        "name": "Drigg",
+        "naptan:AtcoCode": "9100DRIGG",
+        "network": "National Rail",
+        "network:website": "https://www.nationalrail.co.uk/stations/dri/",
+        "network:wikidata": "Q26334",
+        "operator": "Northern Trains",
+        "operator:website": "https://www.northernrailway.co.uk/stations/drigg",
+        "operator:wikidata": "Q85789775",
+        "public_transport": "station",
+        "railway": "station",
+        "ref:crs": "DRI",
+        "request_stop": "yes",
+        "train": "yes",
+        "wikidata": "Q2345937",
+        "wikipedia": "en:Drigg railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.4435811,
+          54.3768581
+        ]
+      },
+      "id": "node/6080996614"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6080996615",
+        "name": "Braystones",
+        "naptan:AtcoCode": "9100BRYSTNS",
+        "network": "National Rail",
+        "network:website": "https://www.nationalrail.co.uk/stations/bys/",
+        "network:wikidata": "Q26334",
+        "operator": "Northern Trains",
+        "operator:website": "https://www.northernrailway.co.uk/stations/braystones",
+        "operator:wikidata": "Q85789775",
+        "public_transport": "station",
+        "railway": "station",
+        "ref:crs": "BYS",
+        "request_stop": "yes",
+        "train": "yes",
+        "wikidata": "Q2299653",
+        "wikipedia": "en:Braystones railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.5419705,
+          54.4395084
+        ]
+      },
+      "id": "node/6080996615"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6451802276",
+        "addr:street": "Ullswater Road",
+        "alt_name": "Penrith",
+        "historic:name": "Penrith for Ullswater",
+        "name": "Penrith (North Lakes)",
+        "naptan:AtcoCode": "9100PNTH",
+        "network": "National Rail",
+        "network:website": "https://www.nationalrail.co.uk/stations/pnr/",
+        "network:wikidata": "Q26334",
+        "operator": "Avanti West Coast",
+        "platforms": "3",
+        "public_transport": "station",
+        "railway": "station",
+        "ref:crs": "PNR",
+        "train": "yes",
+        "wikidata": "Q2362780",
+        "wikipedia": "en:Penrith railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.7588031,
+          54.6619974
+        ]
+      },
+      "id": "node/6451802276"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6697681932",
+        "name": "Kirkby Stephen",
+        "naptan:AtcoCode": "9100KSTP",
+        "network": "National Rail",
+        "network:website": "https://www.nationalrail.co.uk/stations/ksw/",
+        "network:wikidata": "Q26334",
+        "old_name": "Kirkby Stephen West",
+        "operator": "Northern Trains",
+        "operator:website": "https://www.northernrailway.co.uk/stations/kirkby-stephen",
+        "operator:wikidata": "Q85789775",
+        "railway": "station",
+        "ref:crs": "KSW",
+        "source": "NPE",
+        "wikidata": "Q2238374",
+        "wikipedia": "en:Kirkby Stephen railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.368703,
+          54.4549076
+        ]
+      },
+      "id": "node/6697681932"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7156655364",
+        "addr:city": "Windermere",
+        "addr:postcode": "LA23 1AH",
+        "addr:street": "Station Precinct",
+        "name": "Windermere",
+        "naptan:AtcoCode": "9100WMER",
+        "network": "National Rail",
+        "network:website": "https://www.nationalrail.co.uk/stations/wdm/",
+        "network:wikidata": "Q26334",
+        "operator": "Northern Trains",
+        "operator:website": "https://www.northernrailway.co.uk/stations/windermere",
+        "operator:wikidata": "Q85789775",
+        "public_transport": "station",
+        "railway": "station",
+        "ref:crs": "WDM",
+        "train": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q2530403",
+        "wikipedia": "en:Windermere railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.9033054,
+          54.3794896
+        ]
+      },
+      "id": "node/7156655364"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7156690642",
+        "name": "Workington",
+        "naptan:AtcoCode": "9100WKNT",
+        "network": "National Rail",
+        "network:website": "https://www.nationalrail.co.uk/stations/wkg/",
+        "network:wikidata": "Q26334",
+        "operator": "Northern Trains",
+        "operator:website": "https://www.northernrailway.co.uk/stations/workington",
+        "operator:wikidata": "Q85789775",
+        "public_transport": "station",
+        "railway": "station",
+        "ref:crs": "WKG",
+        "train": "yes",
+        "wikidata": "Q2345398",
+        "wikipedia": "en:Workington railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.558903,
+          54.6449643
+        ]
+      },
+      "id": "node/7156690642"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7167833766",
+        "addr:city": "Kendal",
+        "addr:postcode": "LA9 6BT",
+        "addr:street": "Station Road",
+        "name": "Kendal",
+        "naptan:AtcoCode": "9100KENDAL",
+        "network": "National Rail",
+        "network:website": "https://www.nationalrail.co.uk/stations/ken/",
+        "network:wikidata": "Q26334",
+        "operator": "Northern Trains",
+        "operator:website": "https://www.northernrailway.co.uk/stations/kendal",
+        "operator:wikidata": "Q85789775",
+        "platforms": "1",
+        "public_transport": "station",
+        "railway": "station",
+        "ref:crs": "KEN",
+        "train": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q1916006",
+        "wikipedia": "en:Kendal railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.7401448,
+          54.3322466
+        ]
+      },
+      "id": "node/7167833766"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7170564251",
+        "name": "Oxenholme Lake District",
+        "naptan:AtcoCode": "9100OXENHLM",
+        "network": "National Rail",
+        "network:website": "https://www.nationalrail.co.uk/stations/oxn/",
+        "network:wikidata": "Q26334",
+        "operator": "Avanti West Coast",
+        "platforms": "3",
+        "public_transport": "station",
+        "railway": "station",
+        "ref:crs": "OXN",
+        "short_name": "Oxenholme",
+        "train": "yes",
+        "website": "https://www.nationalrail.co.uk/stations/oxenholme-lake-district/",
+        "wheelchair": "yes",
+        "wikidata": "Q2104076",
+        "wikimedia_commons": "File:Oxenholme_Lake_District.jpg",
+        "wikipedia": "en:Oxenholme Lake District railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.7217774,
+          54.3050597
+        ]
+      },
+      "id": "node/7170564251"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7172216103",
+        "name": "Arnside",
+        "naptan:AtcoCode": "9100ARNSIDE",
+        "network": "National Rail",
+        "network:website": "https://www.nationalrail.co.uk/stations/arn/",
+        "network:wikidata": "Q26334",
+        "operator": "Northern Trains",
+        "operator:website": "https://www.northernrailway.co.uk/stations/arnside",
+        "operator:wikidata": "Q85789775",
+        "public_transport": "station",
+        "railway": "station",
+        "ref:crs": "ARN",
+        "train": "yes",
+        "wikidata": "Q4776543",
+        "wikipedia": "en:Arnside railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.8280672,
+          54.202601
+        ]
+      },
+      "id": "node/7172216103"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7536391919",
+        "abandoned:railway": "station",
+        "name": "Workington Bridge"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.5402376,
+          54.6474103
+        ]
+      },
+      "id": "node/7536391919"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8447567917",
+        "name": "Roose",
+        "naptan:AtcoCode": "9100ROOSE",
+        "network": "National Rail",
+        "network:website": "https://www.nationalrail.co.uk/stations/roo/",
+        "network:wikidata": "Q26334",
+        "operator": "Northern Trains",
+        "operator:website": "https://www.northernrailway.co.uk/stations/roose",
+        "operator:wikidata": "Q85789775",
+        "public_transport": "station",
+        "railway": "station",
+        "ref:crs": "ROO",
+        "source": "npe",
+        "wikidata": "Q3394586",
+        "wikipedia": "en:Roose railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.1943835,
+          54.1150592
+        ]
+      },
+      "id": "node/8447567917"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8571362791",
+        "disused:railway": "station",
+        "name": "Ravenstonedale",
+        "wikidata": "Q3097385",
+        "wikipedia": "en:Ravenstonedale railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.463348,
+          54.4426565
+        ]
+      },
+      "id": "node/8571362791"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8571366960",
+        "disused:railway": "station",
+        "name": "Gaisgill",
+        "wikidata": "Q5517358",
+        "wikipedia": "en:Gaisgill railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.5554225,
+          54.4427314
+        ]
+      },
+      "id": "node/8571366960"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8572098525",
+        "disused:railway": "station",
+        "name": "Rockcliffe"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.9848134,
+          54.94102
+        ]
+      },
+      "id": "node/8572098525"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8572128816",
+        "abandoned:railway": "station",
+        "name": "Glasson",
+        "wikidata": "Q5567181",
+        "wikipedia": "en:Glasson railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.1661906,
+          54.9347597
+        ]
+      },
+      "id": "node/8572128816"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8572273131",
+        "abandoned:railway": "station",
+        "name": "Whitrigg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.2123356,
+          54.9081572
+        ]
+      },
+      "id": "node/8572273131"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8572273132",
+        "disused:railway": "station",
+        "name": "Bowness"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.2296494,
+          54.9492095
+        ]
+      },
+      "id": "node/8572273132"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8574955590",
+        "abandoned:railway": "station",
+        "name": "Dearham Bridge"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.4448372,
+          54.7218135
+        ]
+      },
+      "id": "node/8574955590"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8575510354",
+        "abandoned:railway": "station",
+        "name": "Moor Row"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.5386566,
+          54.5165876
+        ]
+      },
+      "id": "node/8575510354"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8576207391",
+        "abandoned:railway": "station",
+        "name": "Frizington"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.4955397,
+          54.5249925
+        ]
+      },
+      "id": "node/8576207391"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8576207392",
+        "abandoned:railway": "station",
+        "name": "Cleator Moor East",
+        "wikidata": "Q23035351",
+        "wikipedia": "en:Cleator Moor East railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.5282154,
+          54.5253367
+        ]
+      },
+      "id": "node/8576207392"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8576207393",
+        "abandoned:railway": "station",
+        "name": "Cleator Moor",
+        "wikidata": "Q23042039",
+        "wikipedia": "en:Cleator Moor railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.5201013,
+          54.5231583
+        ]
+      },
+      "id": "node/8576207393"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8576207396",
+        "disused:railway": "station",
+        "name": "Moresby Parks"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.5532368,
+          54.5617845
+        ]
+      },
+      "id": "node/8576207396"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8576216719",
+        "abandoned:railway": "station",
+        "name": "Winder"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.4728685,
+          54.5481542
+        ]
+      },
+      "id": "node/8576216719"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8576216772",
+        "abandoned:railway": "station",
+        "name": "Yeathouse"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.4796159,
+          54.5372213
+        ]
+      },
+      "id": "node/8576216772"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8576216773",
+        "disused:railway": "station",
+        "name": "Rowrah"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.4553002,
+          54.553573
+        ]
+      },
+      "id": "node/8576216773"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8576216781",
+        "abandoned:railway": "station",
+        "name": "Arlecdon",
+        "wikidata": "Q4792107",
+        "wikipedia": "en:Arlecdon railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.4715846,
+          54.553669
+        ]
+      },
+      "id": "node/8576216781"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8579066585",
+        "abandoned:railway": "station",
+        "name": "Great Broughton"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.4460223,
+          54.674844
+        ]
+      },
+      "id": "node/8579066585"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8579211991",
+        "abandoned:railway": "station",
+        "name": "Workington Central",
+        "wikidata": "Q8035008",
+        "wikipedia": "en:Workington Central railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.5472549,
+          54.6427826
+        ]
+      },
+      "id": "node/8579211991"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8591239146",
+        "abandoned:railway": "station",
+        "name": "St John Beckermet",
+        "name:source": "NPE",
+        "source": "npe"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.5194458,
+          54.4443796
+        ]
+      },
+      "id": "node/8591239146"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8615844737",
+        "abandoned:railway": "station",
+        "name": "Torver",
+        "wikidata": "Q7827466",
+        "wikipedia": "en:Torver railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.1021437,
+          54.3381176
+        ]
+      },
+      "id": "node/8615844737"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8615844740",
+        "abandoned:railway": "station",
+        "name": "Woodland",
+        "wikidata": "Q8032897",
+        "wikipedia": "en:Woodland railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.1678629,
+          54.3031337
+        ]
+      },
+      "id": "node/8615844740"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8615844795",
+        "abandoned:railway": "station",
+        "name": "Coniston",
+        "wikidata": "Q3969471",
+        "wikipedia": "en:Coniston railway station (England)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.0790809,
+          54.3681916
+        ]
+      },
+      "id": "node/8615844795"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8615995152",
+        "abandoned:railway": "station",
+        "name": "Piel",
+        "wikidata": "Q20127994",
+        "wikipedia": "en:Piel railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.1750643,
+          54.074881
+        ]
+      },
+      "id": "node/8615995152"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8628718167",
+        "disused:railway": "station",
+        "name": "Conishead Priory"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.0625315,
+          54.1753963
+        ]
+      },
+      "id": "node/8628718167"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8629702338",
+        "abandoned:railway": "station",
+        "name": "Cockermouth",
+        "wikidata": "Q5139585",
+        "wikipedia": "en:Cockermouth railway station (Cockermouth and Workington Railway)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.3761145,
+          54.6644836
+        ]
+      },
+      "id": "node/8629702338"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8629702362",
+        "abandoned:railway": "station",
+        "name": "Marron Junction",
+        "wikidata": "Q23042089",
+        "wikipedia": "en:Marron Junction railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.4650244,
+          54.6573202
+        ]
+      },
+      "id": "node/8629702362"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8629702366",
+        "disused:railway": "station",
+        "name": "Broughton Cross",
+        "wikidata": "Q4975817",
+        "wikipedia": "en:Broughton Cross railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.4336826,
+          54.6597223
+        ]
+      },
+      "id": "node/8629702366"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8630221280",
+        "abandoned:railway": "station",
+        "name": "Brigham",
+        "wikidata": "Q4967329",
+        "wikipedia": "en:Brigham railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.420907,
+          54.6658007
+        ]
+      },
+      "id": "node/8630221280"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8630272320",
+        "abandoned:railway": "station",
+        "name": "High Harrington",
+        "wikidata": "Q23035373",
+        "wikipedia": "en:High Harrington railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.5507391,
+          54.6148104
+        ]
+      },
+      "id": "node/8630272320"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8630272349",
+        "abandoned:railway": "station",
+        "name": "Distington railway station",
+        "wikidata": "Q23035359",
+        "wikipedia": "en:Distington railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.5337259,
+          54.6020295
+        ]
+      },
+      "id": "node/8630272349"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9313311410",
+        "name": "Threlkeld Quarry",
+        "public_transport": "station",
+        "railway": "station",
+        "usage": "tourism"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.0439443,
+          54.6085896
+        ]
+      },
+      "id": "node/9313311410"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9313311411",
+        "name": "Threlkeld Quarry Station",
+        "railway": "station",
+        "usage": "tourism"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.0440881,
+          54.6110501
+        ]
+      },
+      "id": "node/9313311411"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9324252266",
+        "name": "Aspatria",
+        "naptan:AtcoCode": "9100ASPTRIA",
+        "network": "National Rail",
+        "network:website": "https://www.nationalrail.co.uk/stations/asp/",
+        "network:wikidata": "Q26334",
+        "operator": "Northern Trains",
+        "operator:website": "https://www.northernrailway.co.uk/stations/aspatria",
+        "operator:wikidata": "Q85789775",
+        "public_transport": "station",
+        "railway": "station",
+        "ref:crs": "ASP",
+        "source": "NPE",
+        "train": "yes",
+        "wikidata": "Q3364830",
+        "wikipedia": "en:Aspatria railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.3318813,
+          54.7589539
+        ]
+      },
+      "id": "node/9324252266"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9324344692",
+        "name": "Corkickle",
+        "naptan:AtcoCode": "9100CRCK",
+        "network": "National Rail",
+        "network:website": "https://www.nationalrail.co.uk/stations/ckl/",
+        "network:wikidata": "Q26334",
+        "operator": "Northern Trains",
+        "operator:website": "https://www.northernrailway.co.uk/stations/corkickle",
+        "operator:wikidata": "Q85789775",
+        "public_transport": "station",
+        "railway": "station",
+        "ref:crs": "CKL",
+        "source": "OS OpenData StreetView",
+        "train": "yes",
+        "wikidata": "Q4394993",
+        "wikipedia": "en:Corkickle railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.5821304,
+          54.5416692
+        ]
+      },
+      "id": "node/9324344692"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9324344703",
+        "name": "Parton",
+        "naptan:AtcoCode": "9100PARTON",
+        "network": "National Rail",
+        "network:website": "https://www.nationalrail.co.uk/stations/prn/",
+        "network:wikidata": "Q26334",
+        "operator": "Northern Trains",
+        "operator:website": "https://www.northernrailway.co.uk/stations/parton",
+        "operator:wikidata": "Q85789775",
+        "public_transport": "station",
+        "railway": "station",
+        "ref:crs": "PRN",
+        "request_stop": "yes",
+        "source": "npe",
+        "train": "yes",
+        "wikidata": "Q5086006",
+        "wikipedia": "en:Parton railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.5807799,
+          54.5704232
+        ]
+      },
+      "id": "node/9324344703"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10074855253",
+        "name": "Murthwaite Halt",
+        "naptan:AtcoCode": "940GZZREHTH",
+        "operator": "Ravenglass and Eskdale Railway",
+        "public_transport": "station",
+        "railway": "station",
+        "train": "yes",
+        "usage": "tourism",
+        "website": "https://ravenglass-railway.co.uk/",
+        "wheelchair": "no",
+        "wikidata": "Q6939739",
+        "wikipedia": "en:Murthwaite Halt railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.3619494,
+          54.3806285
+        ]
+      },
+      "id": "node/10074855253"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13432262786",
+        "name": "Dalegarth",
+        "naptan:AtcoCode": "940GZZREDLG",
+        "operator": "Ravenglass & Eskdale Railway",
+        "public_transport": "stop_position",
+        "railway": "station",
+        "source": "Bing",
+        "train": "yes",
+        "usage": "tourism",
+        "website": "https://ravenglass-railway.co.uk/",
+        "wikidata": "Q5210738",
+        "wikipedia": "en:Dalegarth railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.2746922,
+          54.3954645
+        ]
+      },
+      "id": "node/13432262786"
+    }
+  ]
+}
