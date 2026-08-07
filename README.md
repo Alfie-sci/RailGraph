@@ -29,6 +29,7 @@ The goal of this map is to provide an intuitive "time-machine" interface, allowi
 Because OpenStreetMap is a crowdsourced database primarily designed for mapping *modern* physical infrastructure, historical tags (`opened=*`, `closed=*`, `start_date=*`) are frequently omitted by contributors, especially for razed or dismantled heritage lines.
 * To ensure smooth WebGL rendering, this application utilises algorithmic fallbacks alongside manually patched historical dictionary overrides.
 * Missing historical tags may result in temporal anomalies. **Do not use this visualiser as an authoritative historical reference.** It is a programmatic representation of available, often incomplete, crowdsourced data.
+* Missing historical data may result in spatial anomalies. Highly specific temporal line detail (such as sidings) may not be represented. Lines currently appear fragmented where they connect to other lines outside of their county borders.
 
 ### 2. Spatial Continuity (The Stitching Algorithm)
 OSM data represents railways as highly fragmented line segments (ways) that are often unlinked or drawn in arbitrary directions. To achieve smooth, point-to-point construction and dismantling animations, this project utilises custom data-engineering scripts to:
@@ -37,7 +38,10 @@ OSM data represents railways as highly fragmented line segments (ways) that are 
 * Normalise deeply nested, multi-dimensional GeoJSON arrays into strict 3D array structures compatible with deck.gl.
 * Mathematically interpolate path arrays to allow smooth, decimal-based spatial shrinking during the "dismantling" phase of the animation.
 
-While highly accurate, artificial gaps in OSM tagging or untraced dismantled routes may result in visual fragmentation.
+### 3. Opening and closure dates and appearances
+* Lines are named after their most relevant Wikipedia article. Lines open and close based on the physical presence of track on the trackbed.
+* Stations open and close based on their active serving of passengers, not goods. Stations may be missing or misplaced due to lack of or inaccuracy of data.
+* While accurate, artificial gaps in OSM tagging or untraced dismantled routes may result in visual fragmentation.
 
 ## 📜 Data Sourcing & Credits
 
