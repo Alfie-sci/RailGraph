@@ -16944,7 +16944,7 @@
   },
   {
     "name": "Newcastle and Carlisle Railway",
-    "opened": 1839,
+    "opened": 1838,
     "closed": 2050,
     "paths": [
       [
@@ -20301,7 +20301,7 @@
   },
   {
     "name": "Settle-Carlisle Railway",
-    "opened": 1875,
+    "opened": 1876,
     "closed": 2050,
     "paths": [
       [
@@ -33389,9 +33389,9 @@
     ]
   },
   {
-    "name": "Eden Valley Railway",
-    "opened": 1858,
-    "closed": 1962,
+    "name": "Eden Valley Railway (closed section)",
+    "opened": 1862,
+    "closed": 1989,
     "paths": [
       [
         [
@@ -34067,7 +34067,7 @@
   },
   {
     "name": "Furness Line",
-    "opened": 1857,
+    "opened": 1846,
     "closed": 2050,
     "paths": [
       [
@@ -47023,8 +47023,8 @@
   },
   {
     "name": "Barrow Dock Loop",
-    "opened": 1876,
-    "closed": 1963,
+    "opened": 1867,
+    "closed": 1999,
     "paths": [
       [
         [
@@ -47100,8 +47100,8 @@
   },
   {
     "name": "Ramsden Dock Branch",
-    "opened": 1881,
-    "closed": 1990,
+    "opened": 1867,
+    "closed": 2050,
     "paths": [
       [
         [
@@ -59621,7 +59621,7 @@
   },
   {
     "name": "Irt Viaduct",
-    "opened": 1844,
+    "opened": 1875,
     "closed": 2050,
     "paths": [
       [
@@ -59648,7 +59648,7 @@
   },
   {
     "name": "Calva to Siddick Junction",
-    "opened": 1879,
+    "opened": 1887,
     "closed": 1992,
     "paths": [
       [
@@ -60459,7 +60459,7 @@
   {
     "name": "Solway Junction Railway",
     "opened": 1869,
-    "closed": 1931,
+    "closed": 1933,
     "paths": [
       [
         [
@@ -60614,8 +60614,8 @@
     ]
   },
   {
-    "name": "Derwent Branch",
-    "opened": 1850,
+    "name": "Maryport and Carlisle Railway",
+    "opened": 1840,
     "closed": 2050,
     "paths": [
       [
@@ -61099,9 +61099,9 @@
     ]
   },
   {
-    "name": "Calva to Buckhill",
-    "opened": 1850,
-    "closed": 2050,
+    "name": "Cleator and Workington Junction Railway Northern Extension",
+    "opened": 1887,
+    "closed": 1992,
     "paths": [
       [
         [
@@ -61715,8 +61715,8 @@
   },
   {
     "name": "Solway Junction Railway",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1869,
+    "closed": 1933,
     "paths": [
       [
         [
@@ -61840,7 +61840,7 @@
   },
   {
     "name": "Lakeside Line",
-    "opened": 1850,
+    "opened": 1869,
     "closed": 2050,
     "paths": [
       [
@@ -62216,9 +62216,9 @@
     ]
   },
   {
-    "name": "Whitehaven Cleator and Egremont Line",
-    "opened": 1850,
-    "closed": 2050,
+    "name": "Whitehaven Cleator and Egremont Railway",
+    "opened": 1855,
+    "closed": 1980,
     "paths": [
       [
         [
@@ -63251,7 +63251,7 @@
   {
     "name": "Unnamed Railway",
     "opened": 1850,
-    "closed": 2050,
+    "closed": 1968,
     "paths": [
       [
         [
@@ -64696,7 +64696,7 @@
   {
     "name": "South Durham and Lancashire Union Railway",
     "opened": 1861,
-    "closed": 2050,
+    "closed": 1962,
     "paths": [
       [
         [
@@ -64939,9 +64939,9 @@
     ]
   },
   {
-    "name": "Darlington to Tebay Line",
-    "opened": 1850,
-    "closed": 2050,
+    "name": "South Durham and Lancashire Union Railway",
+    "opened": 1861,
+    "closed": 1962,
     "paths": [
       [
         [
@@ -65440,9 +65440,9 @@
     ]
   },
   {
-    "name": "Rowrah Branch",
-    "opened": 1850,
-    "closed": 2050,
+    "name": "Whitehaven, Cleator and Egremont Railway",
+    "opened": 1855,
+    "closed": 1980,
     "paths": [
       [
         [
@@ -66269,9 +66269,9 @@
     ]
   },
   {
-    "name": "Cockermouth and Workington Line",
-    "opened": 1850,
-    "closed": 2050,
+    "name": "Cockermouth and Workington Railway",
+    "opened": 1847,
+    "closed": 1966,
     "paths": [
       [
         [
@@ -66971,7 +66971,7 @@
   },
   {
     "name": "Upperby Bridge Junction to Carlisle Caldew Junction",
-    "opened": 1850,
+    "opened": 1877,
     "closed": 2050,
     "paths": [
       [
@@ -67345,9 +67345,9 @@
     ]
   },
   {
-    "name": "Cleator and Workington Line",
-    "opened": 1850,
-    "closed": 2050,
+    "name": "Cleator and Workington Junction Railway",
+    "opened": 1879,
+    "closed": 1992,
     "paths": [
       [
         [
@@ -68426,9 +68426,9 @@
     ]
   },
   {
-    "name": "Cockermouth, Keswick and Penrith Line",
-    "opened": 1850,
-    "closed": 2050,
+    "name": "Cockermouth, Keswick and Penrith Railway",
+    "opened": 1865,
+    "closed": 1972,
     "paths": [
       [
         [
@@ -70953,9 +70953,9 @@
     ]
   },
   {
-    "name": "Brampton Hartleyburn Railway",
-    "opened": 1850,
-    "closed": 2050,
+    "name": "Brampton Railway",
+    "opened": 1836,
+    "closed": 1953,
     "paths": [
       [
         [
@@ -72060,9 +72060,9 @@
     ]
   },
   {
-    "name": "Brampton  Hartleyburn Railway",
-    "opened": 1850,
-    "closed": 2050,
+    "name": "Brampton Railway",
+    "opened": 1836,
+    "closed": 1953,
     "paths": [
       [
         [
@@ -72249,9 +72249,9 @@
     ]
   },
   {
-    "name": "Brampton  Hartley Railway",
-    "opened": 1850,
-    "closed": 2050,
+    "name": "Brampton Railway",
+    "opened": 1836,
+    "closed": 1953,
     "paths": [
       [
         [
@@ -72278,9 +72278,9 @@
     ]
   },
   {
-    "name": "Eden Valley Branch",
-    "opened": 1850,
-    "closed": 2050,
+    "name": "Eden Valley Railway (preserved section)",
+    "opened": 1862,
+    "closed": 1989,
     "paths": [
       [
         [
@@ -72631,9 +72631,9 @@
     ]
   },
   {
-    "name": "Kelton Fell Line",
-    "opened": 1850,
-    "closed": 2050,
+    "name": "Rowrah and Kelton Fell Railway",
+    "opened": 1877,
+    "closed": 1933,
     "paths": [
       [
         [
@@ -73002,9 +73002,9 @@
     ]
   },
   {
-    "name": "Rowrah - Marron Junction Line",
-    "opened": 1850,
-    "closed": 2050,
+    "name": "Cleator and Workington Junction Railway Rowrah branch",
+    "opened": 1882,
+    "closed": 1938,
     "paths": [
       [
         [
@@ -74200,8 +74200,8 @@
   },
   {
     "name": "Appleby North Junction to West Junction",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1876,
+    "closed": 1962,
     "paths": [
       [
         [
@@ -74435,8 +74435,8 @@
   },
   {
     "name": "Waverley Line",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1862,
+    "closed": 1969,
     "paths": [
       [
         [
@@ -75370,8 +75370,8 @@
   },
   {
     "name": "Dalton Junction to Park South Junction Curve",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1860,
+    "closed": 1990,
     "paths": [
       [
         [
@@ -75593,8 +75593,8 @@
   },
   {
     "name": "Sandscale Iron Mines",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1870,
+    "closed": 1900,
     "paths": [
       [
         [
@@ -75778,8 +75778,8 @@
   },
   {
     "name": "Stainton Branch",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1870,
+    "closed": 1910,
     "paths": [
       [
         [
@@ -75967,7 +75967,7 @@
   },
   {
     "name": "Lindal Tunnel",
-    "opened": 1850,
+    "opened": 1851,
     "closed": 2050,
     "paths": [
       [
@@ -75984,8 +75984,8 @@
   },
   {
     "name": "Foxfield to Coniston Branch",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1859,
+    "closed": 1962,
     "paths": [
       [
         [
@@ -76775,8 +76775,8 @@
   },
   {
     "name": "Stank Branch",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1873,
+    "closed": 1901,
     "paths": [
       [
         [
@@ -76928,8 +76928,8 @@
   },
   {
     "name": "Skygarth Viaduct",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1862,
+    "closed": 1989,
     "paths": [
       [
         [
@@ -76945,8 +76945,8 @@
   },
   {
     "name": "Workington Docks Branch",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1860,
+    "closed": 1992,
     "paths": [
       [
         [
@@ -77414,8 +77414,8 @@
   },
   {
     "name": "Former Dock Bridge",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1860,
+    "closed": 1992,
     "paths": [
       [
         [
@@ -78009,8 +78009,8 @@
   },
   {
     "name": "Lowgill Viaduct",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1861,
+    "closed": 1967,
     "paths": [
       [
         [
@@ -78082,8 +78082,8 @@
   },
   {
     "name": "Port Carlisle Branch",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1854,
+    "closed": 1932,
     "paths": [
       [
         [
@@ -78293,8 +78293,8 @@
   },
   {
     "name": "Edinburgh to Carlisle Line",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1862,
+    "closed": 1969,
     "paths": [
       [
         [
@@ -78920,7 +78920,7 @@
   },
   {
     "name": "Longtown Military Sidings",
-    "opened": 1850,
+    "opened": 1938,
     "closed": 2050,
     "paths": [
       [
@@ -80824,8 +80824,8 @@
   },
   {
     "name": "Maryport and Carlisle Goods Lines",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1840,
+    "closed": 1960,
     "paths": [
       [
         [
@@ -81187,7 +81187,7 @@
   },
   {
     "name": "Settle-Carlisle Railway - Crosby Garrett Tunnel",
-    "opened": 1850,
+    "opened": 1876,
     "closed": 2050,
     "paths": [
       [
@@ -81222,8 +81222,8 @@
   },
   {
     "name": "Waverley Viaduct",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1862,
+    "closed": 1969,
     "paths": [
       [
         [
@@ -81251,7 +81251,7 @@
   },
   {
     "name": "Armathwaite Tunnel",
-    "opened": 1850,
+    "opened": 1876,
     "closed": 2050,
     "paths": [
       [
@@ -81278,8 +81278,8 @@
   },
   {
     "name": "Hincaster Branch",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1876,
+    "closed": 1966,
     "paths": [
       [
         [
@@ -81623,7 +81623,7 @@
   },
   {
     "name": "Lakeside and Haverthwaite Railway",
-    "opened": 1850,
+    "opened": 1869,
     "closed": 2050,
     "paths": [
       [
@@ -82442,8 +82442,8 @@
   },
   {
     "name": "Smardale Gill Viaduct",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1861,
+    "closed": 1962,
     "paths": [
       [
         [
@@ -82467,8 +82467,8 @@
   },
   {
     "name": "Wensleydale Railway",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1878,
+    "closed": 1959,
     "paths": [
       [
         [
@@ -82540,8 +82540,8 @@
   },
   {
     "name": "Belah Viaduct",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1861,
+    "closed": 1962,
     "paths": [
       [
         [
@@ -82567,8 +82567,8 @@
   },
   {
     "name": "Lady Syke Bridge",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1862,
+    "closed": 1969,
     "paths": [
       [
         [
@@ -82584,7 +82584,7 @@
   },
   {
     "name": "Newcastle and Carlisle Railway",
-    "opened": 1834,
+    "opened": 1838,
     "closed": 2050,
     "paths": [
       [
@@ -82611,8 +82611,8 @@
   },
   {
     "name": "South Durham and Lancashire Union Railway",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1861,
+    "closed": 1962,
     "paths": [
       [
         [
@@ -83452,8 +83452,8 @@
   },
   {
     "name": "Bigrigg Branch",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1860,
+    "closed": 1930,
     "paths": [
       [
         [
@@ -83533,8 +83533,8 @@
   },
   {
     "name": "Keekle Viaduct",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1879,
+    "closed": 1992,
     "paths": [
       [
         [
@@ -83550,8 +83550,8 @@
   },
   {
     "name": "Central Way",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1879,
+    "closed": 1992,
     "paths": [
       [
         [
@@ -83579,8 +83579,8 @@
   },
   {
     "name": "Derwent Works Branch",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1880,
+    "closed": 1990,
     "paths": [
       [
         [
@@ -83628,8 +83628,8 @@
   },
   {
     "name": "Moss Bay Branch",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1870,
+    "closed": 1992,
     "paths": [
       [
         [
@@ -83851,7 +83851,7 @@
   },
   {
     "name": "Harrington Branch",
-    "opened": 1850,
+    "opened": 1844,
     "closed": 2050,
     "paths": [
       [
@@ -84045,7 +84045,7 @@
   {
     "name": "Harrington Colliery",
     "opened": 1850,
-    "closed": 2050,
+    "closed": 1968,
     "paths": [
       [
         [
@@ -84281,8 +84281,8 @@
   },
   {
     "name": "Gilgarran Branch",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1879,
+    "closed": 1960,
     "paths": [
       [
         [
@@ -84962,7 +84962,7 @@
   },
   {
     "name": "Carlisle Grand Junction Line",
-    "opened": 1850,
+    "opened": 1877,
     "closed": 2050,
     "paths": [
       [
@@ -85603,8 +85603,8 @@
   },
   {
     "name": "Stainmore Railway",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1861,
+    "closed": 1962,
     "paths": [
       [
         [
@@ -85962,8 +85962,8 @@
   },
   {
     "name": "Glaxo Branch",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1948,
+    "closed": 1994,
     "paths": [
       [
         [
@@ -86167,8 +86167,8 @@
   },
   {
     "name": "Millwood Curve",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1870,
+    "closed": 1970,
     "paths": [
       [
         [
@@ -86406,8 +86406,8 @@
   },
   {
     "name": "Dock",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1860,
+    "closed": 1990,
     "paths": [
       [
         [
@@ -86461,8 +86461,8 @@
   },
   {
     "name": "Long Incline",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1860,
+    "closed": 1960,
     "paths": [
       [
         [
@@ -86532,8 +86532,8 @@
   },
   {
     "name": "Riddings Junction to Langholm Branch",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1864,
+    "closed": 1967,
     "paths": [
       [
         [
@@ -86558,7 +86558,7 @@
   {
     "name": "Collier Lane Sidings",
     "opened": 1850,
-    "closed": 2050,
+    "closed": 1990,
     "paths": [
       [
         [
@@ -86700,7 +86700,7 @@
   },
   {
     "name": "Upperby Up Through Goods",
-    "opened": 1850,
+    "opened": 1877,
     "closed": 2050,
     "paths": [
       [
@@ -86773,7 +86773,7 @@
   },
   {
     "name": "Upperby Run-round siding",
-    "opened": 1850,
+    "opened": 1877,
     "closed": 2050,
     "paths": [
       [
@@ -87288,7 +87288,7 @@
   },
   {
     "name": "Upperby Down Through Goods",
-    "opened": 1850,
+    "opened": 1877,
     "closed": 2050,
     "paths": [
       [
@@ -87349,7 +87349,7 @@
   },
   {
     "name": "Newcastle Goods Lines",
-    "opened": 1850,
+    "opened": 1838,
     "closed": 2050,
     "paths": [
       [
@@ -87468,7 +87468,7 @@
   },
   {
     "name": "Gretna Branch",
-    "opened": 1850,
+    "opened": 1847,
     "closed": 2050,
     "paths": [
       [
@@ -87729,7 +87729,7 @@
   },
   {
     "name": "Thistle Viaduct",
-    "opened": 1850,
+    "opened": 1847,
     "closed": 2050,
     "paths": [
       [
@@ -87746,8 +87746,8 @@
   },
   {
     "name": "Hodbarrow Branch",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1860,
+    "closed": 1968,
     "paths": [
       [
         [
@@ -87987,7 +87987,7 @@
   },
   {
     "name": "Vickers Sons & Maxim Gun Range Siding",
-    "opened": 1850,
+    "opened": 1890,
     "closed": 2050,
     "paths": [
       [
@@ -88560,8 +88560,8 @@
   },
   {
     "name": "Liddel Viaduct",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1862,
+    "closed": 1969,
     "paths": [
       [
         [
@@ -88601,7 +88601,7 @@
   },
   {
     "name": "Smalmstown Military Sidings",
-    "opened": 1850,
+    "opened": 1938,
     "closed": 2050,
     "paths": [
       [
@@ -88658,8 +88658,8 @@
   },
   {
     "name": "Preston Street Goods Branch",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1852,
+    "closed": 1980,
     "paths": [
       [
         [
@@ -88711,7 +88711,7 @@
   },
   {
     "name": "Haverthwaite East Tunnel",
-    "opened": 1850,
+    "opened": 1869,
     "closed": 2050,
     "paths": [
       [
@@ -88738,8 +88738,8 @@
   },
   {
     "name": "Flimby Colliery",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1846,
+    "closed": 1992,
     "paths": [
       [
         [
@@ -89063,8 +89063,8 @@
   },
   {
     "name": "Salterhall Quarry",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1860,
+    "closed": 1930,
     "paths": [
       [
         [
@@ -89104,8 +89104,8 @@
   },
   {
     "name": "Salterhill Mine",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1860,
+    "closed": 1930,
     "paths": [
       [
         [
@@ -89177,8 +89177,8 @@
   },
   {
     "name": "Alice Pit",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1860,
+    "closed": 1930,
     "paths": [
       [
         [
@@ -89210,8 +89210,8 @@
   },
   {
     "name": "Buckhill Pit",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1860,
+    "closed": 1930,
     "paths": [
       [
         [
@@ -89263,8 +89263,8 @@
   },
   {
     "name": "Seatonmoor Colliery",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1887,
+    "closed": 1930,
     "paths": [
       [
         [
@@ -89314,8 +89314,8 @@
   },
   {
     "name": "Carlisle Upperby Junction to London Road Junction",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1877,
+    "closed": 1990,
     "paths": [
       [
         [
@@ -89469,8 +89469,8 @@
   },
   {
     "name": "Allerdale Coal Company Colliery Railway",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1887,
+    "closed": 1992,
     "paths": [
       [
         [
@@ -89558,8 +89558,8 @@
   },
   {
     "name": "Workington Dock Branch",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1860,
+    "closed": 1992,
     "paths": [
       [
         [
@@ -89595,8 +89595,8 @@
   },
   {
     "name": "Merchant's Quay",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1860,
+    "closed": 1990,
     "paths": [
       [
         [
@@ -89664,8 +89664,8 @@
   },
   {
     "name": "Ward Hall Quarries",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1860,
+    "closed": 1930,
     "paths": [
       [
         [
@@ -89781,8 +89781,8 @@
   },
   {
     "name": "South Carlisle Goods Lines",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1877,
+    "closed": 1990,
     "paths": [
       [
         [
@@ -89892,8 +89892,8 @@
   },
   {
     "name": "Canal Branch",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1854,
+    "closed": 1964,
     "paths": [
       [
         [
@@ -90013,8 +90013,8 @@
   },
   {
     "name": "Brunthill Stainton Sidings",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1860,
+    "closed": 1930,
     "paths": [
       [
         [
@@ -90042,8 +90042,8 @@
   },
   {
     "name": "Crosshow Colliery",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1860,
+    "closed": 1930,
     "paths": [
       [
         [
@@ -90175,8 +90175,8 @@
   },
   {
     "name": "Moor Row Junction to Corkickle Branch",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1855,
+    "closed": 1980,
     "paths": [
       [
         [
@@ -90244,8 +90244,8 @@
   },
   {
     "name": "Moor Row and Birksbridge Line",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1855,
+    "closed": 1980,
     "paths": [
       [
         [
@@ -90525,8 +90525,8 @@
   },
   {
     "name": "Cleator Iron Ore Mine",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1855,
+    "closed": 1980,
     "paths": [
       [
         [
@@ -90594,8 +90594,8 @@
   },
   {
     "name": "Mowbray Branch",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1860,
+    "closed": 1930,
     "paths": [
       [
         [
@@ -90683,8 +90683,8 @@
   },
   {
     "name": "Hodbarrow Pier",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1860,
+    "closed": 1968,
     "paths": [
       [
         [
@@ -90760,8 +90760,8 @@
   },
   {
     "name": "Hawcoat Branch",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1870,
+    "closed": 1920,
     "paths": [
       [
         [
@@ -90841,8 +90841,8 @@
   },
   {
     "name": "Dickson's Siding",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1860,
+    "closed": 1960,
     "paths": [
       [
         [
@@ -90882,7 +90882,7 @@
   },
   {
     "name": "Longtown Ministry of Defence Lines Link",
-    "opened": 1850,
+    "opened": 1938,
     "closed": 2050,
     "paths": [
       [
@@ -90979,7 +90979,7 @@
   },
   {
     "name": "Penrith Loop",
-    "opened": 1850,
+    "opened": 1846,
     "closed": 2050,
     "paths": [
       [
@@ -91004,8 +91004,8 @@
   },
   {
     "name": "Clifton South Curve",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1862,
+    "closed": 1962,
     "paths": [
       [
         [
@@ -91057,8 +91057,8 @@
   },
   {
     "name": "Close Quarry Line",
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1860,
+    "closed": 1930,
     "paths": [
       [
         [
@@ -91095,7 +91095,7 @@
   {
     "name": "Shunt Neck",
     "opened": 1850,
-    "closed": 2050,
+    "closed": 1990,
     "paths": [
       [
         [
@@ -91117,6 +91117,163 @@
         [
           -2.665602,
           54.494391
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "Eden Valley Railway (preserved section)",
+    "opened": 2003,
+    "closed": 2050,
+    "paths": [
+      [
+        [
+          -2.3750561,
+          54.5308112
+        ],
+        [
+          -2.3761803,
+          54.5314836
+        ],
+        [
+          -2.3794202,
+          54.5335341
+        ],
+        [
+          -2.3828447,
+          54.5356479
+        ],
+        [
+          -2.3840786,
+          54.5364003
+        ],
+        [
+          -2.3846032,
+          54.5366813
+        ],
+        [
+          -2.3852866,
+          54.5370226
+        ],
+        [
+          -2.3868874,
+          54.5376883
+        ],
+        [
+          -2.3887942,
+          54.538279
+        ],
+        [
+          -2.391126,
+          54.5388964
+        ],
+        [
+          -2.3935877,
+          54.5395051
+        ],
+        [
+          -2.3983424,
+          54.5407173
+        ],
+        [
+          -2.3998186,
+          54.5410877
+        ],
+        [
+          -2.4011149,
+          54.5414905
+        ],
+        [
+          -2.4022723,
+          54.5419202
+        ],
+        [
+          -2.4036071,
+          54.5424797
+        ],
+        [
+          -2.404848,
+          54.5429985
+        ],
+        [
+          -2.4077029,
+          54.5439922
+        ],
+        [
+          -2.413205,
+          54.5459345
+        ],
+        [
+          -2.4203235,
+          54.5484318
+        ],
+        [
+          -2.4229025,
+          54.5493266
+        ],
+        [
+          -2.4249086,
+          54.5499755
+        ],
+        [
+          -2.4269741,
+          54.550484
+        ],
+        [
+          -2.4289648,
+          54.550842
+        ],
+        [
+          -2.4302225,
+          54.5510076
+        ],
+        [
+          -2.4360725,
+          54.551715
+        ],
+        [
+          -2.4368441,
+          54.5518448
+        ],
+        [
+          -2.4379783,
+          54.5520686
+        ],
+        [
+          -2.4395511,
+          54.5524623
+        ],
+        [
+          -2.4405862,
+          54.5527702
+        ],
+        [
+          -2.4420593,
+          54.5533551
+        ],
+        [
+          -2.4460625,
+          54.5550213
+        ],
+        [
+          -2.4491413,
+          54.5564142
+        ],
+        [
+          -2.4504874,
+          54.5572944
+        ],
+        [
+          -2.4522657,
+          54.558595
+        ],
+        [
+          -2.4546562,
+          54.5603612
+        ],
+        [
+          -2.4571003,
+          54.5621003
         ]
       ]
     ]

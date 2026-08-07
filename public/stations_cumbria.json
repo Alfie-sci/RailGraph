@@ -5,7 +5,7 @@
       -2.9330473,
       54.8902575
     ],
-    "opened": 1850,
+    "opened": 1847,
     "closed": 2050,
     "wikipedia": "https://en.wikipedia.org/wiki/Carlisle railway station"
   },
@@ -15,9 +15,10 @@
       -2.7720801,
       54.809435
     ],
-    "opened": 1850,
-    "closed": 2050,
-    "wikipedia": "https://en.wikipedia.org/wiki/Armathwaite railway station"
+    "opened": 1876,
+    "closed": 1970,
+    "wikipedia": "https://en.wikipedia.org/wiki/Armathwaite railway station",
+    "reopened": 1986
   },
   {
     "name": "Lazonby and Kirkoswald",
@@ -25,9 +26,10 @@
       -2.7036908,
       54.7508153
     ],
-    "opened": 1850,
-    "closed": 2050,
-    "wikipedia": "https://en.wikipedia.org/wiki/Lazonby & Kirkoswald railway station"
+    "opened": 1876,
+    "closed": 1970,
+    "wikipedia": "https://en.wikipedia.org/wiki/Lazonby & Kirkoswald railway station",
+    "reopened": 1986
   },
   {
     "name": "Langwathby",
@@ -35,9 +37,10 @@
       -2.6635574,
       54.6943632
     ],
-    "opened": 1850,
-    "closed": 2050,
-    "wikipedia": "https://en.wikipedia.org/wiki/Langwathby railway station"
+    "opened": 1876,
+    "closed": 1970,
+    "wikipedia": "https://en.wikipedia.org/wiki/Langwathby railway station",
+    "reopened": 1986
   },
   {
     "name": "Garsdale",
@@ -45,9 +48,10 @@
       -2.3263682,
       54.3214617
     ],
-    "opened": 1850,
-    "closed": 2050,
-    "wikipedia": "https://en.wikipedia.org/wiki/Garsdale railway station"
+    "opened": 1876,
+    "closed": 1970,
+    "wikipedia": "https://en.wikipedia.org/wiki/Garsdale railway station",
+    "reopened": 1986
   },
   {
     "name": "Dent",
@@ -55,9 +59,10 @@
       -2.3636343,
       54.2825661
     ],
-    "opened": 1850,
-    "closed": 2050,
-    "wikipedia": "https://en.wikipedia.org/wiki/Dent railway station"
+    "opened": 1877,
+    "closed": 1970,
+    "wikipedia": "https://en.wikipedia.org/wiki/Dent railway station",
+    "reopened": 1986
   },
   {
     "name": "Staveley",
@@ -65,7 +70,7 @@
       -2.8190719,
       54.3756184
     ],
-    "opened": 1850,
+    "opened": 1847,
     "closed": 2050,
     "wikipedia": "https://en.wikipedia.org/wiki/Staveley railway station"
   },
@@ -75,8 +80,8 @@
       -2.5693652,
       54.2363138
     ],
-    "opened": 1850,
-    "closed": 2050
+    "opened": 1861,
+    "closed": 1954
   },
   {
     "name": "Sedbergh",
@@ -84,8 +89,8 @@
       -2.5500763,
       54.3211962
     ],
-    "opened": 1850,
-    "closed": 2050
+    "opened": 1861,
+    "closed": 1954
   },
   {
     "name": "Warcop",
@@ -93,8 +98,9 @@
       -2.3825907,
       54.5354896
     ],
-    "opened": 1850,
-    "closed": 2050
+    "opened": 1862,
+    "closed": 1962,
+    "reopened": 2003
   },
   {
     "name": "Appleby East",
@@ -102,8 +108,8 @@
       -2.4838184,
       54.5809427
     ],
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1862,
+    "closed": 1962,
     "wikipedia": "https://en.wikipedia.org/wiki/Appleby East railway station"
   },
   {
@@ -114,7 +120,8 @@
     ],
     "opened": 1861,
     "closed": 1962,
-    "wikipedia": "https://en.wikipedia.org/wiki/Kirkby Stephen East railway station"
+    "wikipedia": "https://en.wikipedia.org/wiki/Kirkby Stephen East railway station",
+    "reopened": 2011
   },
   {
     "name": "Heversham",
@@ -122,8 +129,8 @@
       -2.7726122,
       54.2371976
     ],
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1890,
+    "closed": 1942,
     "wikipedia": "https://en.wikipedia.org/wiki/Heversham railway station"
   },
   {
@@ -132,7 +139,7 @@
       -2.9740018,
       54.1779678
     ],
-    "opened": 1850,
+    "opened": 1857,
     "closed": 2050,
     "wikipedia": "https://en.wikipedia.org/wiki/Cark & Cartmel railway station"
   },
@@ -142,7 +149,7 @@
       -3.1788418,
       54.1542369
     ],
-    "opened": 1850,
+    "opened": 1846,
     "closed": 2050,
     "wikipedia": "https://en.wikipedia.org/wiki/Dalton railway station"
   },
@@ -152,8 +159,8 @@
       -3.2279175,
       54.0951868
     ],
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1881,
+    "closed": 1936,
     "wikipedia": "https://en.wikipedia.org/wiki/Ramsden Dock railway station"
   },
   {
@@ -162,7 +169,7 @@
       -3.2159351,
       54.2585965
     ],
-    "opened": 1850,
+    "opened": 1848,
     "closed": 2050,
     "wikipedia": "https://en.wikipedia.org/wiki/Foxfield railway station"
   },
@@ -182,7 +189,7 @@
       -3.4851711,
       54.3962884
     ],
-    "opened": 1850,
+    "opened": 1849,
     "closed": 2050,
     "wikipedia": "https://en.wikipedia.org/wiki/Seascale railway station"
   },
@@ -192,7 +199,7 @@
       -3.5656239,
       54.4562273
     ],
-    "opened": 1850,
+    "opened": 1849,
     "closed": 2050,
     "wikipedia": "https://en.wikipedia.org/wiki/Nethertown railway station"
   },
@@ -202,7 +209,7 @@
       -3.5655496,
       54.6135197
     ],
-    "opened": 1850,
+    "opened": 1845,
     "closed": 2050,
     "wikipedia": "https://en.wikipedia.org/wiki/Harrington railway station"
   },
@@ -212,8 +219,8 @@
       -3.5536139,
       54.6648269
     ],
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1880,
+    "closed": 1953,
     "wikipedia": "https://en.wikipedia.org/wiki/Siddick Junction railway station"
   },
   {
@@ -222,7 +229,7 @@
       -3.5205306,
       54.6899875
     ],
-    "opened": 1850,
+    "opened": 1846,
     "closed": 2050,
     "wikipedia": "https://en.wikipedia.org/wiki/Flimby railway station"
   },
@@ -232,8 +239,8 @@
       -3.3004264,
       54.7801033
     ],
-    "opened": 1850,
-    "closed": 2050
+    "opened": 1848,
+    "closed": 1950
   },
   {
     "name": "Leegate",
@@ -241,8 +248,8 @@
       -3.238556,
       54.7990378
     ],
-    "opened": 1850,
-    "closed": 2050
+    "opened": 1848,
+    "closed": 1950
   },
   {
     "name": "Baggrow",
@@ -250,8 +257,8 @@
       -3.2748103,
       54.7662558
     ],
-    "opened": 1850,
-    "closed": 2050
+    "opened": 1870,
+    "closed": 1930
   },
   {
     "name": "Blackdyke",
@@ -259,8 +266,8 @@
       -3.341571,
       54.855314
     ],
-    "opened": 1850,
-    "closed": 2050
+    "opened": 1856,
+    "closed": 1964
   },
   {
     "name": "Silloth",
@@ -268,8 +275,8 @@
       -3.3894497,
       54.8675237
     ],
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1856,
+    "closed": 1964,
     "wikipedia": "https://en.wikipedia.org/wiki/Silloth railway station"
   },
   {
@@ -278,8 +285,8 @@
       -3.5233651,
       54.6621192
     ],
-    "opened": 1850,
-    "closed": 2050
+    "opened": 1883,
+    "closed": 1922
   },
   {
     "name": "Kirkbride",
@@ -287,8 +294,8 @@
       -3.203626,
       54.8992604
     ],
-    "opened": 1850,
-    "closed": 2050
+    "opened": 1856,
+    "closed": 1964
   },
   {
     "name": "Drumburgh",
@@ -296,8 +303,8 @@
       -3.1369036,
       54.9260308
     ],
-    "opened": 1850,
-    "closed": 2050
+    "opened": 1854,
+    "closed": 1955
   },
   {
     "name": "Port Carlisle",
@@ -305,8 +312,8 @@
       -3.1850822,
       54.9471446
     ],
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1854,
+    "closed": 1932,
     "wikipedia": "https://en.wikipedia.org/wiki/Port Carlisle railway station"
   },
   {
@@ -315,7 +322,7 @@
       -2.9885758,
       54.846165
     ],
-    "opened": 1850,
+    "opened": 1844,
     "closed": 2050,
     "wikipedia": "https://en.wikipedia.org/wiki/Dalston railway station (Cumbria)"
   },
@@ -325,8 +332,8 @@
       -2.9456002,
       54.8636465
     ],
-    "opened": 1850,
-    "closed": 2050
+    "opened": 1858,
+    "closed": 1951
   },
   {
     "name": "Newby Bridge Halt",
@@ -334,8 +341,9 @@
       -2.9739215,
       54.2696333
     ],
-    "opened": 1850,
-    "closed": 2050
+    "opened": 1905,
+    "closed": 1965,
+    "reopened": 1973
   },
   {
     "name": "Haverthwaite",
@@ -343,8 +351,9 @@
       -3.0000168,
       54.2497682
     ],
-    "opened": 1850,
-    "closed": 2050
+    "opened": 1869,
+    "closed": 1965,
+    "reopened": 1973
   },
   {
     "name": "Greenodd",
@@ -352,8 +361,8 @@
       -3.0522475,
       54.2290164
     ],
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1869,
+    "closed": 1941,
     "wikipedia": "https://en.wikipedia.org/wiki/Greenodd railway station"
   },
   {
@@ -362,7 +371,7 @@
       -3.4081846,
       54.3558349
     ],
-    "opened": 1850,
+    "opened": 1875,
     "closed": 2050,
     "wikipedia": "https://en.wikipedia.org/wiki/Ravenglass (R&ER) railway station"
   },
@@ -372,8 +381,8 @@
       -3.2434366,
       54.6676435
     ],
-    "opened": 1850,
-    "closed": 2050
+    "opened": 1865,
+    "closed": 1966
   },
   {
     "name": "Woodend",
@@ -381,8 +390,8 @@
       -3.5308525,
       54.5019056
     ],
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1857,
+    "closed": 1947,
     "wikipedia": "https://en.wikipedia.org/wiki/Woodend railway station"
   },
   {
@@ -391,8 +400,8 @@
       -2.893558,
       54.6435146
     ],
-    "opened": 1850,
-    "closed": 2050
+    "opened": 1865,
+    "closed": 1972
   },
   {
     "name": "Smardale",
@@ -410,8 +419,8 @@
       -2.5588609,
       54.6184464
     ],
-    "opened": 1850,
-    "closed": 2050
+    "opened": 1862,
+    "closed": 1953
   },
   {
     "name": "Temple Sowerby",
@@ -419,8 +428,8 @@
       -2.6008058,
       54.6274503
     ],
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1862,
+    "closed": 1953,
     "wikipedia": "https://en.wikipedia.org/wiki/Temple Sowerby railway station"
   },
   {
@@ -429,18 +438,9 @@
       -3.1642894,
       54.8291227
     ],
-    "opened": 1850,
+    "opened": 1843,
     "closed": 2050,
     "wikipedia": "https://en.wikipedia.org/wiki/Wigton railway station"
-  },
-  {
-    "name": "Sillloth Miniature Railway",
-    "coordinates": [
-      -3.3768816,
-      54.8811186
-    ],
-    "opened": 1850,
-    "closed": 2050
   },
   {
     "name": "Cleator Moor West",
@@ -448,8 +448,8 @@
       -3.5324374,
       54.5249445
     ],
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1879,
+    "closed": 1931,
     "wikipedia": "https://en.wikipedia.org/wiki/Cleator Moor West railway station"
   },
   {
@@ -458,7 +458,7 @@
       -2.486536,
       54.58041
     ],
-    "opened": 1850,
+    "opened": 1876,
     "closed": 2050,
     "wikipedia": "https://en.wikipedia.org/wiki/Appleby railway station"
   },
@@ -468,8 +468,8 @@
       -3.3647082,
       54.6602626
     ],
-    "opened": 1850,
-    "closed": 2050
+    "opened": 1847,
+    "closed": 1966
   },
   {
     "name": "Alston",
@@ -477,9 +477,10 @@
       -2.4420114,
       54.8146005
     ],
-    "opened": 1850,
-    "closed": 2050,
-    "wikipedia": "https://en.wikipedia.org/wiki/Alston railway station"
+    "opened": 1852,
+    "closed": 1976,
+    "wikipedia": "https://en.wikipedia.org/wiki/Alston railway station",
+    "reopened": 1983
   },
   {
     "name": "Ulverston",
@@ -487,7 +488,7 @@
       -3.0967144,
       54.1921432
     ],
-    "opened": 1850,
+    "opened": 1854,
     "closed": 2050
   },
   {
@@ -496,7 +497,7 @@
       -3.4940868,
       54.7112989
     ],
-    "opened": 1850,
+    "opened": 1840,
     "closed": 2050,
     "wikipedia": "https://en.wikipedia.org/wiki/Maryport railway station"
   },
@@ -506,8 +507,8 @@
       -3.1979454,
       54.1374062
     ],
-    "opened": 1850,
-    "closed": 2050
+    "opened": 1846,
+    "closed": 1950
   },
   {
     "name": "Kirkby-in-Furness",
@@ -515,7 +516,7 @@
       -3.1872166,
       54.2329033
     ],
-    "opened": 1850,
+    "opened": 1848,
     "closed": 2050,
     "wikipedia": "https://en.wikipedia.org/wiki/Kirkby-in-Furness railway station"
   },
@@ -525,7 +526,7 @@
       -2.9028039,
       54.195693
     ],
-    "opened": 1850,
+    "opened": 1857,
     "closed": 2050,
     "wikipedia": "https://en.wikipedia.org/wiki/Grange-over-Sands railway station"
   },
@@ -535,7 +536,7 @@
       -3.5912401,
       54.4923531
     ],
-    "opened": 1850,
+    "opened": 1849,
     "closed": 2050,
     "wikipedia": "https://en.wikipedia.org/wiki/St Bees railway station"
   },
@@ -545,9 +546,10 @@
       -2.8319918,
       54.883738
     ],
-    "opened": 1850,
-    "closed": 2050,
-    "wikipedia": "https://en.wikipedia.org/wiki/Wetheral railway station"
+    "opened": 1836,
+    "closed": 1967,
+    "wikipedia": "https://en.wikipedia.org/wiki/Wetheral railway station",
+    "reopened": 1981
   },
   {
     "name": "Barrow-in-Furness",
@@ -555,7 +557,7 @@
       -3.2260261,
       54.1191205
     ],
-    "opened": 1850,
+    "opened": 1846,
     "closed": 2050,
     "wikipedia": "https://en.wikipedia.org/wiki/Barrow-in-Furness railway station"
   },
@@ -575,7 +577,7 @@
       -3.5871793,
       54.5532204
     ],
-    "opened": 1850,
+    "opened": 1847,
     "closed": 2050,
     "wikipedia": "https://en.wikipedia.org/wiki/Whitehaven railway station"
   },
@@ -585,9 +587,10 @@
       -2.9554994,
       54.2777237
     ],
-    "opened": 1850,
-    "closed": 2050,
-    "wikipedia": "https://en.wikipedia.org/wiki/Lakeside railway station (England)"
+    "opened": 1869,
+    "closed": 1965,
+    "wikipedia": "https://en.wikipedia.org/wiki/Lakeside railway station (England)",
+    "reopened": 1973
   },
   {
     "name": "Burneside",
@@ -595,7 +598,7 @@
       -2.767351,
       54.3555182
     ],
-    "opened": 1850,
+    "opened": 1847,
     "closed": 2050,
     "wikipedia": "https://en.wikipedia.org/wiki/Burneside railway station"
   },
@@ -605,7 +608,7 @@
       -2.9252051,
       54.1728754
     ],
-    "opened": 1850,
+    "opened": 1857,
     "closed": 2050,
     "wikipedia": "https://en.wikipedia.org/wiki/Kents Bank railway station"
   },
@@ -615,7 +618,7 @@
       -2.7038502,
       54.9321536
     ],
-    "opened": 1850,
+    "opened": 1836,
     "closed": 2050,
     "wikipedia": "https://en.wikipedia.org/wiki/Brampton railway station (Cumbria)"
   },
@@ -695,7 +698,7 @@
       -2.7588031,
       54.6619974
     ],
-    "opened": 1850,
+    "opened": 1846,
     "closed": 2050,
     "wikipedia": "https://en.wikipedia.org/wiki/Penrith railway station"
   },
@@ -705,9 +708,10 @@
       -2.368703,
       54.4549076
     ],
-    "opened": 1850,
-    "closed": 2050,
-    "wikipedia": "https://en.wikipedia.org/wiki/Kirkby Stephen railway station"
+    "opened": 1876,
+    "closed": 1970,
+    "wikipedia": "https://en.wikipedia.org/wiki/Kirkby Stephen railway station",
+    "reopened": 1986
   },
   {
     "name": "Windermere",
@@ -715,7 +719,7 @@
       -2.9033054,
       54.3794896
     ],
-    "opened": 1850,
+    "opened": 1847,
     "closed": 2050,
     "wikipedia": "https://en.wikipedia.org/wiki/Windermere railway station"
   },
@@ -725,7 +729,7 @@
       -3.558903,
       54.6449643
     ],
-    "opened": 1850,
+    "opened": 1847,
     "closed": 2050,
     "wikipedia": "https://en.wikipedia.org/wiki/Workington railway station"
   },
@@ -735,7 +739,7 @@
       -2.7401448,
       54.3322466
     ],
-    "opened": 1850,
+    "opened": 1847,
     "closed": 2050,
     "wikipedia": "https://en.wikipedia.org/wiki/Kendal railway station"
   },
@@ -745,7 +749,7 @@
       -2.7217774,
       54.3050597
     ],
-    "opened": 1850,
+    "opened": 1846,
     "closed": 2050,
     "wikipedia": "https://en.wikipedia.org/wiki/Oxenholme Lake District railway station"
   },
@@ -755,7 +759,7 @@
       -2.8280672,
       54.202601
     ],
-    "opened": 1850,
+    "opened": 1857,
     "closed": 2050,
     "wikipedia": "https://en.wikipedia.org/wiki/Arnside railway station"
   },
@@ -765,8 +769,8 @@
       -3.5402376,
       54.6474103
     ],
-    "opened": 1850,
-    "closed": 2050
+    "opened": 1847,
+    "closed": 1951
   },
   {
     "name": "Roose",
@@ -774,7 +778,7 @@
       -3.1943835,
       54.1150592
     ],
-    "opened": 1850,
+    "opened": 1882,
     "closed": 2050,
     "wikipedia": "https://en.wikipedia.org/wiki/Roose railway station"
   },
@@ -784,8 +788,8 @@
       -2.463348,
       54.4426565
     ],
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1861,
+    "closed": 1952,
     "wikipedia": "https://en.wikipedia.org/wiki/Ravenstonedale railway station"
   },
   {
@@ -794,8 +798,8 @@
       -2.5554225,
       54.4427314
     ],
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1861,
+    "closed": 1952,
     "wikipedia": "https://en.wikipedia.org/wiki/Gaisgill railway station"
   },
   {
@@ -804,8 +808,8 @@
       -2.9848134,
       54.94102
     ],
-    "opened": 1850,
-    "closed": 2050
+    "opened": 1847,
+    "closed": 1950
   },
   {
     "name": "Glasson",
@@ -813,8 +817,8 @@
       -3.1661906,
       54.9347597
     ],
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1854,
+    "closed": 1932,
     "wikipedia": "https://en.wikipedia.org/wiki/Glasson railway station"
   },
   {
@@ -823,8 +827,8 @@
       -3.2123356,
       54.9081572
     ],
-    "opened": 1850,
-    "closed": 2050
+    "opened": 1870,
+    "closed": 1933
   },
   {
     "name": "Bowness",
@@ -832,8 +836,8 @@
       -3.2296494,
       54.9492095
     ],
-    "opened": 1850,
-    "closed": 2050
+    "opened": 1869,
+    "closed": 1933
   },
   {
     "name": "Dearham Bridge",
@@ -841,8 +845,8 @@
       -3.4448372,
       54.7218135
     ],
-    "opened": 1850,
-    "closed": 2050
+    "opened": 1840,
+    "closed": 1950
   },
   {
     "name": "Moor Row",
@@ -850,8 +854,8 @@
       -3.5386566,
       54.5165876
     ],
-    "opened": 1850,
-    "closed": 2050
+    "opened": 1857,
+    "closed": 1947
   },
   {
     "name": "Frizington",
@@ -859,8 +863,8 @@
       -3.4955397,
       54.5249925
     ],
-    "opened": 1850,
-    "closed": 2050
+    "opened": 1864,
+    "closed": 1931
   },
   {
     "name": "Cleator Moor East",
@@ -868,8 +872,8 @@
       -3.5282154,
       54.5253367
     ],
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1857,
+    "closed": 1931,
     "wikipedia": "https://en.wikipedia.org/wiki/Cleator Moor East railway station"
   },
   {
@@ -878,8 +882,8 @@
       -3.5201013,
       54.5231583
     ],
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1857,
+    "closed": 1931,
     "wikipedia": "https://en.wikipedia.org/wiki/Cleator Moor railway station"
   },
   {
@@ -888,8 +892,8 @@
       -3.5532368,
       54.5617845
     ],
-    "opened": 1850,
-    "closed": 2050
+    "opened": 1879,
+    "closed": 1931
   },
   {
     "name": "Winder",
@@ -897,8 +901,8 @@
       -3.4728685,
       54.5481542
     ],
-    "opened": 1850,
-    "closed": 2050
+    "opened": 1864,
+    "closed": 1931
   },
   {
     "name": "Yeathouse",
@@ -906,8 +910,8 @@
       -3.4796159,
       54.5372213
     ],
-    "opened": 1850,
-    "closed": 2050
+    "opened": 1864,
+    "closed": 1931
   },
   {
     "name": "Rowrah",
@@ -915,8 +919,8 @@
       -3.4553002,
       54.553573
     ],
-    "opened": 1850,
-    "closed": 2050
+    "opened": 1864,
+    "closed": 1931
   },
   {
     "name": "Arlecdon",
@@ -924,8 +928,8 @@
       -3.4715846,
       54.553669
     ],
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1882,
+    "closed": 1917,
     "wikipedia": "https://en.wikipedia.org/wiki/Arlecdon railway station"
   },
   {
@@ -934,8 +938,8 @@
       -3.4460223,
       54.674844
     ],
-    "opened": 1850,
-    "closed": 2050
+    "opened": 1888,
+    "closed": 1908
   },
   {
     "name": "Workington Central",
@@ -943,8 +947,8 @@
       -3.5472549,
       54.6427826
     ],
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1879,
+    "closed": 1931,
     "wikipedia": "https://en.wikipedia.org/wiki/Workington Central railway station"
   },
   {
@@ -953,8 +957,8 @@
       -3.5194458,
       54.4443796
     ],
-    "opened": 1850,
-    "closed": 2050
+    "opened": 1869,
+    "closed": 1947
   },
   {
     "name": "Torver",
@@ -962,8 +966,8 @@
       -3.1021437,
       54.3381176
     ],
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1859,
+    "closed": 1958,
     "wikipedia": "https://en.wikipedia.org/wiki/Torver railway station"
   },
   {
@@ -972,8 +976,8 @@
       -3.1678629,
       54.3031337
     ],
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1859,
+    "closed": 1958,
     "wikipedia": "https://en.wikipedia.org/wiki/Woodland railway station"
   },
   {
@@ -982,8 +986,8 @@
       -3.0790809,
       54.3681916
     ],
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1859,
+    "closed": 1958,
     "wikipedia": "https://en.wikipedia.org/wiki/Coniston railway station (England)"
   },
   {
@@ -992,8 +996,8 @@
       -3.1750643,
       54.074881
     ],
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1846,
+    "closed": 1936,
     "wikipedia": "https://en.wikipedia.org/wiki/Piel railway station"
   },
   {
@@ -1002,8 +1006,8 @@
       -3.0625315,
       54.1753963
     ],
-    "opened": 1850,
-    "closed": 2050
+    "opened": 1883,
+    "closed": 1917
   },
   {
     "name": "Marron Junction",
@@ -1011,8 +1015,8 @@
       -3.4650244,
       54.6573202
     ],
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1866,
+    "closed": 1897,
     "wikipedia": "https://en.wikipedia.org/wiki/Marron Junction railway station"
   },
   {
@@ -1021,8 +1025,8 @@
       -3.4336826,
       54.6597223
     ],
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1847,
+    "closed": 1942,
     "wikipedia": "https://en.wikipedia.org/wiki/Broughton Cross railway station"
   },
   {
@@ -1031,8 +1035,8 @@
       -3.420907,
       54.6658007
     ],
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1847,
+    "closed": 1966,
     "wikipedia": "https://en.wikipedia.org/wiki/Brigham railway station"
   },
   {
@@ -1041,8 +1045,8 @@
       -3.5507391,
       54.6148104
     ],
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1879,
+    "closed": 1931,
     "wikipedia": "https://en.wikipedia.org/wiki/High Harrington railway station"
   },
   {
@@ -1051,8 +1055,8 @@
       -3.5337259,
       54.6020295
     ],
-    "opened": 1850,
-    "closed": 2050,
+    "opened": 1879,
+    "closed": 1931,
     "wikipedia": "https://en.wikipedia.org/wiki/Distington railway station"
   },
   {
@@ -1061,7 +1065,7 @@
       -3.3318813,
       54.7589539
     ],
-    "opened": 1850,
+    "opened": 1840,
     "closed": 2050,
     "wikipedia": "https://en.wikipedia.org/wiki/Aspatria railway station"
   },
@@ -1071,7 +1075,7 @@
       -3.5821304,
       54.5416692
     ],
-    "opened": 1850,
+    "opened": 1855,
     "closed": 2050,
     "wikipedia": "https://en.wikipedia.org/wiki/Corkickle railway station"
   },
@@ -1081,8 +1085,18 @@
       -3.5807799,
       54.5704232
     ],
-    "opened": 1850,
+    "opened": 1845,
     "closed": 2050,
     "wikipedia": "https://en.wikipedia.org/wiki/Parton railway station"
+  },
+  {
+    "name": "Buckhill Colliery Halt",
+    "coordinates": [
+      -3.4638,
+      54.6717
+    ],
+    "opened": 1880,
+    "closed": 1931,
+    "wikipedia": "https://en.wikipedia.org/wiki/Buckhill_Colliery_Halt_railway_station"
   }
 ]

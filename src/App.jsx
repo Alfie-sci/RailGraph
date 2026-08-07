@@ -6,8 +6,6 @@ import Map from 'react-map-gl/maplibre';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import logo from './assets/logo.svg';
 
-// Add or remove your processed counties here!
-// The app will look for `/railways_[county].json` and `/stations_[county].json`
 const COUNTIES = ['lancashire', 'cumbria'];
 
 const INITIAL_VIEW_STATE = {
@@ -45,6 +43,8 @@ const eraMarkers = [
 ];
 
 export default function App() {
+    const [viewState, setViewState] = useState(INITIAL_VIEW_STATE);
+
     const [currentYear, setCurrentYear] = useState(1830);
     const [isPlaying, setIsPlaying] = useState(true);
     const [railData, setRailData] = useState([]);
@@ -71,7 +71,6 @@ export default function App() {
     }, []);
 
     useEffect(() => {
-        // Create an array of fetch promises for all counties' railway files
         const railwayPromises = COUNTIES.map(county =>
             fetch(`/railways_${county}.json`)
                 .then(res => {
@@ -84,7 +83,6 @@ export default function App() {
                 .catch(() => [])
         );
 
-        // Create an array of fetch promises for all counties' station files
         const stationPromises = COUNTIES.map(county =>
             fetch(`/stations_${county}.json`)
                 .then(res => {
@@ -94,13 +92,11 @@ export default function App() {
                 .catch(() => [])
         );
 
-        // Wait for ALL files across ALL counties to download concurrently
         Promise.all([
             Promise.all(railwayPromises),
             Promise.all(stationPromises)
         ])
             .then(([railDataArrays, stationDataArrays]) => {
-                // Flatten the arrays of arrays into single massive datasets
                 const combinedRailData = railDataArrays.flat();
                 const combinedStationData = stationDataArrays.flat();
 
@@ -168,7 +164,6 @@ export default function App() {
             setIsPlaying(false);
         } else {
             setCurrentYear(yearRef.current);
-            // eslint-disable-next-line react-hooks/immutability
             requestRef.current = requestAnimationFrame(animate);
         }
     }, []);
@@ -218,14 +213,12 @@ export default function App() {
 
     const getStationPeriods = (station) => {
         if (station.periods) return station.periods;
-
         if (station.reopened) {
             return [
                 { opened: station.opened, closed: station.closed },
                 { opened: station.reopened, closed: 2050 }
             ];
         }
-
         return [{ opened: station.opened, closed: station.closed }];
     };
 
@@ -233,7 +226,6 @@ export default function App() {
 
     const getStationScale = (station) => {
         const periods = getStationPeriods(station);
-
         for (let p of periods) {
             if (currentYear >= p.opened && currentYear < p.closed + ANIMATION_YEARS) {
                 if (currentYear < p.opened + ANIMATION_YEARS) {
@@ -252,6 +244,14 @@ export default function App() {
         const periods = getStationPeriods(station);
         return periods.some(p => currentYear >= p.opened && currentYear < p.closed + ANIMATION_YEARS);
     });
+
+    const currentZoom = viewState.zoom;
+    let zoomMultiplier = 1;
+    if (currentZoom <= 9) {
+        zoomMultiplier = Math.max(0.25, 1 - ((9 - currentZoom) * 0.25));
+    } else {
+        zoomMultiplier = Math.min(1.5, 1 + ((currentZoom - 9) * 0.1));
+    }
 
     const layers = [
         new TripsLayer({
@@ -286,12 +286,14 @@ export default function App() {
             stroked: true,
             radiusUnits: 'pixels',
             lineWidthUnits: 'pixels',
-            getRadius: d => 5 * getStationScale(d),
-            getLineWidth: d => 3 * getStationScale(d),
+
+            getRadius: d => (5 * zoomMultiplier) * getStationScale(d),
+            getLineWidth: d => (3 * zoomMultiplier) * getStationScale(d),
+
             updateTriggers: {
                 getLineColor: [hoverInfo],
-                getRadius: [currentYear],
-                getLineWidth: [currentYear]
+                getRadius: [currentYear, zoomMultiplier],
+                getLineWidth: [currentYear, zoomMultiplier]
             }
         })
     ];
@@ -310,7 +312,8 @@ export default function App() {
             </style>
 
             <DeckGL
-                initialViewState={INITIAL_VIEW_STATE}
+                viewState={viewState}
+                onViewStateChange={({viewState}) => setViewState(viewState)}
                 controller={true}
                 layers={layers}
                 onHover={info => setHoverInfo(info)}
@@ -420,10 +423,11 @@ export default function App() {
 
                     <div style={styles.disclaimer}>
                         <p><strong>Notes on Historical Accuracy:</strong></p>
-                        <p>The paths of the railways are generated from crowdsourced OpenStreetMap data. Missing historical data may result in spatial anomalies. Highly specific temporal line detail (such as sidings) may not be represented. Lines currently appear fragmented where they connect to other lines outside of Lancashire.</p>
-                        <p>Stations open and close based on their active serving of passengers. Stations may be missing or misplaced due to lack or inaccuracy of data.</p>
+                        <p>The paths of the railways are generated from crowdsourced OpenStreetMap data. Missing historical data may result in spatial anomalies. Highly specific temporal line detail (such as sidings) may not be represented. Lines currently appear fragmented where they connect to other lines outside of their county borders.</p>
+                        <p>Lines are named after their most relevant Wikipedia article. Lines open and close based on the physical presence of track on the trackbed.</p>
+                        <p>Stations open and close based on their active serving of passengers, not goods. Stations may be missing or misplaced due to lack of or inaccuracy of data.</p>
                         <p>Please consult the <a href="https://github.com/Alfie-sci/RailGraph" style={styles.link}>GitHub README</a> for documentation on data constraints and the graph-stitching methodology.</p>
-                        <p><strong>If you notice any missing data, and would like it to be added, submit an issue on <a href="https://github.com/Alfie-sci/RailGraph" style={styles.link}>GitHub</a></strong></p>
+                        <p><strong>If you notice any missing data, and would like it to be added, submit an issue on the <a href="https://github.com/Alfie-sci/RailGraph" style={styles.link}>GitHub</a> repository.</strong></p>
                     </div>
                 </div>
             )}
