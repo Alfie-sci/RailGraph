@@ -422,12 +422,12 @@ export default function App() {
                     )}
 
                     <div style={styles.disclaimer}>
-                        <p><strong>Notes on Historical Accuracy:</strong></p>
-                        <p>The paths of the railways are generated from crowdsourced OpenStreetMap data. Missing historical data may result in spatial anomalies. Highly specific temporal line detail (such as sidings) may not be represented. Lines currently appear fragmented where they connect to other lines outside of their county borders.</p>
-                        <p>Lines are named after their most relevant Wikipedia article. Lines open and close based on the physical presence of track on the trackbed.</p>
-                        <p>Stations open and close based on their active serving of passengers, not goods. Stations may be missing or misplaced due to lack of or inaccuracy of data.</p>
+                        <p><strong>Notes on the data:</strong></p>
+                        <p>Missing data is often the cause of inaccurate or incomplete lines.
+                            Lines currently appear fragmented where they connect to other lines outside of their county borders.
+                            Stations may be missing or misplaced due to lack of or inaccuracy of data.</p>
                         <p>Please consult the <a href="https://github.com/Alfie-sci/RailGraph" style={styles.link}>GitHub README</a> for documentation on data constraints and the graph-stitching methodology.</p>
-                        <p><strong>If you notice any missing data, and would like it to be added, submit an issue on the <a href="https://github.com/Alfie-sci/RailGraph" style={styles.link}>GitHub</a> repository.</strong></p>
+                        <p><strong>If you notice any missing data, and would like it to be added, submit an issue to the <a href="https://github.com/Alfie-sci/RailGraph" style={styles.link}>GitHub</a> repository.</strong></p>
                     </div>
                 </div>
             )}
